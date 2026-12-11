@@ -1,0 +1,169 @@
+/*-- scss:defaults --*/
+// Charte graphique UCLouvain (01/2026) : fond blanc, bleu nuit, cyan, bleu gris,
+// couleur de la Faculté des bioingénieurs (AGRO, Pantone 7712) comme accent.
+$lb-paper: #FFFFFF;
+$lb-ink: #00214E;        // bleu nuit UCLouvain
+$lb-green: #008193;      // AGRO, Faculté des bioingénieurs
+$lb-green-wash: #EAF2F9; // bleu gris éclairci
+$lb-safranin: #00214E;
+$lb-cyan: #5DB3E6;       // cyan UCLouvain
+$lb-rule: #9CB7D4;       // bleu gris UCLouvain
+$lb-muted: #4A5A70;
+
+$body-bg: $lb-paper;
+$body-color: $lb-ink;
+$primary: $lb-green;
+$link-color: $lb-green;
+$secondary: $lb-muted;
+$info: $lb-green;
+$success: $lb-green;
+$danger: $lb-safranin;
+$warning: #9A6B12;
+
+$font-family-sans-serif: "Montserrat", Arial, sans-serif;
+$font-family-base: $font-family-sans-serif;
+$headings-font-family: "Montserrat", Arial, sans-serif;
+$headings-font-weight: 700;
+$font-size-base: 1rem;
+$line-height-base: 1.7;
+
+$navbar-bg: $lb-paper;
+$navbar-fg: $lb-ink;
+$navbar-hl: $lb-green;
+$sidebar-bg: $lb-paper;
+$sidebar-fg: $lb-muted;
+$sidebar-hl: $lb-green;
+$footer-bg: $lb-paper;
+$border-radius: .375rem;
+$code-color: $lb-safranin;
+$callout-color-note: $lb-muted;
+$callout-color-tip: $lb-green;
+$callout-color-important: $lb-safranin;
+
+/*-- scss:rules --*/
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap");
+
+:root {
+  --lb-paper: #{$lb-paper};
+  --lb-ink: #{$lb-ink};
+  --lb-green: #{$lb-green};
+  --lb-wash: #{$lb-green-wash};
+  --lb-saf: #{$lb-safranin};
+  --lb-rule: #{$lb-rule};
+  --lb-muted: #{$lb-muted};
+  --lb-ui: "Montserrat", Arial, sans-serif;
+  --lb-cyan: #{$lb-cyan};
+}
+
+// L'interface (navigation, boutons, légendes) en sans, la matière en serif.
+.navbar, .sidebar, #quarto-margin-sidebar, .quarto-title-meta, .nav-footer,
+.breadcrumb, .page-navigation, .callout-header, .lbq, .lb-quiz, .lb-cards,
+.lb-capsule-actions, .lb-caps, .lb-chapters, .lb-progress, figcaption, .subtitle, button, input, select {
+  font-family: var(--lb-ui);
+}
+
+.navbar { border-bottom: 1px solid var(--lb-rule); }
+.nav-footer { background: var(--lb-ink) !important; color: #fff; border-top: 0; }
+.nav-footer a, .nav-footer .nav-footer-left, .nav-footer .nav-footer-right { color: #fff !important; }
+.navbar-brand, .navbar .navbar-title { font-family: "Montserrat", sans-serif; font-weight: 600; letter-spacing: -.01em; }
+.sidebar nav[role="doc-toc"] ul > li > a.active, .sidebar-item .active { font-weight: 700; }
+
+main.content { max-width: 46rem; }
+#title-block-header .title { font-size: clamp(1.8rem, 4vw, 2.4rem); font-weight: 800; letter-spacing: -.015em; line-height: 1.15; color: var(--lb-ink); }
+#title-block-header .subtitle { color: var(--lb-muted); font-size: 1rem; margin-top: .25rem; }
+#title-block-header .description { display: none; }
+h2 { margin-top: 2.5rem; font-size: 1.4rem; color: var(--lb-ink); }
+h2, h3 { border-bottom: 0 !important; }
+h3 { font-size: 1.2rem; }
+main.content p, main.content li { hyphens: auto; }
+.sidebar, .sidebar * { hyphens: manual; }
+strong { font-weight: 700; }
+mark, .mark { background: color-mix(in srgb, var(--lb-cyan) 30%, transparent); color: inherit; padding: 0 .15em; }
+a { text-underline-offset: .18em; text-decoration-thickness: 1px; }
+img { border-radius: .25rem; }
+:focus-visible { outline: 3px solid var(--lb-cyan); outline-offset: 2px; }
+
+// Les réponses dépliables : vert solide, discret
+div.callout-tip.callout { border-left-color: var(--lb-green); }
+div.callout-tip.callout-titled .callout-header { background: var(--lb-wash); }
+
+// ---------- Accueil ----------
+.lb-hero {
+  display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 2.5rem; align-items: center;
+  margin: 1rem 0 3rem;
+  h1 { font-size: clamp(2.2rem, 5.5vw, 3.2rem); line-height: 1.08; letter-spacing: -.02em; margin: 0 0 1rem; font-weight: 800; color: var(--lb-ink); }
+  p.lb-lead { hyphens: manual; font-size: 1.2rem; line-height: 1.55; color: var(--lb-ink); max-width: 30rem; }
+  @media (max-width: 760px) { grid-template-columns: 1fr; gap: 1rem; }
+}
+.lb-section {
+  position: relative;
+  svg { width: 100%; height: auto; display: block; }
+  .ring { transition: opacity .2s; }
+  &:has(.ring:hover) .ring:not(:hover) { opacity: .28; }
+  .ring:hover { cursor: help; }
+  figcaption { font-size: .85rem; color: var(--lb-muted); margin-top: .5rem; min-height: 2.6em; }
+}
+.lb-cta { display: flex; gap: .75rem; flex-wrap: wrap; margin-top: 1.5rem; }
+.lb-btn {
+  display: inline-block; font-family: var(--lb-ui); font-weight: 700; padding: .65rem 1.1rem; border-radius: .375rem;
+  background: var(--lb-green); color: #fff !important; text-decoration: none; border: 2px solid var(--lb-green);
+  &:hover { background: color-mix(in srgb, var(--lb-green) 85%, #000); }
+  &.lb-btn-ghost { background: transparent; color: var(--lb-green) !important; }
+}
+
+.lb-chapters {
+  list-style: none; padding: 0; margin: 1rem 0 2rem; border-top: 1px solid var(--lb-rule);
+  li { border-bottom: 1px solid var(--lb-rule); }
+  a { display: grid; grid-template-columns: 3.2rem 1fr; gap: 1rem; padding: 1rem .25rem; text-decoration: none; color: var(--lb-ink); }
+  a:hover .lb-ch-title { color: var(--lb-green); text-decoration: underline; }
+  .lb-ch-num { font-family: "Montserrat", sans-serif; font-size: 2rem; line-height: 1; color: var(--lb-green); font-weight: 300; }
+  .lb-ch-body { display: flex; flex-direction: column; gap: .15rem; }
+  .lb-ch-title { font-family: "Montserrat", sans-serif; font-weight: 700; font-size: 1.1rem; }
+  .lb-ch-sub { color: var(--lb-muted); }
+  .lb-ch-meta { font-size: .85rem; color: var(--lb-green); font-weight: 700; }
+  .lb-soon { display: block; color: var(--lb-muted); font-weight: 400; }
+}
+
+.lb-steps { counter-reset: s; list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: 1.25rem;
+  li { counter-increment: s; border-top: 3px solid var(--lb-green); padding-top: .6rem; }
+  li::before { content: counter(s); font-family: var(--lb-ui); font-weight: 700; color: var(--lb-green); margin-right: .4rem; }
+  strong { font-family: var(--lb-ui); }
+}
+
+// ---------- Chapitre ----------
+.lb-progress { font-family: var(--lb-ui); color: var(--lb-muted); margin: 0 0 .75rem;
+  &:empty { display: none; }
+  .lb-meter { display: block; height: 6px; background: var(--lb-wash); border-radius: 3px; margin-top: .4rem; overflow: hidden; }
+  .lb-meter > span { display: block; height: 100%; background: var(--lb-green); }
+}
+.lb-caps { list-style: none; padding: 0; margin: 0 0 2rem;
+  li { border-top: 1px solid var(--lb-rule); }
+  li:last-child { border-bottom: 1px solid var(--lb-rule); }
+  a { display: grid; grid-template-columns: 8rem 2.6rem 1fr auto; align-items: center; gap: 1rem; padding: .6rem 0; color: var(--lb-ink); text-decoration: none; }
+  a:hover .lb-cap-title { color: var(--lb-green); text-decoration: underline; }
+  img { width: 8rem; height: auto; aspect-ratio: 16/9; object-fit: cover; border-radius: .25rem; background: var(--lb-wash); }
+  .lb-cap-num { font-weight: 700; color: var(--lb-green); font-variant-numeric: tabular-nums; }
+  .lb-cap-title { font-family: "Montserrat", sans-serif; font-weight: 600; font-size: 1rem; }
+  li.is-seen a::after { content: "Vue"; font-size: .8rem; font-weight: 700; color: var(--lb-green); background: var(--lb-wash); padding: .15rem .5rem; border-radius: 1rem; }
+  @media (max-width: 560px) { a { grid-template-columns: 5.5rem 1fr; } img { width: 5.5rem; } .lb-cap-num { display: none; } }
+}
+.lb-revise dl, .lb-revise { margin-bottom: 2rem; }
+.lb-revise dt { font-family: "Montserrat", sans-serif; font-size: 1.1rem; margin-top: .75rem; }
+.lb-revise dd { color: var(--lb-muted); margin-left: 0; }
+.lb-notes-list ul { columns: 2 14rem; padding-left: 1.1rem; }
+.lb-notes-list li { break-inside: avoid; }
+
+// ---------- Capsule ----------
+.quarto-video { margin-bottom: 1rem; border-radius: .375rem; overflow: hidden; }
+.lb-capsule-actions { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; align-items: center; margin: 0 0 1.5rem; }
+.lb-seen {
+  font-weight: 700; padding: .5rem 1rem; border-radius: .375rem; border: 2px solid var(--lb-green); background: transparent; color: var(--lb-green); cursor: pointer;
+  &[aria-pressed="true"] { background: var(--lb-green); color: #fff; }
+  &[aria-pressed="true"]::before { content: "✓ "; }
+}
+.lb-link { font-weight: 700; }
+dl dt a { font-family: "Montserrat", sans-serif; font-weight: 700; }
+dl dd { margin-left: 0; margin-bottom: 1rem; color: var(--lb-muted); }
+.lb-slides { margin-bottom: 1.5rem; summary { cursor: pointer; font-family: var(--lb-ui); font-weight: 700; color: var(--lb-green); }
+  object { width: 100%; aspect-ratio: 4/3; margin-top: .75rem; border: 1px solid var(--lb-rule); border-radius: .375rem; } }
+.lb-seealso { border-top: 1px solid var(--lb-rule); margin-top: 2.5rem; padding-top: 1rem; font-family: var(--lb-ui); font-size: .95rem; }
