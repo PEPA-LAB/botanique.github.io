@@ -157,8 +157,15 @@ class Converter:
             prev = line
         return "\n".join(out)
 
+    # Sections des notes Obsidian qui ne sont pas publiées sur le site
+    SKIP_SECTIONS = ("Pourquoi c'est important", "Notes qui référencent celle-ci")
+
     def body(self, text):
         text = re.sub(r"^\s*# .*\n", "", text, count=1)  # le titre H1 est dans l'en-tête
+        for name in self.SKIP_SECTIONS:
+            text = re.sub(r"^##\s+" + re.escape(name) + r".*?(?=^#{1,2}\s|\Z)", "", text, flags=re.S | re.M)
+            # même titre sous forme d'encadré Obsidian : > [!example]- Pourquoi c'est important
+            text = re.sub(r"^>\s*\[!\w+\][-+]?\s*" + re.escape(name) + r".*\n(?:>.*(?:\n|\Z))*", "", text, flags=re.M)
         return self.blocks(self.inline(self.callouts(text))).strip() + "\n"
 
 
