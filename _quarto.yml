@@ -18,7 +18,7 @@ lang: fr
 
 website:
   title: "Biologie végétale"
-  description: "Le cours LBIR1151 de l'UCLouvain en accès libre : vidéos, notes, slides et quiz."
+  description: "Le cours d'Introduction à la Botanique de l'UCLouvain en accès libre : vidéos, notes, slides et quiz."
   site-url: "https://VOTRE-COMPTE.github.io/lbir1151/"
   favicon: assets/favicon.svg
   page-navigation: true
@@ -32,7 +32,7 @@ website:
     # puis retirez le « # » de la ligne suivante. Hauteur minimum : 205 px de large (charte p. 12).
     # logo: assets/uclouvain-logo.svg
     left:
-      - text: "LBIR1151"
+      - text: "Introduction à la botanique"
         href: index.qmd
     right:
       - text: "Comment suivre le cours"
