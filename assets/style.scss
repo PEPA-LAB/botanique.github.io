@@ -68,7 +68,8 @@ $callout-color-important: $lb-safranin;
 .navbar-brand, .navbar .navbar-title { font-family: "Montserrat", sans-serif; font-weight: 600; letter-spacing: -.01em; }
 .sidebar nav[role="doc-toc"] ul > li > a.active, .sidebar-item .active { font-weight: 700; }
 
-main.content { max-width: 46rem; }
+// Contenu centré dans l'espace laissé libre par la navigation
+main.content { max-width: 46rem; margin-left: auto !important; margin-right: auto !important; width: 100%; }
 #title-block-header .title { font-size: clamp(1.8rem, 4vw, 2.4rem); font-weight: 800; letter-spacing: -.015em; line-height: 1.15; color: var(--lb-ink); }
 #title-block-header .subtitle { color: var(--lb-muted); font-size: 1rem; margin-top: .25rem; }
 #title-block-header .description { display: none; }

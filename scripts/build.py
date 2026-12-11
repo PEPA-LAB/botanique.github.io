@@ -283,7 +283,7 @@ def main():
         cards = [{"front": n["title"], "back": md_to_plain_html(n["definition"])} for n in ch["notes"] if n["definition"]]
         if cards:
             (d / "cartes.qmd").write_text(
-                f"---\ntitle: \"Cartes mémoire\"\nsubtitle: {yaml_str(sub + ', ' + ch['titre'])}\n---\n\n"
+                f"---\ntitle: \"Cartes mémoire\"\nsubtitle: {yaml_str(sub + ', ' + ch['titre'])}\ntoc: false\n---\n\n"
                 f"Un terme du chapitre au recto, sa définition au verso. Retournez la carte en cliquant dessus.\n\n"
                 "```{=html}\n<div class=\"lb-cards\"><script type=\"application/json\">" + json.dumps(cards, ensure_ascii=False).replace("</", "<\\/")
                 + f"</script></div>\n<script src=\"{rel(here, 'assets/quiz/quiz.js')}\"></script>\n```\n", encoding="utf-8")
@@ -291,7 +291,7 @@ def main():
         if ch.get("quiz"):
             ids = ",".join(str(i) for i in ch["quiz"])
             (d / "quiz.qmd").write_text(
-                f"---\ntitle: \"Quiz\"\nsubtitle: {yaml_str(sub + ', ' + ch['titre'])}\n---\n\n"
+                f"---\ntitle: \"Quiz\"\nsubtitle: {yaml_str(sub + ', ' + ch['titre'])}\ntoc: false\n---\n\n"
                 "Ces questions viennent des tests Moodle du cours. Votre meilleur score reste enregistré dans ce navigateur.\n\n"
                 f"```{{=html}}\n<div class=\"lb-quiz\" data-src=\"{rel(here, 'data/quiz/questions.json')}\" data-ids=\"{ids}\" data-key=\"ch{cid}\">Chargement des questions…</div>\n"
                 f"<script src=\"{rel(here, 'assets/quiz/quiz.js')}\"></script>\n```\n", encoding="utf-8")

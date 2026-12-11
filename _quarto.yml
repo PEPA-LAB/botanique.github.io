@@ -19,7 +19,8 @@ lang: fr
 website:
   title: "Biologie végétale"
   description: "Le cours d'Introduction à la Botanique de l'UCLouvain en accès libre : vidéos, notes, slides et quiz."
-  site-url: "https://VOTRE-COMPTE.github.io/lbir1151/"
+  site-url: "https://pepa-lab.github.io/botanique.github.io/"
+  repo-url: "https://github.com/PEPA-LAB/botanique.github.io"
   favicon: assets/favicon.svg
   page-navigation: true
   bread-crumbs: true
@@ -39,9 +40,12 @@ website:
         href: methode.qmd
       - text: "Licence"
         href: licence.qmd
+      - icon: github
+        href: "https://github.com/PEPA-LAB/botanique.github.io"
+        aria-label: "Code source du site sur GitHub"
   page-footer:
     left: "Guillaume Lobet, UCLouvain. Contenu sous licence CC BY-SA 4.0."
-    right: "Fait avec [Quarto](https://quarto.org), hébergé sur GitHub Pages."
+    right: "Fait avec [Quarto](https://quarto.org). [Code source sur GitHub](https://github.com/PEPA-LAB/botanique.github.io)."
 
 format:
   html:
