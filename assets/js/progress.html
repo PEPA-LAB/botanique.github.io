@@ -1,0 +1,26 @@
+<script>
+/* Suivi de progression : capsules marquées « vues », stockées dans ce navigateur uniquement. */
+(function () {
+  var K = "lbir1151:vu:";
+  function get(k) { try { return localStorage.getItem(K + k) === "1"; } catch (e) { return false; } }
+  function set(k, v) { try { v ? localStorage.setItem(K + k, "1") : localStorage.removeItem(K + k); } catch (e) {} }
+  function paint() {
+    document.querySelectorAll(".lb-seen").forEach(function (b) {
+      var on = get(b.dataset.key);
+      b.setAttribute("aria-pressed", on ? "true" : "false");
+      b.textContent = on ? "Capsule vue" : "Marquer comme vue";
+    });
+    document.querySelectorAll(".lb-caps li[data-key]").forEach(function (li) { li.classList.toggle("is-seen", get(li.dataset.key)); });
+    document.querySelectorAll(".lb-progress[data-keys]").forEach(function (p) {
+      var keys = p.dataset.keys.split(","), n = keys.filter(get).length;
+      p.innerHTML = n ? n + " capsule" + (n > 1 ? "s" : "") + " vue" + (n > 1 ? "s" : "") + " sur " + keys.length +
+        '<span class="lb-meter"><span style="width:' + (n / keys.length * 100) + '%"></span></span>' : "";
+    });
+  }
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest(".lb-seen"); if (!b) return;
+    set(b.dataset.key, b.getAttribute("aria-pressed") !== "true"); paint();
+  });
+  document.readyState === "loading" ? document.addEventListener("DOMContentLoaded", paint) : paint();
+})();
+</script>

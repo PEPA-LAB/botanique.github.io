@@ -1,0 +1,113 @@
+# Structure du cours : un bloc par chapitre.
+# - dossier      : sous-dossier du coffre Obsidian qui contient les notes du chapitre
+# - capsules     : vidéos YouTube (identifiant après « v= »), slides PDF, transcription, notes liées
+# - quiz         : identifiants des questions Moodle (voir data/quiz/questions.json)
+# Un chapitre sans capsules ni quiz est publié avec ses notes, sa synthèse et ses questions bilan.
+
+cours:
+  code: LBIR1151
+  titre: Biologie végétale
+  auteur: Guillaume Lobet
+  institution: UCLouvain, Faculté des bioingénieurs
+  playlist: PLbrIVQlCHYB-q5JqBj_yqC8Uot2Ie9pj2
+
+chapitres:
+  - id: "01"
+    dossier: 01-Introduction
+    titre: Introduction
+    sous_titre: Pourquoi étudier les plantes, et ce qui les distingue des autres êtres vivants.
+
+  - id: "02"
+    dossier: 02-Regne_Vegetal
+    titre: Le règne végétal
+    sous_titre: Des mousses aux plantes à fleurs, les grandes innovations de l'évolution.
+
+  - id: "03"
+    dossier: 03-Organographie
+    titre: Organographie
+    sous_titre: Racines, tiges et feuilles vues à l'œil nu.
+
+  - id: "04"
+    dossier: 04-Tissus_Primaires
+    titre: Tissus primaires
+    sous_titre: Comment les méristèmes construisent racines, tiges et feuilles, cellule par cellule.
+    objectifs:
+      - Nommer les trois méristèmes dérivés et les tissus que chacun produit.
+      - Distinguer parenchyme, collenchyme et sclérenchyme d'après la paroi et le contenu cellulaire.
+      - Décrire l'organisation des tissus dans une racine, une tige et une feuille.
+      - Reconnaître sur une coupe une monocotylédone et une dicotylédone, pour chaque organe.
+      - Expliquer le rôle de l'endoderme et du cadre de Caspari.
+    capsules:
+      - id: "3.1"
+        titre: Introduction aux tissus primaires
+        youtube: eI1ES2nW0OQ
+        slides: slides/04/3.1.pdf
+        transcription: transcriptions/04/3.1.md
+        notes: [Meristeme, Parenchyme, Collenchyme, Sclerenchyme]
+      - id: "3.2"
+        titre: Tissus de revêtement de la racine
+        youtube: yLMNyLXcxo0
+        slides: slides/04/3.2.pdf
+        transcription: transcriptions/04/3.2.md
+        notes: [Meristeme, Epiderme, Anatomie-Racine]
+      - id: "3.3"
+        titre: Tissus fondamentaux de la racine
+        youtube: CA2jL8SmG40
+        slides: slides/04/3.3.pdf
+        transcription: transcriptions/04/3.3.md
+        notes: [Cortex, Cadre-de-Caspari, Parenchyme, Sclerenchyme]
+      - id: "3.4"
+        titre: Tissus vasculaires de la racine
+        youtube: -KQ8j9eN7Hk
+        slides: slides/04/3.4.pdf
+        transcription: transcriptions/04/3.4.md
+        notes: [Stele, Xyleme-Primaire, Phloeme-Primaire, Anatomie-Racine]
+      - id: "3.5"
+        titre: Tissus de revêtement et fondamentaux de la tige
+        youtube: 8fjG7qoOnWw
+        slides: slides/04/3.5.pdf
+        transcription: transcriptions/04/3.5.md
+        notes: [Meristeme, Epiderme, Parenchyme, Collenchyme, Sclerenchyme]
+      - id: "3.6"
+        titre: Tissus vasculaires de la tige
+        youtube: oxqhjxzaZiA
+        slides: slides/04/3.6.pdf
+        transcription: transcriptions/04/3.6.md
+        notes: [Faisceau-Criblo-Vasculaire, Xyleme-Primaire, Phloeme-Primaire]
+      - id: "3.7"
+        titre: Tissus de revêtement de la feuille
+        youtube: nkgKIU_VFWw
+        slides: slides/04/3.7.pdf
+        transcription: transcriptions/04/3.7.md
+        notes: [Epiderme, Stomate]
+      - id: "3.8"
+        titre: Tissus fondamentaux et vasculaires de la feuille
+        youtube: 2gXLO2hc28I
+        slides: slides/04/3.8.pdf
+        transcription: transcriptions/04/3.8.md
+        notes: [Mesophylle, Faisceau-Criblo-Vasculaire, Stomate]
+    quiz: [302548, 302549, 302547, 302528, 302529, 302530, 302525, 302526, 302527,
+           302531, 302532, 302534, 302533, 302536, 302551, 302535, 302541, 302550,
+           302542, 302546, 302552, 302553, 302543, 302544, 302545, 302537, 302538,
+           302539, 302540, 302584, 302585, 302588, 302594, 302593, 302589, 302591,
+           302586, 302592, 302590]
+
+  - id: "05"
+    dossier: 05-Fonctions
+    titre: Fonctions
+    sous_titre: Le trajet de l'eau, des sucres et des minéraux dans la plante.
+
+  - id: "06"
+    dossier: 06-Tissus_Secondaires
+    titre: Tissus secondaires
+    sous_titre: La croissance en épaisseur, du cambium au bois et à l'écorce.
+
+  - id: "07"
+    dossier: 07-Reproduction
+    titre: Reproduction
+    sous_titre: De la fleur à la graine, et le cycle de vie qui les relie.
+
+  - id: "08"
+    dossier: 08-Tour_Agrobotanique
+    titre: Tour agrobotanique
+    sous_titre: Les plantes cultivées, leurs origines et ce que l'on en mange.

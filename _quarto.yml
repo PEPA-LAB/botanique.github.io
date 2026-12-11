@@ -1,0 +1,57 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "notes/*.qmd"
+    - "chapitres/**/*.qmd"
+  resources:
+    - data/quiz/**
+    - slides/**
+    - assets/quiz/**
+    - .nojekyll
+
+metadata-files:
+  - _sidebar.yml
+
+lang: fr
+
+website:
+  title: "Biologie végétale"
+  description: "Le cours LBIR1151 de l'UCLouvain en accès libre : vidéos, notes, slides et quiz."
+  site-url: "https://VOTRE-COMPTE.github.io/lbir1151/"
+  favicon: assets/favicon.svg
+  page-navigation: true
+  bread-crumbs: true
+  search:
+    location: sidebar
+    type: textbox
+  navbar:
+    background: light
+    # Logo officiel UCLouvain (charte graphique, p. 7) : téléchargez-le, déposez-le dans assets/
+    # puis retirez le « # » de la ligne suivante. Hauteur minimum : 205 px de large (charte p. 12).
+    # logo: assets/uclouvain-logo.svg
+    left:
+      - text: "LBIR1151"
+        href: index.qmd
+    right:
+      - text: "Comment suivre le cours"
+        href: methode.qmd
+      - text: "Licence"
+        href: licence.qmd
+  page-footer:
+    left: "Guillaume Lobet, UCLouvain. Contenu sous licence CC BY-SA 4.0."
+    right: "Fait avec [Quarto](https://quarto.org), hébergé sur GitHub Pages."
+
+format:
+  html:
+    theme:
+      light: [cosmo, assets/style.scss]
+    css: assets/quiz/quiz.css
+    toc: true
+    toc-title: "Sur cette page"
+    toc-depth: 2
+    smooth-scroll: true
+    link-external-newwindow: true
+    include-after-body: assets/js/progress.html
+    lightbox: true

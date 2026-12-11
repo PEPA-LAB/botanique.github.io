@@ -1,0 +1,22 @@
+---
+title: "Comment suivre le cours"
+---
+
+Ce site reprend le cours LBIR1151, *Biologie végétale*, donné en première année de bachelier bioingénieur à l'UCLouvain. Il est conçu pour être suivi seul, à son rythme, sans inscription.
+
+## Le déroulé conseillé
+
+Les chapitres se suivent : les tissus (chapitre 4) s'appuient sur les organes (chapitre 3), et le transport de l'eau (chapitre 5) s'appuie sur les tissus. Pour chaque chapitre :
+
+1. **Regardez les capsules vidéo dans l'ordre.** Sous chaque vidéo, vous trouverez les slides à télécharger et la transcription complète, utile pour retrouver un passage ou si vous ne pouvez pas mettre le son.
+2. **Lisez les notes liées à la capsule.** Chaque notion du cours a sa note, avec une définition courte, une explication détaillée et les points à retenir. Les notes sont reliées entre elles : suivez les liens quand un terme vous échappe.
+3. **Relisez la synthèse du chapitre** une fois toutes les vidéos vues.
+4. **Testez-vous.** Les questions bilan demandent de rédiger une réponse ; les cartes mémoire font réviser le vocabulaire ; le quiz est corrigé automatiquement.
+
+## Votre progression
+
+Le bouton « Marquer comme vue » sous chaque vidéo et vos scores au quiz sont enregistrés dans votre navigateur, sur votre appareil. Rien n'est envoyé ailleurs. Si vous changez d'appareil ou videz les données du navigateur, la progression repart de zéro.
+
+## Chercher une notion
+
+Le champ de recherche, en haut de la colonne de gauche, parcourt toutes les notes, synthèses et transcriptions.

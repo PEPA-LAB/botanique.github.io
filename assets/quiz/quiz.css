@@ -1,0 +1,101 @@
+/* Quiz et cartes mémoire LBIR1151 */
+.lb-quiz, .lb-cards { --ok: #008193; --ko: #E20026; --part: #E06C08; margin: 1.5rem 0 3rem; font-family: var(--lb-ui, system-ui, sans-serif); }
+.lbq-head { display: flex; align-items: center; gap: 1rem; margin-bottom: .75rem; color: var(--lb-muted, #555); font-size: .9rem; }
+.lbq-bar { flex: 1; height: 6px; background: var(--lb-wash, #e6efe9); border-radius: 3px; overflow: hidden; }
+.lbq-bar > span { display: block; height: 100%; width: 0; background: var(--ok); transition: width .3s; }
+.lbq-count { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.lbq-card { background: #fff; border: 1px solid var(--lb-rule, #d3ded9); border-radius: .5rem; padding: 1.25rem 1.25rem 1rem; outline: none; }
+.lbq-card .lbq-q { font-family: "Montserrat", Arial, sans-serif; font-size: 1.08rem; margin-bottom: 1rem; }
+.lbq-card .lbq-q img, .lbq-card .lbq-gaps img { max-width: 100%; height: auto; display: block; margin: .5rem 0; }
+.lbq-lead { font-size: 1.05rem; }
+.lbq-best { color: var(--ok); font-weight: 700; }
+.lbq-hint { font-size: .88rem; color: var(--lb-muted, #555); margin: 0 0 .6rem; }
+.lbq-actions { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1rem; }
+.lbq-btn { font: inherit; font-weight: 700; padding: .55rem 1rem; border-radius: .375rem; border: 2px solid var(--ok); background: transparent; color: var(--ok); cursor: pointer; }
+.lbq-btn.lbq-primary { background: var(--ok); color: #fff; }
+.lbq-btn:hover { filter: brightness(.92); }
+.lbq-btn[hidden] { display: none; }
+
+/* choix */
+.lbq-opts { display: grid; gap: .4rem; }
+.lbq-opt { display: flex; gap: .6rem; align-items: flex-start; padding: .55rem .7rem; border: 1px solid var(--lb-rule, #d3ded9); border-radius: .375rem; cursor: pointer; }
+.lbq-opt:hover { border-color: var(--ok); }
+.lbq-opt input { margin-top: .3rem; accent-color: var(--ok); }
+.lbq-opt p { margin: 0; }
+.lbq-opt.is-right { border-color: var(--ok); background: color-mix(in srgb, var(--ok) 10%, #fff); }
+.lbq-opt.is-wrong { border-color: var(--ko); background: color-mix(in srgb, var(--ko) 8%, #fff); }
+.lbq-opt.is-right::after { content: "bonne réponse"; margin-left: auto; font-size: .78rem; color: var(--ok); font-weight: 700; white-space: nowrap; }
+
+/* texte libre, menus */
+.lbq-text { font: inherit; width: 100%; max-width: 24rem; padding: .5rem .7rem; border: 2px solid var(--lb-rule, #d3ded9); border-radius: .375rem; }
+.lbq-text:focus { border-color: var(--ok); outline: none; }
+.lbq-text.is-right, .lbq-select.is-right { border-color: var(--ok); }
+.lbq-text.is-wrong, .lbq-select.is-wrong { border-color: var(--ko); }
+.lbq-note { margin: .5rem 0 0; font-size: .92rem; }
+.lbq-select { font: inherit; padding: .3rem .5rem; border: 2px solid var(--lb-rule, #d3ded9); border-radius: .375rem; max-width: 100%; background: #fff; }
+.lbq-expected { display: inline-block; margin-left: .5rem; color: var(--ok); font-weight: 700; font-size: .9rem; }
+.lbq-gaps p { margin-bottom: .6rem; }
+.lbq-match { display: grid; gap: .5rem; }
+.lbq-match-row { display: grid; grid-template-columns: 1fr auto; gap: .75rem; align-items: center; padding: .35rem 0; border-bottom: 1px solid var(--lb-rule, #d3ded9); }
+.lbq-match-row p { margin: 0; }
+.lbq-match-row.is-wrong .lbq-select { border-color: var(--ko); }
+.lbq-match-row.is-right .lbq-select { border-color: var(--ok); }
+
+/* ordre */
+.lbq-order { list-style: decimal; padding-left: 1.6rem; display: grid; gap: .35rem; }
+.lbq-order li { display: flex; align-items: center; gap: .5rem; padding: .4rem .6rem; border: 1px solid var(--lb-rule, #d3ded9); border-radius: .375rem; background: #fff; cursor: grab; }
+.lbq-order li.is-dragging { opacity: .5; }
+.lbq-order li.is-right { border-color: var(--ok); }
+.lbq-order li.is-wrong { border-color: var(--ko); }
+.lbq-order-txt { flex: 1; }
+.lbq-mvs { display: flex; gap: .25rem; }
+.lbq-mv { font: inherit; width: 2rem; height: 2rem; border: 1px solid var(--lb-rule, #d3ded9); border-radius: .3rem; background: var(--lb-paper, #f5f8f6); cursor: pointer; }
+.lbq-mv:disabled { opacity: .35; cursor: default; }
+
+/* glisser-déposer */
+.lbq-tray { display: flex; flex-wrap: wrap; gap: .4rem; margin-bottom: .75rem; }
+.lbq-chip { font: inherit; font-size: .9rem; padding: .3rem .7rem; border-radius: 1rem; border: 2px solid var(--ok); background: #fff; color: var(--lb-ink, #16302b); cursor: pointer; }
+.lbq-chip.is-picked { background: var(--ok); color: #fff; }
+.lbq-chip.is-used { opacity: .4; }
+.lbq-stage { position: relative; container-type: inline-size; user-select: none; touch-action: manipulation; }
+.lbq-stage img { display: block; width: 100%; height: auto; margin: 0; border-radius: .25rem; }
+.lbq-drop { position: absolute; width: var(--zone-w, 22%); min-height: 2em; font: inherit; font-size: clamp(.62rem, 2.3cqw, .9rem); line-height: 1.15;
+  padding: .2em .35em; border: 2px dashed var(--ok); border-radius: .3rem; background: rgba(255,255,255,.85); color: var(--lb-ink, #16302b); cursor: pointer; text-align: center; }
+.lbq-drop.is-filled { border-style: solid; background: #fff; font-weight: 700; }
+.lbq-drop.is-right { border-color: var(--ok); background: color-mix(in srgb, var(--ok) 12%, #fff); }
+.lbq-drop.is-wrong { border-color: var(--ko); background: #fff; }
+.lbq-drop.is-wrong s { color: var(--ko); font-weight: 400; }
+.lbq-drop.is-wrong span { color: var(--ok); font-weight: 700; }
+.lbq-marker { position: absolute; font: inherit; font-size: clamp(.62rem, 2.2cqw, .85rem); padding: .1em .45em; border-radius: 0 .3rem .3rem .3rem; border: 2px solid var(--ok); background: #fff; font-weight: 700; color: var(--lb-ink, #16302b); cursor: pointer; white-space: nowrap; z-index: 2; }
+.lbq-marker.is-right { border-color: var(--ok); background: color-mix(in srgb, var(--ok) 15%, #fff); }
+.lbq-marker.is-wrong { border-color: var(--ko); color: var(--ko); }
+.lbq-zone { position: absolute; border: 2px dashed var(--ok); background: color-mix(in srgb, var(--ok) 10%, transparent); pointer-events: none; z-index: 1; }
+.lbq-zone span { position: absolute; right: 2px; bottom: 2px; font-size: clamp(.6rem, 2cqw, .8rem); background: var(--ok); color: #fff; padding: 0 .3em; border-radius: .2rem; }
+
+/* sélection de mots */
+.lbq-words li { margin-bottom: .6rem; }
+.lbq-word { font: inherit; padding: .1rem .55rem; margin: .1rem; border-radius: 1rem; border: 1.5px solid var(--lb-rule, #d3ded9); background: #fff; color: var(--lb-ink, #16302b); cursor: pointer; }
+.lbq-word[aria-pressed="true"] { border-color: var(--ok); background: color-mix(in srgb, var(--ok) 14%, #fff); font-weight: 700; }
+.lbq-word.is-right { border-color: var(--ok); background: var(--ok); color: #fff; }
+.lbq-word.is-wrong { border-color: var(--ko); color: var(--ko); text-decoration: line-through; }
+.lbq-word.is-missed { border: 2px dashed var(--ok); color: var(--ok); }
+
+/* retour */
+.lbq-feedback { margin-top: 1rem; padding: .6rem .8rem; border-radius: .375rem; }
+.lbq-feedback:empty { display: none; }
+.lbq-feedback.is-right { background: color-mix(in srgb, var(--ok) 12%, #fff); color: #00505c; }
+.lbq-feedback.is-partial { background: color-mix(in srgb, var(--part) 12%, #fff); color: #7a3a00; }
+.lbq-feedback.is-wrong { background: color-mix(in srgb, var(--ko) 8%, #fff); color: #9e001b; }
+.lbq-feedback.is-empty { color: var(--ko); padding-left: 0; }
+.lbq-feedback p { margin: .3rem 0 0; }
+.lbq-end .lbq-score { font-family: "Montserrat", Arial, sans-serif; font-size: 1.4rem; }
+.lbq-end .lbq-score strong { font-size: 3rem; color: var(--ok); }
+
+/* cartes mémoire */
+.lbf-card { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 14rem; padding: 1.5rem 2rem; border: 1px solid var(--lb-rule, #d3ded9); border-radius: .5rem; background: #fff; cursor: pointer; text-align: center; color: var(--lb-ink, #16302b); font: inherit; }
+.lbf-card.is-flipped { background: var(--lb-wash, #e6efe9); text-align: left; }
+.lbf-front { font-family: "Montserrat", Arial, sans-serif; font-size: clamp(1.4rem, 4vw, 2rem); font-weight: 700; color: var(--lb-ink, #00214e); }
+.lbf-back { font-family: "Montserrat", Arial, sans-serif; font-size: 1.05rem; line-height: 1.6; }
+.lbf-back p { margin: 0 0 .5rem; }
+
+@media (prefers-reduced-motion: reduce) { .lbq-bar > span { transition: none; } }

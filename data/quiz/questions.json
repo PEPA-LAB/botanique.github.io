@@ -1,0 +1,7428 @@
+{
+ "302119": {
+  "id": "302119",
+  "type": "matching",
+  "category": "Cours théorique/Règne végétal",
+  "name": "Appariement familles",
+  "text": "<p>Veuillez appareiller correctement les espèces et groupes correspondants</p>",
+  "feedback": "",
+  "pairs": [
+   {
+    "html": "<p>Conifères</p>",
+    "answer": "gymnospermes"
+   },
+   {
+    "html": "<p>fougères</p>",
+    "answer": "ptéridophytes"
+   },
+   {
+    "html": "<p>mousses</p>",
+    "answer": "bryophytes"
+   },
+   {
+    "html": "<p>prèles</p>",
+    "answer": "ptéridophytes"
+   },
+   {
+    "html": "<p>tomates</p>",
+    "answer": "angiospermes"
+   }
+  ],
+  "choices": [
+   "angiospermes",
+   "bryophytes",
+   "gymnospermes",
+   "ptéridophytes"
+  ]
+ },
+ "302115": {
+  "id": "302115",
+  "type": "matching",
+  "category": "Cours théorique/Règne végétal",
+  "name": "Groupes végétaux",
+  "text": "<p>Replacer les différentes familles/espèces de végétaux dans leurs groupes respectifs.</p>",
+  "feedback": "",
+  "pairs": [
+   {
+    "html": "<p>monocotylées</p>",
+    "answer": "angiospermes"
+   },
+   {
+    "html": "<p>pinophytes</p>",
+    "answer": "gymnospermes"
+   },
+   {
+    "html": "<p>gnetophytes</p>",
+    "answer": "gymnospermes"
+   },
+   {
+    "html": "<p>prêles</p>",
+    "answer": "ptéridophytes"
+   },
+   {
+    "html": "<p>merchantia</p>",
+    "answer": "bryophytes"
+   },
+   {
+    "html": "<p>fougères</p>",
+    "answer": "ptéridophytes"
+   },
+   {
+    "html": "<p>maïs</p>",
+    "answer": "angiospermes"
+   },
+   {
+    "html": "<p><p><span>cycas</span></p></p>",
+    "answer": "gymnospermes"
+   },
+   {
+    "html": "<p><p>ginkgo</p></p>",
+    "answer": "gymnospermes"
+   }
+  ],
+  "choices": [
+   "angiospermes",
+   "bryophytes",
+   "gymnospermes",
+   "ptéridophytes"
+  ]
+ },
+ "302117": {
+  "id": "302117",
+  "type": "multichoice",
+  "category": "Cours théorique/Règne végétal",
+  "name": "Cycle haplo diplophasique",
+  "text": "<p>Lors du cycle de vie des plantes, celles-ci passent successivement par des phases diplophasique et haplophasique. En d'autres mots, que signifie cette alternance de phases?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>il s'agit d'une phase aquatique et d'un phase terrestre</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Il s'agit d'une phase avec reproduction sexuée et une phase avec reproduction asexuée</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Il s'agit d'une phase avec un individu sterile et une phase avec un individu fertile</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Il s'agit d'une phase avec un individu femelle et une phase avec un individu mâle</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Aucune des réponses n'est correcte</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "allOrNothing": true,
+  "shuffle": true
+ },
+ "302116": {
+  "id": "302116",
+  "type": "multichoice",
+  "category": "Cours théorique/Règne végétal",
+  "name": "Immobilité",
+  "text": "<p>Les plantes sont, en large majorité, immobiles. Quelle caractéristique permet aux plantes de survivre dans des environnements changeants, malgré cette immobilité?&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>une croissance indéterminée</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>aucune des réponse n'est correcte</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>la photosynthèse</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>le reproduction sexuée</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>le cycle haplo-diplophasique</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "allOrNothing": true,
+  "shuffle": true
+ },
+ "302118": {
+  "id": "302118",
+  "type": "ordering",
+  "category": "Cours théorique/Règne végétal",
+  "name": "Evolution 1",
+  "text": "<p>Veuillez replacer dans l'ordre, de la plus ancienne à la plus récente, les innovations ci-dessous</p>",
+  "feedback": "",
+  "items": [
+   "procaryotes",
+   "photosynthèse",
+   "multicellularité",
+   "animaux",
+   "conquête du milieu terrestre"
+  ],
+  "layout": "horizontal"
+ },
+ "302140": {
+  "id": "302140",
+  "type": "multichoice",
+  "category": "Cours théorique/Organographie",
+  "name": "cicatrices feuilles",
+  "text": "<p>Lorsque l'on observe un rameau de deux ans, on peut y observer des <b>cicatrices d'écailles de feuilles</b>. A quoi sont dû ces cicatrices?&nbsp;&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>Ce sont les lieux de formation des bourgeons apicaux des années précédentes</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Ce sont les lieux de formation des feuilles des années précédentes.&nbsp;</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Ce sont des marques dues a des infections par des pathogènes lors des années précédentes.&nbsp;</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "Aucune de ces réponse n'est correcte",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": false,
+  "shuffle": true
+ },
+ "302166": {
+  "id": "302166",
+  "type": "ddimageortext",
+  "category": "Cours théorique/Organes modifiés",
+  "name": "map-1",
+  "text": "<p>Replacez sur la carte ci-dessous l'origines des différentes cultures proposées.</p>",
+  "feedback": "",
+  "background": "img/302166-screenshot-2019-05-08-at-10-600x400-45-33.png",
+  "drags": [
+   {
+    "no": 1,
+    "text": "fraise",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 2,
+    "text": "maïs",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 3,
+    "text": "oignon",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 4,
+    "text": "blé",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 5,
+    "text": "chou",
+    "group": 1,
+    "infinite": false
+   }
+  ],
+  "drops": [
+   {
+    "no": 1,
+    "choice": 1,
+    "x": 55,
+    "y": 37
+   },
+   {
+    "no": 2,
+    "choice": 2,
+    "x": 74,
+    "y": 243
+   },
+   {
+    "no": 3,
+    "choice": 3,
+    "x": 336,
+    "y": 30
+   },
+   {
+    "no": 4,
+    "choice": 4,
+    "x": 315,
+    "y": 246
+   },
+   {
+    "no": 5,
+    "choice": 5,
+    "x": 491,
+    "y": 136
+   }
+  ]
+ },
+ "302167": {
+  "id": "302167",
+  "type": "ddimageortext",
+  "category": "Cours théorique/Organes modifiés",
+  "name": "map-2",
+  "text": "<p>Replacez sur la carte ci-dessous l'origines des différentes cultures proposées.</p>",
+  "feedback": "",
+  "background": "img/302167-screenshot-2019-05-08-at-10-600x400-45-33.png",
+  "drags": [
+   {
+    "no": 1,
+    "text": "fraise",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 2,
+    "text": "haricot",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 3,
+    "text": "carotte",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 4,
+    "text": "petit pois",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 5,
+    "text": "houblon",
+    "group": 1,
+    "infinite": false
+   }
+  ],
+  "drops": [
+   {
+    "no": 1,
+    "choice": 1,
+    "x": 55,
+    "y": 37
+   },
+   {
+    "no": 2,
+    "choice": 2,
+    "x": 74,
+    "y": 243
+   },
+   {
+    "no": 3,
+    "choice": 3,
+    "x": 336,
+    "y": 30
+   },
+   {
+    "no": 4,
+    "choice": 4,
+    "x": 315,
+    "y": 246
+   },
+   {
+    "no": 5,
+    "choice": 5,
+    "x": 491,
+    "y": 136
+   }
+  ]
+ },
+ "302168": {
+  "id": "302168",
+  "type": "ddimageortext",
+  "category": "Cours théorique/Organes modifiés",
+  "name": "map-3",
+  "text": "<p>Replacez sur la carte ci-dessous l'origines des différentes cultures proposées.</p>",
+  "feedback": "",
+  "background": "img/302168-screenshot-2019-05-08-at-10-600x400-45-53.png",
+  "drags": [
+   {
+    "no": 1,
+    "text": "maïs",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 2,
+    "text": "pomme de tere",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 3,
+    "text": "betterave",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 4,
+    "text": "blé",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 5,
+    "text": "chou",
+    "group": 1,
+    "infinite": false
+   }
+  ],
+  "drops": [
+   {
+    "no": 1,
+    "choice": 1,
+    "x": 31,
+    "y": 46
+   },
+   {
+    "no": 2,
+    "choice": 2,
+    "x": 52,
+    "y": 257
+   },
+   {
+    "no": 3,
+    "choice": 3,
+    "x": 313,
+    "y": 40
+   },
+   {
+    "no": 4,
+    "choice": 4,
+    "x": 293,
+    "y": 257
+   },
+   {
+    "no": 5,
+    "choice": 5,
+    "x": 473,
+    "y": 147
+   }
+  ]
+ },
+ "302169": {
+  "id": "302169",
+  "type": "ddimageortext",
+  "category": "Cours théorique/Organes modifiés",
+  "name": "map-4",
+  "text": "<p>Replacez sur la carte ci-dessous l'origines des différentes cultures proposées.</p>",
+  "feedback": "",
+  "background": "img/302169-screenshot-2019-05-08-at-10-600x400-45-53.png",
+  "drags": [
+   {
+    "no": 1,
+    "text": "haricot",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 2,
+    "text": "tomate",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 3,
+    "text": "betterave",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 4,
+    "text": "petit pois",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 5,
+    "text": "houblon",
+    "group": 1,
+    "infinite": false
+   }
+  ],
+  "drops": [
+   {
+    "no": 1,
+    "choice": 1,
+    "x": 31,
+    "y": 46
+   },
+   {
+    "no": 2,
+    "choice": 2,
+    "x": 52,
+    "y": 257
+   },
+   {
+    "no": 3,
+    "choice": 3,
+    "x": 313,
+    "y": 40
+   },
+   {
+    "no": 4,
+    "choice": 4,
+    "x": 293,
+    "y": 257
+   },
+   {
+    "no": 5,
+    "choice": 5,
+    "x": 473,
+    "y": 147
+   }
+  ]
+ },
+ "302452": {
+  "id": "302452",
+  "type": "ddimageortext",
+  "category": "Cours théorique/Cours 1",
+  "name": "Anatomie d'un rameau",
+  "text": "<p>Sur le schéma ci-dessous, replacer les différents termes botaniques.</p>",
+  "feedback": "",
+  "background": "img/302452-screenshot-2019-01-09-at-17-600x400-06-44.png",
+  "drags": [
+   {
+    "no": 1,
+    "text": "bourgeon terminal",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 2,
+    "text": "bourgeon latéral",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 3,
+    "text": "cicatrice",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 4,
+    "text": "limbe",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 5,
+    "text": "pétiole",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 6,
+    "text": "stipule",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 7,
+    "text": "ligule",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 8,
+    "text": "entrenoeud",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 9,
+    "text": "tépale",
+    "group": 1,
+    "infinite": false
+   }
+  ],
+  "drops": [
+   {
+    "no": 1,
+    "choice": 1,
+    "x": 202,
+    "y": 42
+   },
+   {
+    "no": 2,
+    "choice": 2,
+    "x": 198,
+    "y": 90
+   },
+   {
+    "no": 3,
+    "choice": 3,
+    "x": 185,
+    "y": 309
+   },
+   {
+    "no": 4,
+    "choice": 4,
+    "x": 476,
+    "y": 154
+   },
+   {
+    "no": 5,
+    "choice": 5,
+    "x": 336,
+    "y": 324
+   },
+   {
+    "no": 6,
+    "choice": 6,
+    "x": 464,
+    "y": 323
+   },
+   {
+    "no": 7,
+    "choice": 8,
+    "x": 188,
+    "y": 206
+   }
+  ]
+ },
+ "302490": {
+  "id": "302490",
+  "type": "ddimageortext",
+  "category": "Cours théorique/Cours 1",
+  "name": "evolution - innovations",
+  "text": "<p>Veuillez replacer sur le schéma suivant les différentes innovations apparues lors de l'évolution des végétaux.</p>",
+  "feedback": "",
+  "background": "img/302490-screenshot-2020-03-09-at-11-600x400-26-48.png",
+  "drags": [
+   {
+    "no": 1,
+    "text": "stomates",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 2,
+    "text": "système vasculaire",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 3,
+    "text": "fruits",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 4,
+    "text": "fleurs",
+    "group": 1,
+    "infinite": false
+   }
+  ],
+  "drops": [
+   {
+    "no": 1,
+    "choice": 1,
+    "x": 234,
+    "y": 300
+   },
+   {
+    "no": 2,
+    "choice": 2,
+    "x": 242,
+    "y": 229
+   },
+   {
+    "no": 3,
+    "choice": 3,
+    "x": 384,
+    "y": 189
+   },
+   {
+    "no": 4,
+    "choice": 4,
+    "x": 526,
+    "y": 158
+   }
+  ]
+ },
+ "302454": {
+  "id": "302454",
+  "type": "ddimageortext",
+  "category": "Cours théorique/Cours 1",
+  "name": "Innovations",
+  "text": "<p>Lors de l'évolution des végétaux, plusieurs adaptations clés ont eu lieu, donnant naissance aux différents groupes de plantes. Veuillez replacer ces adaptations dans le schéma ci dessous.</p>",
+  "feedback": "",
+  "background": "img/302454-screenshot-2019-02-13-at-18-600x400-11-41.png",
+  "drags": [
+   {
+    "no": 1,
+    "text": "stomates",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 2,
+    "text": "système vasculaire",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 3,
+    "text": "graines",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 4,
+    "text": "fleurs",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 5,
+    "text": "photosynthèse",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 6,
+    "text": "reproduction asexuée",
+    "group": 1,
+    "infinite": false
+   }
+  ],
+  "drops": [
+   {
+    "no": 1,
+    "choice": 1,
+    "x": 199,
+    "y": 299
+   },
+   {
+    "no": 2,
+    "choice": 2,
+    "x": 208,
+    "y": 228
+   },
+   {
+    "no": 3,
+    "choice": 3,
+    "x": 331,
+    "y": 189
+   },
+   {
+    "no": 4,
+    "choice": 4,
+    "x": 442,
+    "y": 152
+   }
+  ]
+ },
+ "302455": {
+  "id": "302455",
+  "type": "ddimageortext",
+  "category": "Cours théorique/Cours 1",
+  "name": "Innovations 2",
+  "text": "<p>Lors de l'évolution des végétaux, plusieurs adaptations clés ont eu lieu, donnant naissance aux différents groupes de plantes. Veuillez replacer ces adaptations dans le schéma ci dessous.</p>",
+  "feedback": "",
+  "background": "img/302455-screenshot-2019-02-13-at-18-600x400-11-41.png",
+  "drags": [
+   {
+    "no": 1,
+    "text": "cuticule",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 2,
+    "text": "tissus de soutien",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 3,
+    "text": "graines",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 4,
+    "text": "fleurs",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 5,
+    "text": "photosynthèse",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 6,
+    "text": "reproduction asexuée",
+    "group": 1,
+    "infinite": false
+   }
+  ],
+  "drops": [
+   {
+    "no": 1,
+    "choice": 1,
+    "x": 199,
+    "y": 299
+   },
+   {
+    "no": 2,
+    "choice": 2,
+    "x": 208,
+    "y": 228
+   },
+   {
+    "no": 3,
+    "choice": 3,
+    "x": 331,
+    "y": 189
+   },
+   {
+    "no": 4,
+    "choice": 4,
+    "x": 442,
+    "y": 152
+   }
+  ]
+ },
+ "302456": {
+  "id": "302456",
+  "type": "ddimageortext",
+  "category": "Cours théorique/Cours 1",
+  "name": "Innovations 3",
+  "text": "<p>Lors de l'évolution des végétaux, plusieurs adaptations clés ont eu lieu, donnant naissance aux différents groupes de plantes. Veuillez replacer ces adaptations dans le schéma ci dessous.</p>",
+  "feedback": "",
+  "background": "img/302456-screenshot-2019-02-13-at-18-600x400-11-41.png",
+  "drags": [
+   {
+    "no": 1,
+    "text": "protection de l'embryon",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 2,
+    "text": "racines",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 3,
+    "text": "graines",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 4,
+    "text": "fruits",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 5,
+    "text": "photosynthèse",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 6,
+    "text": "reproduction asexuée",
+    "group": 1,
+    "infinite": false
+   }
+  ],
+  "drops": [
+   {
+    "no": 1,
+    "choice": 1,
+    "x": 199,
+    "y": 299
+   },
+   {
+    "no": 2,
+    "choice": 2,
+    "x": 208,
+    "y": 228
+   },
+   {
+    "no": 3,
+    "choice": 3,
+    "x": 331,
+    "y": 189
+   },
+   {
+    "no": 4,
+    "choice": 4,
+    "x": 442,
+    "y": 152
+   }
+  ]
+ },
+ "302435": {
+  "id": "302435",
+  "type": "ddimageortext",
+  "category": "Cours théorique/Cours 1",
+  "name": "Port des plantes",
+  "text": "<p>La croissance des plantes peut mener à différentes apparences extérieures, ou port. Quels sont les port des plantes ci-dessous?</p>",
+  "feedback": "",
+  "background": "img/302435-screenshot-2019-01-04-at-10-45-08.png",
+  "drags": [
+   {
+    "no": 1,
+    "text": "arborescent",
+    "group": 1,
+    "infinite": true
+   },
+   {
+    "no": 2,
+    "text": "buissonant",
+    "group": 1,
+    "infinite": true
+   }
+  ],
+  "drops": [
+   {
+    "no": 1,
+    "choice": 1,
+    "x": 25,
+    "y": 175
+   },
+   {
+    "no": 2,
+    "choice": 2,
+    "x": 176,
+    "y": 176
+   },
+   {
+    "no": 3,
+    "choice": 1,
+    "x": 443,
+    "y": 174
+   },
+   {
+    "no": 4,
+    "choice": 1,
+    "x": 324,
+    "y": 174
+   }
+  ]
+ },
+ "302489": {
+  "id": "302489",
+  "type": "ddimageortext",
+  "category": "Cours théorique/Cours 1",
+  "name": "rameau",
+  "text": "<p>Veuillez replacer correctement les éléments suivant sur le schéma.&nbsp;</p>",
+  "feedback": "",
+  "background": "img/302489-screenshot-2020-03-09-at-11-600x400-13-34.png",
+  "drags": [
+   {
+    "no": 1,
+    "text": "entrenoeud",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 2,
+    "text": "bourgeon apical",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 3,
+    "text": "cicatrice",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 4,
+    "text": "bourgeon axillaire",
+    "group": 1,
+    "infinite": false
+   }
+  ],
+  "drops": [
+   {
+    "no": 1,
+    "choice": 1,
+    "x": 228,
+    "y": 204
+   },
+   {
+    "no": 2,
+    "choice": 2,
+    "x": 218,
+    "y": 37
+   },
+   {
+    "no": 3,
+    "choice": 3,
+    "x": 211,
+    "y": 305
+   },
+   {
+    "no": 4,
+    "choice": 4,
+    "x": 221,
+    "y": 158
+   }
+  ]
+ },
+ "302468": {
+  "id": "302468",
+  "type": "matching",
+  "category": "Cours théorique/Cours 1",
+  "name": "Appariement familles mono/dico",
+  "text": "<p>Veuillez appareiller correctement les espèces et groupes correspondants</p>",
+  "feedback": "",
+  "pairs": [
+   {
+    "html": "<p>maïs</p>",
+    "answer": "monocotylédones"
+   },
+   {
+    "html": "<p>pommiers</p>",
+    "answer": "dicotylédones"
+   },
+   {
+    "html": "<p>blé</p>",
+    "answer": "monocotylédones"
+   },
+   {
+    "html": "<p>fougères</p>",
+    "answer": "ptéridophytes"
+   },
+   {
+    "html": "<p>Tomates</p>",
+    "answer": "dicotylédones"
+   }
+  ],
+  "choices": [
+   "dicotylédones",
+   "gymnosperme",
+   "monocotylédones",
+   "ptéridophytes"
+  ]
+ },
+ "302480": {
+  "id": "302480",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 1",
+  "name": "acropetale",
+  "text": "<p>La formation des racines latérales est dites <b>acropétale</b>. Que signifie ce terme?&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>Les racines latérales sont formées proche de l'apex de la racine mère.&nbsp;</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Les racines latérales sont formées proche de la base de la racine mère.&nbsp;</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Les racines latérales les plus jeunes se trouvent près de la base de la racine mère.&nbsp;</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>La formation des racines latérales suit le même schéma que la formation des fleurs</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Les nouvelles racines latérales peuvent apparaître n'importe où le long de la racine mère</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": false,
+  "shuffle": true
+ },
+ "302473": {
+  "id": "302473",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 1",
+  "name": "Adaptation au milieu terrestre",
+  "text": "<p>Lors du passage de la via aquatique à la vie terrestre, quelle(s) adaptation(s) ont-elles été nécessaires chez les plantes?&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>l'apparition d'une cuticule foliaire, pour empêcher les tissus internes de se dessécher</p>",
+    "fraction": 50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>l'apparitions de stomates pour permettre l'entrée du&nbsp;CO₂ dans la feuille</p>",
+    "fraction": 50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>la formation de racines pour permettre un meilleur ancrage</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>aucune de ces réponses n'est correcte</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>la formation d'un système de reproduction sexué</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "shuffle": true
+ },
+ "302453": {
+  "id": "302453",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 1",
+  "name": "Adaptation au milieu terrestre",
+  "text": "<p>Lors du passage de la via aquatique à la vie terrestre, quelle(s) adaptation(s) ont-elles été nécessaire chez les plantes?&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>l'apparition d'une cuticule foliaire.</p>",
+    "fraction": 50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>l'apparitions de stomates.</p>",
+    "fraction": 50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>la formation de racines</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>l'apparition d'un système vasculaire</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>la formation d'un système de reproduction asexué</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>aucune de ces réponses n'est correcte</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "shuffle": true
+ },
+ "302472": {
+  "id": "302472",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 1",
+  "name": "Adaptation au milieu terrestre (copie)",
+  "text": "<p>Lors du passage de la via aquatique à la vie terrestre, quelle(s) adaptation(s) ont-elles été nécessaires chez les plantes?&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>l'apparition d'une cuticule foliaire, pour empêcher le&nbsp;CO₂ de rentrer dans la plante</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>l'apparitions de stomates pour permettre la reproduction de la plante</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>la formation de racines pour capter les ressources du sol</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>l'apparition d'un système vasculaire pour transporter l'eau</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>la formation d'un système de reproduction asexué</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>aucune de ces réponses n'est correcte</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "shuffle": true
+ },
+ "302436": {
+  "id": "302436",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 1",
+  "name": "angiospermes",
+  "text": "<p>Quelle innovation principale est apparue avec le règne des <b>angiospermes?</b></p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>le système vasculaire</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>la protection de l'embryon</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>la graine</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>la fleur</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": false,
+  "shuffle": true
+ },
+ "302437": {
+  "id": "302437",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 1",
+  "name": "bryophytes",
+  "text": "<p>Quelle innovation principale est apparue avec le règne des <b>bryophytes?</b></p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>le système vasculaire</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>la protection de l'embryon</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>la graine</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>la fleur</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": false,
+  "shuffle": true
+ },
+ "302466": {
+  "id": "302466",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 1",
+  "name": "caractéristiques des bryophytes",
+  "text": "<p>Sélectionnez les caractéristiques présentes chez les bryophytes</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>protection de l'embryon</p>",
+    "fraction": 20.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>cuticule</p>",
+    "fraction": 20.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>stomates</p>",
+    "fraction": 20.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>tissus de soutiens</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>système vasculaire</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>noyau cellulaire</p>",
+    "fraction": 20.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>photosynthèse</p>",
+    "fraction": 20.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>production de graines</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>production de fruits</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "shuffle": true
+ },
+ "302467": {
+  "id": "302467",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 1",
+  "name": "caractéristiques des ptéridophytes",
+  "text": "<p>Sélectionnez les caractéristiques présentes chez les ptéridophytes</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>protection de l'embryon</p>",
+    "fraction": 20.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>cuticule</p>",
+    "fraction": 20.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>stomates</p>",
+    "fraction": 20.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>tissus de soutiens</p>",
+    "fraction": 20.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>système vasculaire</p>",
+    "fraction": 20.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>production de fruits</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>production de graines</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "shuffle": true
+ },
+ "302481": {
+  "id": "302481",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 1",
+  "name": "croissance racines apicale",
+  "text": "<p>La croissance des racines est dites <b>apicale.</b> Pourquoi ne pourrait-il ne pas en être autrement?&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>Si ce n'était pas le cas, les poils racinaires empêcheraient la croissance de la racine.&nbsp;</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Parce que c'est la base de racine qui produit les nouvelles cellules racinaires.&nbsp;</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Parce que parties jeunes de la racine se trouvent proche de la graine.&nbsp;</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Aucune des réponses n'est correcte</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Parce que les zones humides du sol se trouvent généralement plus en profondeur</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": false,
+  "shuffle": true
+ },
+ "302469": {
+  "id": "302469",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 1",
+  "name": "dicotyledone - 1",
+  "text": "<p>Dans la photo ci-dessous, on peut observer une plante de quel groupe ?&nbsp;</p><p><img src=\"{IMG}/img/302469-screenshot-2020-02-21-at-15-43-22.png\" alt=\"plante\" width=\"780\" height=\"686\" class=\"img-responsive atto_image_button_text-bottom\"></p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>Une dicotylédone, on reconnait bien les nervures parallèles des feuilles</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Une monocotylèdone, on reconnait bien les nervures parallèles des feuilles</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Une dicotylédone, on reconnait bien les nervures en réseau des feuilles</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Une monocotylédone, on reconnait bien les nervures en réseau des feuilles</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": false,
+  "shuffle": true
+ },
+ "302482": {
+  "id": "302482",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 1",
+  "name": "fasciculated root system",
+  "text": "<p>Parmis les images ci-dessous, veuillez sélectionner celles représentants des systèmes racinaires fasciculés.&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p><img src=\"{IMG}/img/302482-fig70.jpg\" alt=\"racine\" width=\"110\" height=\"200\" class=\"img-responsive atto_image_button_text-bottom\"></p>",
+    "fraction": 33.33333,
+    "feedback": ""
+   },
+   {
+    "html": "<p><img src=\"{IMG}/img/302482-fig85.jpg\" alt=\"racine\" width=\"210\" height=\"200\" class=\"img-responsive atto_image_button_text-bottom\"></p>",
+    "fraction": 33.33333,
+    "feedback": ""
+   },
+   {
+    "html": "<p><img src=\"{IMG}/img/302482-schematics-of-maize-left-and-lupine-right-root-systems-respectively-simulated-in-copy.png\" alt=\"racine\" width=\"200\" height=\"200\" class=\"atto_image_button_text-bottom\"></p>",
+    "fraction": 33.33333,
+    "feedback": ""
+   },
+   {
+    "html": "<p><img src=\"{IMG}/img/302482-nitrogen-nodules.jpg\" alt=\"racine\" width=\"285\" height=\"200\" class=\"img-responsive atto_image_button_text-bottom\"></p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p><img src=\"{IMG}/img/302482-unnamed.gif\" alt=\"racine\" width=\"105\" height=\"199\" class=\"img-responsive atto_image_button_text-bottom\"></p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "shuffle": true
+ },
+ "302438": {
+  "id": "302438",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 1",
+  "name": "gymnospermes",
+  "text": "<p>Quelle innovation principale est apparue avec le règne des <b>g</b><b>ymnospermes?</b></p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>le système vasculaire</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>la protection de l'embryon</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>la graine</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>la fleur</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": false,
+  "shuffle": true
+ },
+ "302457": {
+  "id": "302457",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 1",
+  "name": "Monocot-dicots",
+  "text": "<p>Parmi les caractéristiques ci-dessous veuillez choisir celle(s) qui caractérise(nt) les monocotylédones et permet(tent) de les différencier des dicotylédones.</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>Les veines foliaires sont parallèles</p>",
+    "fraction": 50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>La fleur n'est formée que d'un seul cotylédon</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Le système racinaire est de type fasciculé</p>",
+    "fraction": 50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>La plante possède un système vasculaire</p>",
+    "fraction": 0.0,
+    "feedback": "<p>les monocotylédones et les dicotylédones possèdent toutes deux un système vasculaire. Cette caractéristique ne permet pas de les distinguer.&nbsp;</p>"
+   },
+   {
+    "html": "<p>Aucun des choix proposé n'est correct</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "shuffle": true
+ },
+ "302471": {
+  "id": "302471",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 1",
+  "name": "Monocot-dicots 2",
+  "text": "<p>Parmi les caractéristiques ci-dessous veuillez choisir celle(s) qui caractérise(nt) les dicotylédones&nbsp;et permet(tent) de les différencier des monocotylédones.</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>Les veines foliaires forment un réseau</p>",
+    "fraction": 50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>La fleur n'est formée que d'un seul cotylédon</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Le système racinaire est de type pivotant</p>",
+    "fraction": 50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>La plante possède un système vasculaire</p>",
+    "fraction": 0.0,
+    "feedback": "<p>les monocotylédones et les dicotylédones possèdent toutes deux un système vasculaire. Cette caractéristique ne permet pas de les distinguer.&nbsp;</p>"
+   },
+   {
+    "html": "<p>Aucun des choix proposé n'est correct</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "shuffle": true
+ },
+ "302458": {
+  "id": "302458",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 1",
+  "name": "Monocot-dicots 2",
+  "text": "<p>Parmi les caractéristiques ci-dessous veuillez choisir celle(s) qui caractérise(nt) les dicotylédones&nbsp;et permet(tent) de les différencier des monocotylédones.</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>Les veines foliaires forment un réseau</p>",
+    "fraction": 50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>La fleur n'est formée que d'un seul cotylédon</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Le système racinaire est de type pivotant</p>",
+    "fraction": 50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>La plante possède un système vasculaire</p>",
+    "fraction": 0.0,
+    "feedback": "<p>les monocotylédones et les dicotylédones possèdent toutes deux un système vasculaire. Cette caractéristique ne permet pas de les distinguer.&nbsp;</p>"
+   },
+   {
+    "html": "<p>Aucun des choix proposé n'est correct</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "shuffle": true
+ },
+ "302470": {
+  "id": "302470",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 1",
+  "name": "monocotyledone - 1",
+  "text": "<p>Dans la photo ci-dessous, on peut observer une plante de quel groupe ?&nbsp;</p><p><img src=\"{IMG}/img/302470-ornithogalum-umbellatum.jpg\" alt=\"plante\" width=\"449\" height=\"600\" class=\"img-responsive atto_image_button_text-bottom\"></p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>Une dicotylédone, caractérisée par des pièces florales en multiple de trois</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Une monocotylédone, caractérisée par des pièces florales en multiple de trois</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Une ptéridophyte,&nbsp;caractérisée par des pièces florales en multiple de six</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Une monocotylédone, caractérisée par des pétales blancs</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Une dicotylédone, caractérisée par des pétales blancs</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": false,
+  "shuffle": true
+ },
+ "302439": {
+  "id": "302439",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 1",
+  "name": "ptéridophytes",
+  "text": "<p>Quelle innovation principale est apparue avec le règne des <b>ptéridophytes?</b></p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>le système vasculaire</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>la protection de l'embryon</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>la graine</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>la fleur</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": false,
+  "shuffle": true
+ },
+ "302464": {
+  "id": "302464",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 1",
+  "name": "racines monocots",
+  "text": "<p>Quelles est (sont) la(es) caractéristique(s) qui permet(tent) de différencier un système racinaire d'une monocotylédone d'un système racinaire d'une dicotylédone?&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>présence de plusieurs axes primaires</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>présence d'une croissance secondaire</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>présence de racines latérales</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>présence de poils racinaires</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>aucune de ces réponses n'est correcte</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "shuffle": true
+ },
+ "302476": {
+  "id": "302476",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 1",
+  "name": "racines seminales",
+  "text": "<p>Les racines séminales sont aussi appelées :&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>racines embryonnaires, parce qu'elles sont déjà présentes dans l'embryon</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>racines post-embryonnaires, parce qu'elles ne sont pas contenues dans l'embryon</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>racines nodales, parce qu'elles sont formées au niveau des noeuds</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>racines embryonnaires, parce ce qu'elles ne se développent pas et restent au stade d'embryon</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>aucune des réponses ci-dessus</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": false,
+  "shuffle": true
+ },
+ "302486": {
+  "id": "302486",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 1",
+  "name": "regions racines 1",
+  "text": "<p>Dans quelle région a lieu la croissance primaire (en longueur) des racines?&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>région lisse</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>région pilifère</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>région subéreuse</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>aucune de ces réponses</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": false,
+  "shuffle": true
+ },
+ "302484": {
+  "id": "302484",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 1",
+  "name": "système pivotat",
+  "text": "<p>Parmis les plantes ci-dessous, lesquelles ont un système racinaire pivotant?&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>tournesol</p>",
+    "fraction": 33.33333,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Pois</p>",
+    "fraction": 33.33333,
+    "feedback": ""
+   },
+   {
+    "html": "<p>carotte</p>",
+    "fraction": 33.33333,
+    "feedback": ""
+   },
+   {
+    "html": "<p>blé</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>maïs</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "shuffle": true
+ },
+ "302485": {
+  "id": "302485",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 1",
+  "name": "système racinaire pivotant",
+  "text": "<p>Parmis les images ci-dessous, veuillez sélectionner celles qui représentent un système racinaire pivotant</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p><img src=\"{IMG}/img/302485-screenshot-2020-03-08-at-17-41-31.png\" alt=\"image\" width=\"163\" height=\"200\" class=\"img-responsive atto_image_button_text-bottom\"></p>",
+    "fraction": 50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p><img src=\"{IMG}/img/302485-screenshot-2020-03-08-at-16-25-30.png\" alt=\"image\" width=\"137\" height=\"201\" class=\"img-responsive atto_image_button_text-bottom\"></p>",
+    "fraction": 50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p><img src=\"{IMG}/img/302485-screenshot-2020-03-08-at-17-43-12.png\" alt=\"racine\" width=\"168\" height=\"200\" class=\"img-responsive atto_image_button_text-bottom\"></p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p><img src=\"{IMG}/img/302485-screenshot-2020-03-08-at-17-46-03.png\" alt=\"image\" width=\"125\" height=\"199\" class=\"img-responsive atto_image_button_text-bottom\"></p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p><img src=\"{IMG}/img/302485-2802770.png\" alt=\"\" width=\"137\" height=\"200\" role=\"presentation\" class=\"img-responsive atto_image_button_text-bottom\"></p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "shuffle": true
+ },
+ "302440": {
+  "id": "302440",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 1",
+  "name": "caractéristiques des végétaux",
+  "text": "<p>Parmi les termes ci-dessous, sélectionner celui ou ceux qui caractérisent les végétaux.</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>Hétérotrophe</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Pluricellulaires</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Autotrophe</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Unicellulaire</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Croissance indéterminée</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Croissance déterminée</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "allOrNothing": true,
+  "shuffle": true
+ },
+ "302441": {
+  "id": "302441",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 1",
+  "name": "Chemotropisme",
+  "text": "<p>Lors de la croissance, les racines peuvent se rediriger dans le sol. Vers quelle source se dirigent-elles lorsque leur croissance est dites <b>chemotropique</b>?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>le centre de la terre</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>les nutriments</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>l'humidité du sol</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>la surface de la terre</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>l'oxygène du sol</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Aucune de ces réponses n'est correcte</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "allOrNothing": true,
+  "shuffle": true
+ },
+ "302459": {
+  "id": "302459",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 1",
+  "name": "cotyledons",
+  "text": "<p>Comment s'appellent les feuilles primitives formées dans l'embryon?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>les cotylédons</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>les cuberdons</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>les chetodons</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>les cotillons</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>les corindons</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "allOrNothing": true,
+  "shuffle": true
+ },
+ "302442": {
+  "id": "302442",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 1",
+  "name": "Dominance apicale",
+  "text": "<p>Quel phénomène est décrit par le terme <b><i>dominance apicale</i></b> ?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>la croissance de la racine primaire se fait au détriment des racines secondaires</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>les feuilles situées au sommet d'une plante font plus de photosynthèse que celles proches du sol</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>les bourgeons latéraux proche du sommet de la tige poussent plus vite que ceux proche de la base</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>aucune des propositions n'est correcte</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "allOrNothing": true,
+  "shuffle": true
+ },
+ "302443": {
+  "id": "302443",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 1",
+  "name": "Elongation racinaire",
+  "text": "<p>Les racines croissent continuellement afin d'explorer de nouvelles régions du sol. Quel terme emploie-t-on pour décrire cette croissance?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>nodale</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>basale</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>apicale</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>latérale</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>séminale</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "allOrNothing": true,
+  "shuffle": true
+ },
+ "302444": {
+  "id": "302444",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 1",
+  "name": "Gravitropisme",
+  "text": "<p>Lors de la croissance, les racines peuvent se rediriger dans le sol. Vers quelle source se dirigent-elles lorsque leur croissance est dites <b>gravitropique</b>?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>le centre de la terre</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>les nutriments</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>l'humidité du sol</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>la surface de la terre</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>l'oxygène du sol</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "allOrNothing": true,
+  "shuffle": true
+ },
+ "302445": {
+  "id": "302445",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 1",
+  "name": "Hydrotropisme",
+  "text": "<p>Lors de la croissance, les racines peuvent se rediriger dans le sol. Vers quelle source se dirigent-elles lorsque leur croissance est dites <b>hydrotropique</b>?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>le centre de la terre</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>les nutriments</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>l'humidité du sol</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>la surface de la terre</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>l'oxygène du sol</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "allOrNothing": true,
+  "shuffle": true
+ },
+ "302446": {
+  "id": "302446",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 1",
+  "name": "Longueur racines",
+  "text": "<p>Après une trentaine de jours, un système racinaire de maïs peut atteindre quelle longueur totale (toutes les racines cumulées)?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>0,4 m</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>4 m</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>40 m</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>400 m</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>4000 m</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "allOrNothing": true,
+  "shuffle": true
+ },
+ "302447": {
+  "id": "302447",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 1",
+  "name": "Racines latérales",
+  "text": "<p>Dans quelle région de la racine primaire sont formée (en règle générale) les racines latérales?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>au hasard sur toute la longueur</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>proche de l'apex</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>proche de la base</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "allOrNothing": true,
+  "shuffle": true
+ },
+ "302448": {
+  "id": "302448",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 1",
+  "name": "Roles des feuilles",
+  "text": "<p>Parmi les propositions suivantes, quelles sont les fonctions des feuilles?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>Ancrage</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Reproduction sexuée</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Captage de la lumière</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Captage de l'eau du sol</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Assimilation du&nbsp;CO₂</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "allOrNothing": true,
+  "shuffle": true
+ },
+ "302449": {
+  "id": "302449",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 1",
+  "name": "Roles des racines",
+  "text": "<p>Parmi les propositions suivantes, quelles sont les fonctions du système racinaire?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>Ancrage</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Reproduction sexuée</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Captage de la lumière</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Captage de l'eau du sol</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Assimilation du&nbsp;CO₂</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "allOrNothing": true,
+  "shuffle": true
+ },
+ "302450": {
+  "id": "302450",
+  "type": "ordering",
+  "category": "Cours théorique/Cours 1",
+  "name": "evolution",
+  "text": "<p>Dans quel ordre sont apparus les différents groupes de végétaux?</p>",
+  "feedback": "",
+  "items": [
+   "bryophytes",
+   "ptéridophytes",
+   "gymnospermes",
+   "angiospermes"
+  ],
+  "layout": "horizontal"
+ },
+ "302465": {
+  "id": "302465",
+  "type": "ordering",
+  "category": "Cours théorique/Cours 1",
+  "name": "Evolution 2",
+  "text": "<p>Veuillez replacer dans l'ordre, de la plus ancienne à la plus récente, les innovations ci-dessous</p>",
+  "feedback": "",
+  "items": [
+   "photosynthèse",
+   "protection de l'embryon",
+   "système vasculaire",
+   "plantes à graines",
+   "plantes à fleurs"
+  ],
+  "layout": "horizontal"
+ },
+ "302488": {
+  "id": "302488",
+  "type": "ordering",
+  "category": "Cours théorique/Cours 1",
+  "name": "regions racinaires",
+  "text": "<p>Remettre dans l'ordre, en partant de la base vers les parties les plus apicales, les régions racinaires suivantes.&nbsp;</p>",
+  "feedback": "",
+  "items": [
+   "région subéreuse",
+   "région pilifère",
+   "région lisse",
+   "coiffe"
+  ],
+  "layout": "horizontal"
+ },
+ "302451": {
+  "id": "302451",
+  "type": "ordering",
+  "category": "Cours théorique/Cours 1",
+  "name": "Zones racinaires",
+  "text": "<p>Une racine est composée de plusieurs zone caractéristiques. Si on se déplace de l'apex vers la base de la racine, dans quelle ordre rencontre-t-on ces différentes zones?</p><p>Glissez-déposez les termes dans le bon ordre.</p>",
+  "feedback": "",
+  "items": [
+   "coiffe + apex",
+   "région lisse",
+   "région pillifère",
+   "région subéreuse"
+  ],
+  "layout": "horizontal"
+ },
+ "2372204": {
+  "id": "2372204",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 1",
+  "name": "autotrophe",
+  "text": "<p>Les plantes produisent elles-mêmes leur énergie via la photosynthèse. Quelle terme désigne cette caractéristique?&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "autotrophe",
+    "fraction": 100.0
+   },
+   {
+    "text": "*autotroph*",
+    "fraction": 100.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302474": {
+  "id": "302474",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 1",
+  "name": "auxine",
+  "text": "<p>Comment s'appelle l'hormone végétale impliquées dans le phénomène de dominance apical</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "*auxine*",
+    "fraction": 100.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302478": {
+  "id": "302478",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 1",
+  "name": "chemiotropism",
+  "text": "<p>Comment s'appelle de phénomène qui décrit la redirection de la croissance racinaire vers les zones du sol plus riche en nutriment?&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "*chemotropisme*",
+    "fraction": 100.0
+   },
+   {
+    "text": "*chemotropism*",
+    "fraction": 100.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302475": {
+  "id": "302475",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 1",
+  "name": "dominance apicale",
+  "text": "<p>Comment s'appelle le phénomène de répression de la croissance des rameaux latéraux sur une tige?&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "dominance apicale",
+    "fraction": 100.0
+   },
+   {
+    "text": "*dominance apical*",
+    "fraction": 100.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302479": {
+  "id": "302479",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 1",
+  "name": "gravitropisme (copie)",
+  "text": "<p>Comment s'appelle de phénomène qui décrit la redirection de la croissance racinaire vers le centre de la terre?&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "*gravitropisme*",
+    "fraction": 100.0
+   },
+   {
+    "text": "*gravitropism*",
+    "fraction": 100.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302477": {
+  "id": "302477",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 1",
+  "name": "hydrotropisme",
+  "text": "<p>Comment s'appelle de phénomène qui décrit la redirection de la croissance racinaire vers les zones plus humides du sol?&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "*hydrotropisme*",
+    "fraction": 100.0
+   },
+   {
+    "text": "*hydrotropism*",
+    "fraction": 100.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302462": {
+  "id": "302462",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 1",
+  "name": "limbe",
+  "text": "<p>Comment s'appelle la partie verte de la feuille?&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "limbe",
+    "fraction": 100.0
+   },
+   {
+    "text": "linbe",
+    "fraction": 70.0
+   },
+   {
+    "text": "lainbe",
+    "fraction": 40.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302460": {
+  "id": "302460",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 1",
+  "name": "méristème",
+  "text": "<p>Comment s'appelle le tissus responsable de la croissance de la plante, tant au niveau racinaire que caulinaire?&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "méristème",
+    "fraction": 100.0
+   },
+   {
+    "text": "meristeme",
+    "fraction": 100.0
+   },
+   {
+    "text": "méristeme",
+    "fraction": 100.0
+   },
+   {
+    "text": "meristème",
+    "fraction": 100.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302463": {
+  "id": "302463",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 1",
+  "name": "pseudo tige",
+  "text": "<p>Quel est le nom de la structure foliaire qui forme les pseudo-tige chez les monocotylédones?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "la gaine foliaire",
+    "fraction": 100.0
+   },
+   {
+    "text": "gaine foliaire",
+    "fraction": 100.0
+   },
+   {
+    "text": "une gaine foliaire",
+    "fraction": 100.0
+   },
+   {
+    "text": "la gaine",
+    "fraction": 80.0
+   },
+   {
+    "text": "une gaine",
+    "fraction": 80.0
+   },
+   {
+    "text": "gaine",
+    "fraction": 80.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302487": {
+  "id": "302487",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 1",
+  "name": "région pilifère",
+  "text": "<p>Comment s'appele la région racinaire où a lieu le développement des poils racinaires?&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "région pilifère",
+    "fraction": 100.0
+   },
+   {
+    "text": "r*gion* pilif*re*",
+    "fraction": 100.0
+   },
+   {
+    "text": "pilif*re*",
+    "fraction": 100.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302461": {
+  "id": "302461",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 1",
+  "name": "sessile",
+  "text": "<p>Quel terme est utilisé pour désigner une feuille qui n'a pas de pétiole?&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "sessile",
+    "fraction": 100.0
+   },
+   {
+    "text": "sesile",
+    "fraction": 50.0
+   },
+   {
+    "text": "cesile",
+    "fraction": 50.0
+   },
+   {
+    "text": "cecile",
+    "fraction": 50.0
+   },
+   {
+    "text": "cécile",
+    "fraction": 50.0
+   },
+   {
+    "text": "sécile",
+    "fraction": 50.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302552": {
+  "id": "302552",
+  "type": "ddimageortext",
+  "category": "Cours théorique/Cours 2",
+  "name": "formation tissus",
+  "text": "<p>Veuillez replacer correctement les éléments appropriés dans le schéma ci-dessous.</p>",
+  "feedback": "",
+  "background": "img/302552-screenshot-2019-04-23-at-13-600x400-53-20.png",
+  "drags": [
+   {
+    "no": 1,
+    "text": "protoderme",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 2,
+    "text": "procambium",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 3,
+    "text": "pericycle",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 4,
+    "text": "xylème",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 5,
+    "text": "épiderme",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 6,
+    "text": "sève organique",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 7,
+    "text": "sève minérale",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 8,
+    "text": "support",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 9,
+    "text": "remplissage",
+    "group": 1,
+    "infinite": false
+   }
+  ],
+  "drops": [
+   {
+    "no": 1,
+    "choice": 1,
+    "x": 40,
+    "y": 75
+   },
+   {
+    "no": 2,
+    "choice": 2,
+    "x": 35,
+    "y": 213
+   },
+   {
+    "no": 3,
+    "choice": 3,
+    "x": 229,
+    "y": 153
+   },
+   {
+    "no": 4,
+    "choice": 4,
+    "x": 246,
+    "y": 283
+   },
+   {
+    "no": 5,
+    "choice": 5,
+    "x": 233,
+    "y": 75
+   },
+   {
+    "no": 6,
+    "choice": 6,
+    "x": 447,
+    "y": 215
+   },
+   {
+    "no": 7,
+    "choice": 7,
+    "x": 444,
+    "y": 282
+   }
+  ]
+ },
+ "302553": {
+  "id": "302553",
+  "type": "ddimageortext",
+  "category": "Cours théorique/Cours 2",
+  "name": "formation tissus -2",
+  "text": "<p>Veuillez replacer correctement les éléments appropriés dans le schéma ci-dessous.</p>",
+  "feedback": "",
+  "background": "img/302553-screenshot-2019-03-20-at-10-600x400-16-29.png",
+  "drags": [
+   {
+    "no": 1,
+    "text": "méristème fondamental",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 2,
+    "text": "protoderme",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 3,
+    "text": "sclérenchyme",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 4,
+    "text": "collenchyme",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 5,
+    "text": "protection",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 6,
+    "text": "sève organique",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 7,
+    "text": "sève minérale",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 8,
+    "text": "divers",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 9,
+    "text": "support rigide",
+    "group": 1,
+    "infinite": false
+   }
+  ],
+  "drops": [
+   {
+    "no": 1,
+    "choice": 1,
+    "x": 19,
+    "y": 115
+   },
+   {
+    "no": 2,
+    "choice": 2,
+    "x": 20,
+    "y": 290
+   },
+   {
+    "no": 3,
+    "choice": 3,
+    "x": 227,
+    "y": 190
+   },
+   {
+    "no": 4,
+    "choice": 4,
+    "x": 227,
+    "y": 52
+   },
+   {
+    "no": 5,
+    "choice": 5,
+    "x": 432,
+    "y": 286
+   },
+   {
+    "no": 6,
+    "choice": 8,
+    "x": 434,
+    "y": 120
+   },
+   {
+    "no": 7,
+    "choice": 9,
+    "x": 434,
+    "y": 195
+   }
+  ]
+ },
+ "302545": {
+  "id": "302545",
+  "type": "ddmarker",
+  "category": "Cours théorique/Cours 2",
+  "name": "Anatomie tige",
+  "text": "<div><p>Dans l'image ci-dessous (une coupe radiale dans une tige de monocotylédone), veuillez replacer correctement les différents tissus. Il faut simplement glisser-déposer les différents termes sur les tissus correspondants (si le tissu correspondant est présent dans l'image). Attention, le marqueur de position se trouve au coin supérieur gauche de chaque étiquette.&nbsp;</p><p>Attention, il faut replacer les tissus à l'INTÉRIEUR DU <span style=\"color: rgb(239, 69, 64);\">CADRE</span> <span style=\"color: rgb(239, 69, 64);\">ROUGE.</span></p></div>",
+  "feedback": "",
+  "background": "img/302545-37332572415-493898059e-o-600x400.jpg",
+  "drags": [
+   {
+    "no": 1,
+    "text": "xylème",
+    "count": 1
+   },
+   {
+    "no": 2,
+    "text": "phloème",
+    "count": 1
+   },
+   {
+    "no": 3,
+    "text": "sclérenchyme",
+    "count": 1
+   },
+   {
+    "no": 4,
+    "text": "parenchyme",
+    "count": 1
+   }
+  ],
+  "zones": [
+   {
+    "shape": "rectangle",
+    "choice": 1,
+    "x": 220.0,
+    "y": 115.0,
+    "w": 160.0,
+    "h": 180.0
+   },
+   {
+    "shape": "rectangle",
+    "choice": 3,
+    "x": 100.0,
+    "y": 115.0,
+    "w": 60.0,
+    "h": 180.0
+   },
+   {
+    "shape": "rectangle",
+    "choice": 2,
+    "x": 140.0,
+    "y": 115.0,
+    "w": 90.0,
+    "h": 180.0
+   },
+   {
+    "shape": "rectangle",
+    "choice": 4,
+    "x": 350.0,
+    "y": 90.0,
+    "w": 240.0,
+    "h": 230.0
+   }
+  ]
+ },
+ "302544": {
+  "id": "302544",
+  "type": "ddmarker",
+  "category": "Cours théorique/Cours 2",
+  "name": "Tissus racine dicot",
+  "text": "<div><p>Dans l'image ci-dessous (une partie de coupe radiale dans une racine de dicotylédone), veuillez replacer correctement les différents tissus. Il faut simplement glisser-déposer les différents termes sur les tissus correspondants (si le tissu correspondant est présent dans l'image). Attention, le marqueur de position se trouve au coin supérieur gauche de chaque étiquette.&nbsp;</p></div>",
+  "feedback": "",
+  "background": "img/302544-34727536412-18b80f79d1-o-600x400.jpg",
+  "drags": [
+   {
+    "no": 1,
+    "text": "xylème",
+    "count": 1
+   },
+   {
+    "no": 2,
+    "text": "cortex",
+    "count": 1
+   },
+   {
+    "no": 3,
+    "text": "épiderme",
+    "count": 1
+   }
+  ],
+  "zones": [
+   {
+    "shape": "rectangle",
+    "choice": 1,
+    "x": 55.0,
+    "y": 55.0,
+    "w": 130.0,
+    "h": 130.0
+   },
+   {
+    "shape": "rectangle",
+    "choice": 2,
+    "x": 180.0,
+    "y": 0.0,
+    "w": 340.0,
+    "h": 220.0
+   },
+   {
+    "shape": "rectangle",
+    "choice": 3,
+    "x": 510.0,
+    "y": 0.0,
+    "w": 30.0,
+    "h": 220.0
+   }
+  ]
+ },
+ "302543": {
+  "id": "302543",
+  "type": "ddmarker",
+  "category": "Cours théorique/Cours 2",
+  "name": "Tissus racine monocot",
+  "text": "<div><p>Dans l'image ci-dessous (une partie de coupe radiale dans une racine de maïs), veuillez replacer correctement les différents tissus. Il faut simplement glisser-déposer les différents termes sur les tissus correspondants (si le tissu correspondant est présent dans l'image). Attention, le marqueur de position se trouve au coin supérieur gauche de chaque étiquette.&nbsp;</p></div>",
+  "feedback": "",
+  "background": "img/302543-screenshot-2019-03-11-at-09-600x400-07-07.png",
+  "drags": [
+   {
+    "no": 1,
+    "text": "xylème",
+    "count": 1
+   },
+   {
+    "no": 2,
+    "text": "stèle",
+    "count": 1
+   },
+   {
+    "no": 3,
+    "text": "cortex",
+    "count": 1
+   },
+   {
+    "no": 4,
+    "text": "epiderme",
+    "count": 1
+   }
+  ],
+  "zones": [
+   {
+    "shape": "rectangle",
+    "choice": 2,
+    "x": 0.0,
+    "y": 0.0,
+    "w": 310.0,
+    "h": 90.0
+   },
+   {
+    "shape": "rectangle",
+    "choice": 1,
+    "x": 0.0,
+    "y": 75.0,
+    "w": 310.0,
+    "h": 80.0
+   },
+   {
+    "shape": "rectangle",
+    "choice": 4,
+    "x": 0.0,
+    "y": 320.0,
+    "w": 310.0,
+    "h": 60.0
+   },
+   {
+    "shape": "rectangle",
+    "choice": 3,
+    "x": 0.0,
+    "y": 130.0,
+    "w": 310.0,
+    "h": 200.0
+   }
+  ]
+ },
+ "302548": {
+  "id": "302548",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 2",
+  "name": "méristème fondamental",
+  "text": "<p>Parmi les tissus ci-dessous, lesquels sont formés par le <b>méristème fondamental</b>?&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>épiderme</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>endoderme</p>",
+    "fraction": 50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>xylème</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>phloème</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>péricycle</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>cortex racinaire</p>",
+    "fraction": 50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>aucune de ces propositions&nbsp;</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "shuffle": true
+ },
+ "302549": {
+  "id": "302549",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 2",
+  "name": "procambium - tissus",
+  "text": "<p>Parmi les tissus ci-dessous, lesquels sont formés par le <b>procambium</b>?&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>épiderme</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>endoderme</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>xylème</p>",
+    "fraction": 33.33333,
+    "feedback": ""
+   },
+   {
+    "html": "<p>phloème</p>",
+    "fraction": 33.33333,
+    "feedback": ""
+   },
+   {
+    "html": "<p>péricycle</p>",
+    "fraction": 33.33333,
+    "feedback": ""
+   },
+   {
+    "html": "<p>cortex racinaire</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>aucune de ces propositions&nbsp;</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "shuffle": true
+ },
+ "302547": {
+  "id": "302547",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 2",
+  "name": "protoderme - tissus",
+  "text": "<p>Parmi les tissus ci-dessous, lesquels sont formé par le protoderme?&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>épiderme</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>endoderme</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>xylème</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>phloème</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>péricycle</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>cortex racinaire</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>aucune de ces propositions&nbsp;</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "shuffle": true
+ },
+ "302541": {
+  "id": "302541",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 2",
+  "name": "tige monocot-dicot",
+  "text": "<p>Parmi les propositions ci-dessous, veuillez sélectionner celle(s) qui est(sont) propre(s) à une tige de monocotylée (au contraire d'une tige de de dicotylée).&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>il y a présence de collenchyme sous-épidermique</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>il y a présence de procambium dans les cordons criblo-vasculaires</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>les cordons criblo-vasculaires sont répartis de manière uniforme dans le cortex&nbsp;</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>le parenchyme est améatique</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>les cordons criblo-vasculaires ne contiennent pas de tissus xylémien</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "shuffle": true
+ },
+ "302550": {
+  "id": "302550",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 2",
+  "name": "tige monocot-dicot - 2",
+  "text": "<p>Parmi les propositions ci-dessous, veuillez sélectionner celle(s) qui est(sont) propre(s) à une tige de dicotylée (au contraire d'une tige de de monocotylée).&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>il y a présence de collenchyme sous-épidermique</p>",
+    "fraction": 50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>il y a présence de procambium dans les cordons criblo-vasculaires</p>",
+    "fraction": 50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>les cordons criblo-vasculaires sont répartis de manière uniforme dans le cortex&nbsp;</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>le parenchyme est améatique</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>les cordons criblo-vasculaires ne contiennent pas de tissus xylémien</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "shuffle": true
+ },
+ "302536": {
+  "id": "302536",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 2",
+  "name": "type cellules cortex",
+  "text": "<p>Dans la liste ci-dessous, veuillez cocher les types cellulaires que l'on peut retrouver dans la cortex racinaire.&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>parenchyme</p>",
+    "fraction": 50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>sclérenchyme</p>",
+    "fraction": 50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>collenchyme</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>xylème</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>phloème</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "shuffle": true
+ },
+ "302551": {
+  "id": "302551",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 2",
+  "name": "cordon - schlérenchyme",
+  "text": "<p>Quelle type cellulaire retrouve-t-on souvent aux extrémités des cordons criblo-vasculaires?&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>du parenchyme</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>du sclérenchyme</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>du collenchyme</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>aucune de ces propositions n'est correcte</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "allOrNothing": true,
+  "shuffle": true
+ },
+ "302535": {
+  "id": "302535",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 2",
+  "name": "formation xyleme",
+  "text": "<p>Dans les racines, la formation des vaisseaux de xylème est dites <b>centripède. </b>Qu'est ce que cela signifie?&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>les vaisseaux les plus jeunes se trouvent vers l'extérieur de la racine</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>les vaisseaux les plus jeunes se trouvent vers l'intérieur de la racine</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>aucune des réponse n'est correcte</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>les vaisseaux les plus jeunes se trouvent vers l'apex de la racine</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>les vaisseaux les plus agés se trouvent vers l'apex de la racine</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "allOrNothing": true,
+  "shuffle": true
+ },
+ "302537": {
+  "id": "302537",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 2",
+  "name": "identification - 1 (copie)",
+  "text": "<p><img src=\"{IMG}/img/302537-34850808736-50285d5634-z.jpg\" alt=\"\" width=\"315\" height=\"299\" role=\"presentation\" class=\"img-responsive atto_image_button_text-bottom\"></p><p>De quel organe provient la coupe ci-dessus?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>aucune de ces propositions n'est correcte</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Une tige de dicotylédone</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Une racine de dicotylédone</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Une tige de monocotylédone</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Une racine de monocotylédone</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "allOrNothing": true,
+  "shuffle": true
+ },
+ "302538": {
+  "id": "302538",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 2",
+  "name": "identification - 2",
+  "text": "<p><img src=\"{IMG}/img/302538-34731656652-e7ff761078-z.jpg\" alt=\"\" width=\"470\" height=\"357\" role=\"presentation\" class=\"img-responsive atto_image_button_text-bottom\"></p><p>De quel organe provient la coupe ci-dessus?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>aucune de ces propositions n'est correcte</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Une tige de dicotylédone</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Une racine de dicotylédone</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Une tige de monocotylédone</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Une racine de monocotylédone</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "allOrNothing": true,
+  "shuffle": true
+ },
+ "302539": {
+  "id": "302539",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 2",
+  "name": "identification - 3",
+  "text": "<p><img src=\"{IMG}/img/302539-35165045414-1a76195247-z.jpg\" alt=\"\" width=\"357\" height=\"357\" role=\"presentation\" class=\"img-responsive atto_image_button_text-bottom\"></p><p>De quel organe provient la coupe ci-dessus?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>aucune de ces propositions n'est correcte</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Une tige de dicotylédone</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Une racine de dicotylédone</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Une tige de monocotylédone</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Une racine de monocotylédone</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "allOrNothing": true,
+  "shuffle": true
+ },
+ "302540": {
+  "id": "302540",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 2",
+  "name": "identification - 4",
+  "text": "<p><img src=\"{IMG}/img/302540-34877702935-f146f60777-k.jpg\" alt=\"\" width=\"651\" height=\"367\" role=\"presentation\" class=\"img-responsive atto_image_button_text-bottom\"></p><p>De quel organe provient la coupe ci-dessus?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>aucune de ces propositions n'est correcte</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Une tige de dicotylédone</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Une racine de dicotylédone</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Une tige de monocotylédone</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Une racine de monocotylédone</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "allOrNothing": true,
+  "shuffle": true
+ },
+ "302528": {
+  "id": "302528",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 2",
+  "name": "cellules-1",
+  "text": "<p>Trois types cellulaires caractéristiques sont formés par les méristèmes. Comment se nomme le type cellulaire qui présente un épaississement important des parois secondaires?&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "le sclérenchyme",
+    "fraction": 100.0
+   },
+   {
+    "text": "sclérenchyme",
+    "fraction": 100.0
+   },
+   {
+    "text": "schl*rench*me",
+    "fraction": 80.0
+   },
+   {
+    "text": "le schl*rench*me",
+    "fraction": 0.0
+   },
+   {
+    "text": "le scl*rench*me",
+    "fraction": 0.0
+   },
+   {
+    "text": "scl*rench*me",
+    "fraction": 0.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302529": {
+  "id": "302529",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 2",
+  "name": "cellules-2",
+  "text": "<p>Trois types cellulaires caractéristiques sont formés par les méristèmes. Comment se nomme le type cellulaire qui ne présente pas d'épaississement des parois et peut contenir des méas?&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "le parenchyme",
+    "fraction": 100.0
+   },
+   {
+    "text": "parenchyme",
+    "fraction": 100.0
+   },
+   {
+    "text": "parench*me",
+    "fraction": 80.0
+   },
+   {
+    "text": "le parench*me",
+    "fraction": 0.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302530": {
+  "id": "302530",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 2",
+  "name": "cellules-3",
+  "text": "<p>Trois types cellulaires caractéristiques sont formés par les méristèmes. Comment se nomme le type cellulaire qui présente un faible épaississement des parois primaires et ne contiens pas de méas?&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "le collenchyme",
+    "fraction": 100.0
+   },
+   {
+    "text": "collenchyme",
+    "fraction": 100.0
+   },
+   {
+    "text": "co**ench*me",
+    "fraction": 80.0
+   },
+   {
+    "text": "le co**ench*me",
+    "fraction": 0.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302525": {
+  "id": "302525",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 2",
+  "name": "coiffe",
+  "text": "<p>Comment s'appelle la <b>structure qui protège l'apex racinaire </b>lors de sa croissance dans le sol?&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "coiffe racinaire",
+    "fraction": 100.0
+   },
+   {
+    "text": "la coiffe racinaire",
+    "fraction": 100.0
+   },
+   {
+    "text": "coiffe",
+    "fraction": 100.0
+   },
+   {
+    "text": "la coiffe",
+    "fraction": 100.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302531": {
+  "id": "302531",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 2",
+  "name": "phloeme",
+  "text": "<p>Comment s'appelle le tissu complexe qui transporte la sève organique?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "le phloème",
+    "fraction": 100.0
+   },
+   {
+    "text": "phloème",
+    "fraction": 100.0
+   },
+   {
+    "text": "phloeme",
+    "fraction": 90.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302527": {
+  "id": "302527",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 2",
+  "name": "procambium",
+  "text": "<p>Quel est le nom du tissus méristèmatique qui forme <b>les tissus conducteurs</b>?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "le procambium",
+    "fraction": 100.0
+   },
+   {
+    "text": "procambium",
+    "fraction": 100.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302526": {
+  "id": "302526",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 2",
+  "name": "protoderme",
+  "text": "<p>Quel est le nom du structure méristèmatique qui forme <b>l'épiderme</b>?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "le protoderme",
+    "fraction": 100.0
+   },
+   {
+    "text": "protoderme",
+    "fraction": 100.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302534": {
+  "id": "302534",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 2",
+  "name": "racines latérales",
+  "text": "<p>A partir de quelle assise cellulaire sont formées <b>les racines latérales</b>?&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "Le péricycle",
+    "fraction": 100.0
+   },
+   {
+    "text": "péricycle",
+    "fraction": 100.0
+   },
+   {
+    "text": "pericycle",
+    "fraction": 90.0
+   },
+   {
+    "text": "le pericycle",
+    "fraction": 90.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302533": {
+  "id": "302533",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 2",
+  "name": "Trichomes",
+  "text": "<p>A partir de quelle assise cellulaire sont formé les trichome?&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "L'épiderme",
+    "fraction": 100.0
+   },
+   {
+    "text": "épiderme",
+    "fraction": 100.0
+   },
+   {
+    "text": "epiderme",
+    "fraction": 100.0
+   },
+   {
+    "text": "l'epiderme",
+    "fraction": 100.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302532": {
+  "id": "302532",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 2",
+  "name": "xyleme",
+  "text": "<p>Comment s'appelle le tissu complexe qui transporte la sève inorganique?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "le xylème",
+    "fraction": 100.0
+   },
+   {
+    "text": "xylème",
+    "fraction": 100.0
+   },
+   {
+    "text": "xyleme",
+    "fraction": 90.0
+   },
+   {
+    "text": "le xyleme",
+    "fraction": 90.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302542": {
+  "id": "302542",
+  "type": "wordselect",
+  "category": "Cours théorique/Cours 2",
+  "name": "cellules par tissus",
+  "text": "<ol><li><b>Cordon criblo-vasculaires: </b><span style=\"color: rgb(125, 159, 211);\">[élément de tube criblé]</span> / <span style=\"color: rgb(125, 159, 211);\">[trachée xylèmienne]</span> / <span style=\"color: rgb(125, 159, 211);\">collenchyme</span> / <span style=\"color: rgb(125, 159, 211);\">trichome</span>&nbsp;<br><br></li><li><b>Stèle racinaire:</b> <span style=\"color: rgb(125, 159, 211);\">collenchyme</span> / <span style=\"color: rgb(125, 159, 211);\">[sclérechyme]</span> / <span style=\"color: rgb(125, 159, 211);\">aérenchyme</span> / <span style=\"color: rgb(125, 159, 211);\">[parenchyme]<br><br></span></li><li><span style=\"color: rgb(51, 51, 51);\"><b>Tige de dicotylédones:</b>&nbsp;<span style=\"color: rgb(125, 159, 211);\">[collenchyme]</span><span style=\"color: rgb(125, 159, 211);\"> </span>/ <span style=\"color: rgb(125, 159, 211);\">[sclérenchyme] </span>/ <span style=\"color: rgb(125, 159, 211);\">[parenchyme]<br></span></span></li></ol>",
+  "feedback": "",
+  "intro": "<p>Pour chacun des tissus et organes ci-dessous, veuillez cliquez sur les types cellulaires (en bleu) que l'ont peut y retrouver.</p>",
+  "delims": "[]"
+ },
+ "302546": {
+  "id": "302546",
+  "type": "wordselect",
+  "category": "Cours théorique/Cours 2",
+  "name": "fonctions de tissus",
+  "text": "<p><b><br></b></p><ol>\n\n\n  \n<li><b>Transport de la sève organique:<span style=\"color: rgb(125, 159, 211);\"> </span></b><span style=\"color: rgb(125, 159, 211);\">[phloème] </span>/ <span style=\"color: rgb(125, 159, 211);\">collenchyme</span>&nbsp;/ <span style=\"color: rgb(125, 159, 211);\">xylème</span> / <span style=\"color: rgb(125, 159, 211);\">sclérenchyme</span><br><br></li>\n\n<li><b>Transport de la sève minérale: </b> <span style=\"color: rgb(125, 159, 211);\">phloème</span> / <span style=\"color: rgb(125, 159, 211);\">collenchyme</span>&nbsp;/<span style=\"color: rgb(125, 159, 211);\"> [xylème] </span>/ <span style=\"color: rgb(125, 159, 211);\">sclérenchyme<br><br></span></li>\n\n<li><b>Support et flexibilité: </b> <span style=\"color: rgb(125, 159, 211);\">phloème</span>&nbsp;/ <span style=\"color: rgb(125, 159, 211);\">[collenchyme]</span>&nbsp;/&nbsp;<span style=\"color: rgb(125, 159, 211);\">xylème</span>&nbsp;/&nbsp;<span style=\"color: rgb(125, 159, 211);\">sclérenchyme</span><br><br></li>\n\n<li><b>Support et rigidité:&nbsp;</b><span style=\"color: rgb(125, 159, 211);\">phloème</span>&nbsp;/&nbsp;<span style=\"color: rgb(125, 159, 211);\">collenchyme</span>&nbsp;/<span>&nbsp;<span style=\"color: rgb(125, 159, 211);\">xylème</span>&nbsp;</span>/ <span style=\"color: rgb(125, 159, 211);\">[sclérenchyme]</span><br><br></li>\n\n</ol>",
+  "feedback": "",
+  "intro": "<p>Pour chacun des rôles ou functions ci-dessous, veuillez cliquez sur le tissu ou structure correspondant (en bleu).</p>",
+  "delims": "[]"
+ },
+ "302627": {
+  "id": "302627",
+  "type": "combined",
+  "category": "Cours théorique/Cours 3",
+  "name": "anatomie - flux - 1",
+  "text": "<p>Toutes autres choses étant égales, si on augmente le nombre de couches de cellules de <b>cortex</b>, quel sera l'effet sur le <b>flux d'eau radial</b>?&nbsp;</p><p>[[1:selectmenu:1]]</p><p>Pourquoi?&nbsp;</p><p>[[2:selectmenu:1]]</p>",
+  "feedback": "",
+  "subs": {
+   "1": {
+    "type": "select",
+    "options": [
+     "il est plus difficile",
+     "il est plus facile",
+     "il n'y a pas d'effet"
+    ]
+   },
+   "2": {
+    "type": "select",
+    "options": [
+     "le chemin pour atteindre les vaisseaux de xylème est plus long",
+     "il y a des barrières apoplastiques supplémentaires",
+     "la surface de contact avec le sol est plus grand",
+     "le nombre de chemins possibles pour l'eau augmente",
+     "le nombre de chemins possibles pour l'eau diminue"
+    ]
+   }
+  }
+ },
+ "302630": {
+  "id": "302630",
+  "type": "combined",
+  "category": "Cours théorique/Cours 3",
+  "name": "anatomie - flux - 2",
+  "text": "<p>Toutes autres choses étant égales, si on augmente la proportion <b>d'aérenchyme</b>, quel sera l'effet sur le <b>flux d'eau radial</b>?&nbsp;</p><p>[[1:selectmenu:1]]</p><p>Pourquoi?&nbsp;</p><p>[[2:selectmenu:1]]</p>",
+  "feedback": "",
+  "subs": {
+   "1": {
+    "type": "select",
+    "options": [
+     "il est plus difficile",
+     "il est plus facile",
+     "il n'y a pas d'effet"
+    ]
+   },
+   "2": {
+    "type": "select",
+    "options": [
+     "le nombre de chemins possibles pour l'eau diminue",
+     "il y a des barrières apoplastiques supplémentaires",
+     "la surface de contact avec le sol est plus grand",
+     "le nombre de chemins possibles pour l'eau augmente",
+     "le chemin pour atteindre les vaisseaux de xylème est plus long"
+    ]
+   }
+  }
+ },
+ "302633": {
+  "id": "302633",
+  "type": "combined",
+  "category": "Cours théorique/Cours 3",
+  "name": "anatomie - flux - 2 (copie)",
+  "text": "<p>Toutes autres choses étant égales, si on augmente le nombre de vaisseaux de <b>métaxylème</b>, quel sera l'effet sur le <b>flux d'eau axial</b>?&nbsp;</p><p>[[1:selectmenu:1]]</p><p>Pourquoi?&nbsp;</p><p>[[2:selectmenu:1]]</p>",
+  "feedback": "",
+  "subs": {
+   "1": {
+    "type": "select",
+    "options": [
+     "il est plus facile",
+     "il est plus difficile",
+     "il n'y a pas d'effet"
+    ]
+   },
+   "2": {
+    "type": "select",
+    "options": [
+     "le nombre de chemins possibles pour l'eau augmente",
+     "il y a des barrières apoplastiques supplémentaires",
+     "la surface de contact avec le sol est plus grand"
+    ]
+   }
+  }
+ },
+ "302594": {
+  "id": "302594",
+  "type": "combined",
+  "category": "Cours théorique/Cours 3",
+  "name": "positions stomates",
+  "text": "<p>De quel coté de la feuille se trouve principalement les stomates chez les dicotylédones ?</p><p>[[1:selectmenu:1]]<p>Quelle est la raison de cette disposition?&nbsp;</p><p>[[2:selectmenu:1]]</p></p>",
+  "feedback": "",
+  "subs": {
+   "1": {
+    "type": "select",
+    "options": [
+     "abaxiale",
+     "adaxiale",
+     "les deux"
+    ]
+   },
+   "2": {
+    "type": "select",
+    "options": [
+     "la radiation solaire y est moins importante",
+     "la concentration en CO₂ y est plus élévée",
+     "l'humidité y est plus importante",
+     "aucune de ces réponses",
+     "la chaleur y est plus importante"
+    ]
+   }
+  }
+ },
+ "302689": {
+  "id": "302689",
+  "type": "ddimageortext",
+  "category": "Cours théorique/Cours 3",
+  "name": "assises initiales",
+  "text": "<p>Placez correctement les termes adéquats dans la figure suivante.</p>",
+  "feedback": "",
+  "background": "img/302689-screenshot-2019-04-24-at-15-600x400-49-46.png",
+  "drags": [
+   {
+    "no": 1,
+    "text": "procambium",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 2,
+    "text": "protoderme",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 3,
+    "text": "cambium",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 4,
+    "text": "phloème secondaire",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 5,
+    "text": "cellules initiales fusiformes",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 6,
+    "text": "aucune de ces propositions",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 7,
+    "text": "parenchyme",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 8,
+    "text": "liège",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 9,
+    "text": "xylème primaire",
+    "group": 1,
+    "infinite": false
+   }
+  ],
+  "drops": [
+   {
+    "no": 1,
+    "choice": 1,
+    "x": 214,
+    "y": 28
+   },
+   {
+    "no": 2,
+    "choice": 3,
+    "x": 88,
+    "y": 159
+   },
+   {
+    "no": 3,
+    "choice": 7,
+    "x": 208,
+    "y": 344
+   },
+   {
+    "no": 4,
+    "choice": 5,
+    "x": 19,
+    "y": 257
+   },
+   {
+    "no": 5,
+    "choice": 6,
+    "x": 204,
+    "y": 257
+   }
+  ]
+ },
+ "302690": {
+  "id": "302690",
+  "type": "ddimageortext",
+  "category": "Cours théorique/Cours 3",
+  "name": "assises initiales (copie)",
+  "text": "<p>Placez correctement les termes adéquats dans la figure suivante.</p>",
+  "feedback": "",
+  "background": "img/302690-screenshot-2019-04-24-at-15-600x400-56-59.png",
+  "drags": [
+   {
+    "no": 1,
+    "text": "procambium",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 2,
+    "text": "protoderme",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 3,
+    "text": "phellogène",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 4,
+    "text": "phloème secondaire",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 5,
+    "text": "cellules initiales fusiformes",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 6,
+    "text": "aucune de ces propositions",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 7,
+    "text": "l'intérieur",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 8,
+    "text": "liège",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 9,
+    "text": "phelloderme",
+    "group": 1,
+    "infinite": false
+   }
+  ],
+  "drops": [
+   {
+    "no": 1,
+    "choice": 6,
+    "x": 214,
+    "y": 28
+   },
+   {
+    "no": 2,
+    "choice": 3,
+    "x": 88,
+    "y": 159
+   },
+   {
+    "no": 3,
+    "choice": 7,
+    "x": 208,
+    "y": 344
+   },
+   {
+    "no": 4,
+    "choice": 8,
+    "x": 19,
+    "y": 257
+   },
+   {
+    "no": 5,
+    "choice": 9,
+    "x": 204,
+    "y": 257
+   }
+  ]
+ },
+ "302691": {
+  "id": "302691",
+  "type": "ddimageortext",
+  "category": "Cours théorique/Cours 3",
+  "name": "bois printemps/été",
+  "text": "<p>Placez correctement les termes adéquats dans la figure suivante.</p>",
+  "feedback": "",
+  "background": "img/302691-screenshot-2019-04-24-at-16-600x400-02-57.png",
+  "drags": [
+   {
+    "no": 1,
+    "text": "cernes annuels",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 2,
+    "text": "rayons internes",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 3,
+    "text": "l'été",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 4,
+    "text": "l'automne",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 5,
+    "text": "l'hivers",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 6,
+    "text": "vaisseaux larges",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 7,
+    "text": "vaisseaux étroits",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 8,
+    "text": "aucune de ces propositions",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 9,
+    "text": "vaisseaux embolisés",
+    "group": 1,
+    "infinite": false
+   }
+  ],
+  "drops": [
+   {
+    "no": 1,
+    "choice": 1,
+    "x": 99,
+    "y": 142
+   },
+   {
+    "no": 2,
+    "choice": 3,
+    "x": 192,
+    "y": 351
+   },
+   {
+    "no": 3,
+    "choice": 7,
+    "x": 196,
+    "y": 258
+   },
+   {
+    "no": 4,
+    "choice": 6,
+    "x": 22,
+    "y": 260
+   }
+  ]
+ },
+ "302588": {
+  "id": "302588",
+  "type": "ddmarker",
+  "category": "Cours théorique/Cours 3",
+  "name": "Anatomie feuille",
+  "text": "<p><div><p>Dans l'image ci-dessous (une coupe radiale dans une feuille de dicotylédone), veuillez replacer correctement les différents tissus. Il faut simplement glisser-déposer les différents termes sur les tissus correspondants (si le tissu correspondant est présent dans l'image). Attention, le marqueur de position se trouve au coin supérieur gauche de chaque étiquette.&nbsp;</p></div></p>",
+  "feedback": "",
+  "background": "img/302588-screenshot-2019-03-07-at-20-600x400-42-28.png",
+  "drags": [
+   {
+    "no": 1,
+    "text": "épiderme adaxial",
+    "count": 1
+   },
+   {
+    "no": 2,
+    "text": "parenchyme spongieux",
+    "count": 1
+   },
+   {
+    "no": 3,
+    "text": "cordon criblo-vasculaire",
+    "count": 2
+   },
+   {
+    "no": 4,
+    "text": "parenchyme palissadique",
+    "count": 1
+   }
+  ],
+  "zones": [
+   {
+    "shape": "rectangle",
+    "choice": 1,
+    "x": 0.0,
+    "y": 7.0,
+    "w": 600.0,
+    "h": 23.0
+   },
+   {
+    "shape": "rectangle",
+    "choice": 2,
+    "x": 0.0,
+    "y": 140.0,
+    "w": 600.0,
+    "h": 130.0
+   },
+   {
+    "shape": "rectangle",
+    "choice": 4,
+    "x": 0.0,
+    "y": 30.0,
+    "w": 600.0,
+    "h": 110.0
+   },
+   {
+    "shape": "circle",
+    "choice": 3,
+    "x": 252.0,
+    "y": 134.0,
+    "r": 40.0
+   },
+   {
+    "shape": "circle",
+    "choice": 3,
+    "x": 460.0,
+    "y": 130.0,
+    "r": 40.0
+   }
+  ]
+ },
+ "302678": {
+  "id": "302678",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 3",
+  "name": "formation cambium racines",
+  "text": "<p>A partir de quelle·s assise·s cellulaires est formé le <b>cambium dans les racines?</b></p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>procambium</p>",
+    "fraction": -50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>parenchyme</p>",
+    "fraction": 50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>pericycle</p>",
+    "fraction": 50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>xylème</p>",
+    "fraction": -50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>phloème</p>",
+    "fraction": -50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>endoderme</p>",
+    "fraction": -50.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "shuffle": true
+ },
+ "302679": {
+  "id": "302679",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 3",
+  "name": "formation cambium tige",
+  "text": "<p>A partir de quelle·s assise·s cellulaires est formé le <b>cambium dans les tiges?</b></p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>procambium</p>",
+    "fraction": 50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>parenchyme</p>",
+    "fraction": 50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>pericycle</p>",
+    "fraction": -50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>xylème</p>",
+    "fraction": -50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>phloème</p>",
+    "fraction": -50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>gaine péri-fasciculaire</p>",
+    "fraction": -50.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "shuffle": true
+ },
+ "302681": {
+  "id": "302681",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 3",
+  "name": "formation phellogène racines",
+  "text": "<p>A partir de quelle·s assise·s cellulaires est formé le <b>phellogène dans les racines?</b></p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>procambium</p>",
+    "fraction": -50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>parenchyme</p>",
+    "fraction": -50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>pericycle</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>épiderme</p>",
+    "fraction": -50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>exoderme</p>",
+    "fraction": -50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>endoderme</p>",
+    "fraction": -50.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "shuffle": true
+ },
+ "302680": {
+  "id": "302680",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 3",
+  "name": "formation phellogène tiges",
+  "text": "<p>A partir de quelle·s assise·s cellulaires est formé le <b>phellogène dans les tiges?</b></p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>procambium</p>",
+    "fraction": -50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>parenchyme</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>pericycle</p>",
+    "fraction": -50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>épiderme</p>",
+    "fraction": -50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>exoderme</p>",
+    "fraction": -50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>endoderme</p>",
+    "fraction": -50.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "shuffle": true
+ },
+ "302685": {
+  "id": "302685",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 3",
+  "name": "role rayons mdédulaires",
+  "text": "<p>Quel·s est·sont le·s rôle·s des <b>rayons médullaires et rayons internes</b>?&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>stockage de nutriments</p>",
+    "fraction": -50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>support mécanique</p>",
+    "fraction": -50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>aucun de ces propositions</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>formation de racines latérales</p>",
+    "fraction": -50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>photosynthèse</p>",
+    "fraction": -50.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "shuffle": true
+ },
+ "302593": {
+  "id": "302593",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 3",
+  "name": "role stomatyes",
+  "text": "<p>Pour quelle·s raison·s la plante régule-t-elle l'ouverture des stomates?&nbsp;&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>réguler l'entrée de&nbsp;CO₂</p>",
+    "fraction": 50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>réguler l'entrée de&nbsp;H₂O</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>réguler la perte de&nbsp;H₂O</p>",
+    "fraction": 50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>réguler la sortie de&nbsp;CO₂</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>réguler l'absorption de lumière</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "shuffle": true
+ },
+ "302687": {
+  "id": "302687",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 3",
+  "name": "tissus ecorce",
+  "text": "<p>Quel(s) tissu(s) est(sont) compris dans <b>l'écorce des tiges?</b></p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>liber</p>",
+    "fraction": 33.33333,
+    "feedback": ""
+   },
+   {
+    "html": "<p>xylème primaire</p>",
+    "fraction": -50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>liège</p>",
+    "fraction": 33.33333,
+    "feedback": ""
+   },
+   {
+    "html": "<p>procambium</p>",
+    "fraction": -50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>parenchyme</p>",
+    "fraction": 33.33333,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "shuffle": true
+ },
+ "302584": {
+  "id": "302584",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 3",
+  "name": "identification - 1",
+  "text": "<p><img src=\"{IMG}/img/302584-36203840523-b9cee5ed46-z.jpg\" alt=\"\" width=\"640\" height=\"361\" role=\"presentation\" class=\"img-responsive atto_image_button_text-bottom\"></p><p>De quel organe provient la coupe ci-dessus?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>Une feuille de dicotylédone</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Une feuille de monocotylédone</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Une tige de dicotylédone</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Une racine de dicotylédone</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Une tige de monocotylédone</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Une racine de monocotylédone</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "allOrNothing": true,
+  "shuffle": true
+ },
+ "302585": {
+  "id": "302585",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 3",
+  "name": "identification - 4 (copie)",
+  "text": "<p><img src=\"{IMG}/img/302585-37473345581-1f39bfd327-z.jpg\" alt=\"\" width=\"299\" height=\"139\" role=\"presentation\" class=\"img-responsive atto_image_button_text-bottom\"></p><p>De quel organe provient la coupe ci-dessus?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>Une feuille de dicotylédone</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Une feuille de monocotylédone</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Une tige de dicotylédone</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Une racine de dicotylédone</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Une tige de monocotylédone</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Une racine de monocotylédone</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "allOrNothing": true,
+  "shuffle": true
+ },
+ "302589": {
+  "id": "302589",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 3",
+  "name": "ouverture stomate",
+  "text": "<p>Par quelle mécanisme s'ouvrent et se ferment les <b>stomates</b>?&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>changement de turgescence des cellules de garde</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>changement de turgescence des cellules annexes</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>changement de turgescence de l'ostiole</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>aucune de ces réponse n'est correcte</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>changement de turgescence des cellules compagnes</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "allOrNothing": true,
+  "shuffle": true
+ },
+ "302591": {
+  "id": "302591",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 3",
+  "name": "role parenchyme palissadique",
+  "text": "<p>Quel est le rôle principal du parenchyme palissadique?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>la photosynthèse</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>le transfers de&nbsp;CO₂</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>la protection de la feuille</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>remplissage</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>aucune de ces propositions n'est correcte</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "allOrNothing": true,
+  "shuffle": true
+ },
+ "302586": {
+  "id": "302586",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 3",
+  "name": "stomates - cellules",
+  "text": "<p>Comment s'appelle les cellules qui sont responsables de l'ouverture et fermeture des stomates?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>les cellules de garde</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>les cellules compagnes</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>les tubes criblés</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>les éléments de vaisseau</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>les trichomes</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "allOrNothing": true,
+  "shuffle": true
+ },
+ "302688": {
+  "id": "302688",
+  "type": "ordering",
+  "category": "Cours théorique/Cours 3",
+  "name": "ordre tissus",
+  "text": "<p>Replacez les tissus suivants dans le bon ordre, depuis le centre de la racine jusqu'à sa périphérie.&nbsp;</p>",
+  "feedback": "",
+  "items": [
+   "xylème primaire (age = 2 ans)",
+   "xylème secondaire (age = 2 ans)",
+   "xylème secondaire (age = 1 an)",
+   "cambium",
+   "phloème secondaire (age = 1 an)",
+   "phellogène",
+   "liège"
+  ],
+  "layout": "horizontal"
+ },
+ "302692": {
+  "id": "302692",
+  "type": "ordering",
+  "category": "Cours théorique/Cours 3",
+  "name": "ordre tissus (copie)",
+  "text": "<p>Replacez les tissus suivants dans le bon ordre, depuis l'extérieur de la tige jusqu'à sa périphérie.&nbsp;</p>",
+  "feedback": "",
+  "items": [
+   "liège",
+   "phelloderme",
+   "phloème secondaire (age = 1 an)",
+   "cambium",
+   "xylème secondaire (age = 1 an)",
+   "xylème secondaire (age = 2 ans)",
+   "xylème primaire (age = 2 ans)"
+  ],
+  "layout": "horizontal"
+ },
+ "302682": {
+  "id": "302682",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 3",
+  "name": "aubier",
+  "text": "<p>Quel est le nom donné au xylème secondaire vivant?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "aubier",
+    "fraction": 100.0
+   },
+   {
+    "text": "l'aubier",
+    "fraction": 100.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302686": {
+  "id": "302686",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 3",
+  "name": "biomasse",
+  "text": "<p>Selon vous, dans un arbre d'une vingtaine d'année, quel est le tissus représentant le plus de biomasse?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "le xylème secondaire",
+    "fraction": 100.0
+   },
+   {
+    "text": "le xyl*me secondaire",
+    "fraction": 100.0
+   },
+   {
+    "text": "xyl*me",
+    "fraction": 50.0
+   },
+   {
+    "text": "le  xyl*me",
+    "fraction": 50.0
+   },
+   {
+    "text": "xyl*me secondaire",
+    "fraction": 100.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302683": {
+  "id": "302683",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 3",
+  "name": "duramen",
+  "text": "<p>Quel est le nom donné au xylème secondaire mort?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "duramen",
+    "fraction": 100.0
+   },
+   {
+    "text": "le duramen",
+    "fraction": 100.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302684": {
+  "id": "302684",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 3",
+  "name": "liber",
+  "text": "<p>Quel est le nom donné au phloème secondaire ?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "liber",
+    "fraction": 100.0
+   },
+   {
+    "text": "le liber",
+    "fraction": 100.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302592": {
+  "id": "302592",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 3",
+  "name": "mesophylle",
+  "text": "<p>Comment s'appelle le tissus fondamental présent entre les deux couches d'épiderme dans les feuilles?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "le mesophylle",
+    "fraction": 100.0
+   },
+   {
+    "text": "m*sophylle",
+    "fraction": 100.0
+   },
+   {
+    "text": "mésophylle",
+    "fraction": 100.0
+   },
+   {
+    "text": "le mésophylle",
+    "fraction": 100.0
+   },
+   {
+    "text": "le mesophyle",
+    "fraction": 80.0
+   },
+   {
+    "text": "mesophyle",
+    "fraction": 80.0
+   },
+   {
+    "text": "mésophyle",
+    "fraction": 70.0
+   },
+   {
+    "text": "le mésophyle",
+    "fraction": 70.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302597": {
+  "id": "302597",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 3",
+  "name": "nom apoplaste",
+  "text": "<p>Comment appele-t-on le continuum des parois cellulaires végétales ?&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "apoplasme",
+    "fraction": 100.0
+   },
+   {
+    "text": "l'apoplaste",
+    "fraction": 100.0
+   },
+   {
+    "text": "l'apoplasme",
+    "fraction": 100.0
+   },
+   {
+    "text": "apoplaste",
+    "fraction": 100.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302598": {
+  "id": "302598",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 3",
+  "name": "nom symplaste",
+  "text": "<p>Comment appele-t-on le continuum des cytosols cellulaires ?&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "symplasme",
+    "fraction": 100.0
+   },
+   {
+    "text": "le symplaste",
+    "fraction": 100.0
+   },
+   {
+    "text": "symplaste",
+    "fraction": 100.0
+   },
+   {
+    "text": "le symplasme",
+    "fraction": 100.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302590": {
+  "id": "302590",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 3",
+  "name": "orignie stomates",
+  "text": "<p>A partir de quelle assise cellulaire sont formés les stomates?&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "l'épiderme",
+    "fraction": 100.0
+   },
+   {
+    "text": "épiderme",
+    "fraction": 100.0
+   },
+   {
+    "text": "epiderme",
+    "fraction": 100.0
+   },
+   {
+    "text": "l'epiderme",
+    "fraction": 100.0
+   },
+   {
+    "text": "le protoderme",
+    "fraction": 100.0
+   },
+   {
+    "text": "protoderme",
+    "fraction": 100.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302879": {
+  "id": "302879",
+  "type": "ddimageortext",
+  "category": "Cours théorique/Cours 5",
+  "name": "Anatomie d'une fleur",
+  "text": "<p>Sur le schéma ci-dessous, replacer les différents termes botaniques.</p>",
+  "feedback": "",
+  "background": "img/302879-screenshot-2019-01-04-at-11-600x400-25-39.png",
+  "drags": [
+   {
+    "no": 1,
+    "text": "filet",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 2,
+    "text": "pétale",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 3,
+    "text": "étamine",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 4,
+    "text": "anthère",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 5,
+    "text": "ovule",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 6,
+    "text": "réceptacle",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 7,
+    "text": "stigmate",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 8,
+    "text": "style",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 9,
+    "text": "ovaire",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 10,
+    "text": "carpelle",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 11,
+    "text": "tépale",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 12,
+    "text": "sépale",
+    "group": 1,
+    "infinite": false
+   }
+  ],
+  "drops": [
+   {
+    "no": 1,
+    "choice": 1,
+    "x": 49,
+    "y": 111
+   },
+   {
+    "no": 2,
+    "choice": 2,
+    "x": 189,
+    "y": 3
+   },
+   {
+    "no": 3,
+    "choice": 3,
+    "x": 0,
+    "y": 51
+   },
+   {
+    "no": 4,
+    "choice": 4,
+    "x": 81,
+    "y": 70
+   },
+   {
+    "no": 5,
+    "choice": 5,
+    "x": 51,
+    "y": 346
+   },
+   {
+    "no": 6,
+    "choice": 6,
+    "x": 123,
+    "y": 366
+   },
+   {
+    "no": 7,
+    "choice": 7,
+    "x": 220,
+    "y": 72
+   },
+   {
+    "no": 8,
+    "choice": 8,
+    "x": 236,
+    "y": 101
+   },
+   {
+    "no": 9,
+    "choice": 12,
+    "x": 248,
+    "y": 323
+   }
+  ]
+ },
+ "302893": {
+  "id": "302893",
+  "type": "ddimageortext",
+  "category": "Cours théorique/Cours 5",
+  "name": "anatomie fruit",
+  "text": "<p>Sur le schéma ci-dessous, replacer les différents termes botaniques.</p>",
+  "feedback": "",
+  "background": "img/302893-screenshot-2021-04-26-at-12-600x400-04-50.png",
+  "drags": [
+   {
+    "no": 1,
+    "text": "tégument",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 2,
+    "text": "endosperme",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 3,
+    "text": "embryon",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 4,
+    "text": "mésocarpe",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 5,
+    "text": "exocarpe",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 6,
+    "text": "endocarpe",
+    "group": 1,
+    "infinite": false
+   }
+  ],
+  "drops": [
+   {
+    "no": 1,
+    "choice": 1,
+    "x": 427,
+    "y": 156
+   },
+   {
+    "no": 2,
+    "choice": 2,
+    "x": 410,
+    "y": 98
+   },
+   {
+    "no": 3,
+    "choice": 3,
+    "x": 415,
+    "y": 127
+   },
+   {
+    "no": 4,
+    "choice": 4,
+    "x": 429,
+    "y": 245
+   },
+   {
+    "no": 5,
+    "choice": 5,
+    "x": 437,
+    "y": 276
+   },
+   {
+    "no": 6,
+    "choice": 6,
+    "x": 433,
+    "y": 219
+   }
+  ]
+ },
+ "302885": {
+  "id": "302885",
+  "type": "ddimageortext",
+  "category": "Cours théorique/Cours 5",
+  "name": "Fécondation",
+  "text": "<p><div><p>Sur le schéma ci-dessous, replacer les différents termes botaniques.</p></div></p>",
+  "feedback": "",
+  "background": "img/302885-screenshot-2019-01-24-at-16-600x400-50-36.png",
+  "drags": [
+   {
+    "no": 1,
+    "text": "oocyte",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 2,
+    "text": "synergides",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 3,
+    "text": "noyaux polaires",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 4,
+    "text": "antipodes",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 5,
+    "text": "spermatozoïdes",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 6,
+    "text": "tube pollinique",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 7,
+    "text": "ovule",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 8,
+    "text": "zygote",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 9,
+    "text": "microspore",
+    "group": 1,
+    "infinite": false
+   }
+  ],
+  "drops": [
+   {
+    "no": 1,
+    "choice": 1,
+    "x": 381,
+    "y": 200
+   },
+   {
+    "no": 2,
+    "choice": 2,
+    "x": 46,
+    "y": 343
+   },
+   {
+    "no": 3,
+    "choice": 3,
+    "x": 373,
+    "y": 137
+   },
+   {
+    "no": 4,
+    "choice": 4,
+    "x": 388,
+    "y": 83
+   },
+   {
+    "no": 5,
+    "choice": 5,
+    "x": 237,
+    "y": 362
+   },
+   {
+    "no": 6,
+    "choice": 6,
+    "x": 382,
+    "y": 287
+   },
+   {
+    "no": 7,
+    "choice": 7,
+    "x": 32,
+    "y": 91
+   }
+  ]
+ },
+ "302886": {
+  "id": "302886",
+  "type": "ddimageortext",
+  "category": "Cours théorique/Cours 5",
+  "name": "gametophyte",
+  "text": "<p>Veuillez replacer les termes adéquats dans le schéma suivant.</p>",
+  "feedback": "",
+  "background": "img/302886-screenshot-2019-02-21-at-20-600x400-15-04.png",
+  "drags": [
+   {
+    "no": 1,
+    "text": "pollen",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 2,
+    "text": "ovule",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 3,
+    "text": "gametophyte",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 4,
+    "text": "sporophyte",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 5,
+    "text": "2 cellules",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 6,
+    "text": "7 cellules",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 7,
+    "text": "15 cellules",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 8,
+    "text": "1 cellule",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 9,
+    "text": "graine",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 10,
+    "text": "embryon",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 11,
+    "text": "fruit",
+    "group": 1,
+    "infinite": false
+   }
+  ],
+  "drops": [
+   {
+    "no": 1,
+    "choice": 1,
+    "x": 201,
+    "y": 20
+   },
+   {
+    "no": 2,
+    "choice": 2,
+    "x": 185,
+    "y": 147
+   },
+   {
+    "no": 3,
+    "choice": 3,
+    "x": 89,
+    "y": 87
+   },
+   {
+    "no": 4,
+    "choice": 5,
+    "x": 424,
+    "y": 24
+   },
+   {
+    "no": 5,
+    "choice": 6,
+    "x": 420,
+    "y": 147
+   },
+   {
+    "no": 7,
+    "choice": 10,
+    "x": 492,
+    "y": 87
+   }
+  ]
+ },
+ "302880": {
+  "id": "302880",
+  "type": "gapselect",
+  "category": "Cours théorique/Cours 5",
+  "name": "Fleurs et individus",
+  "text": "<p>Sur base de leur partie florales, la angiospermes peuvent être divisées en plusieurs catégories. Ainsi, les espèces dont les individus portent à la fois des fleurs males et femelle sont dites [[1]]. Ce groupe peut également être sous divisé entre les espèces dites \"stricte\" et [[3]], selon que leurs fleurs soit unisexuées ou pas. Ainsi, parmi les espèces qui portent des fleurs mâles et femelle distinctes, sur le même individu, on retrouve le [[9]].</p>",
+  "feedback": "",
+  "options": [
+   {
+    "text": "monoïque",
+    "group": 1
+   },
+   {
+    "text": "dioïque",
+    "group": 1
+   },
+   {
+    "text": "hermaphrodites",
+    "group": 1
+   },
+   {
+    "text": "gynomonoïque",
+    "group": 1
+   },
+   {
+    "text": "andromonoïque",
+    "group": 1
+   },
+   {
+    "text": "polygame",
+    "group": 1
+   },
+   {
+    "text": "monoïque stricte",
+    "group": 1
+   },
+   {
+    "text": "dioïque stricte",
+    "group": 1
+   },
+   {
+    "text": "maïs",
+    "group": 2
+   },
+   {
+    "text": "blé",
+    "group": 2
+   },
+   {
+    "text": "houblon",
+    "group": 2
+   },
+   {
+    "text": "chanvre",
+    "group": 2
+   }
+  ]
+ },
+ "302882": {
+  "id": "302882",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 5",
+  "name": "Double fécondation",
+  "text": "<p>Chez les angiosperme, il y a une <i>double fécondation</i>. Que décrit ce terme?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>Il y a formation de deux zygotes à chaque fécondation</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Un spermatozoïde fusionne avec l'oocyte, l'autre avec les noyaux polaires</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Les deux spermatozoïdes fusionnent avec les deux synergides</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Les deux spermatozoïdes fusionnent avec les deux noyaux polaires</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "allOrNothing": true,
+  "shuffle": true
+ },
+ "302883": {
+  "id": "302883",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 5",
+  "name": "Endosperme",
+  "text": "<p>Lors de la fécondation chez les angiospermes, il y a formation d'une cellule triploïde, <b>l'endosperme</b>. Cette cellule est formé par la fusion de noyaux de quelle origine?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>3 noyaux du gamétophyte male</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>3 noyaux du gamétophyte femelle</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>2 noyaux du gamétophyte femelle et 1 noyaux du gamétophyte male</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>1 noyaux du gamétophyte femelle et 2 noyaux du gamétophyte male</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Aucune des réponses n'est correcte</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "allOrNothing": true,
+  "shuffle": true
+ },
+ "302884": {
+  "id": "302884",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 5",
+  "name": "gamétophyte male",
+  "text": "<p>Les grains de pollens (gamétophyte male) sont formé à partie d'une cellule nommée <b>microsporocyte</b>. Combien de grains de pollens sont formés a partir de chaque microsporocyte?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>0</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>1</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>2</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>3</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>4</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "allOrNothing": true,
+  "shuffle": true
+ },
+ "302891": {
+  "id": "302891",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 5",
+  "name": "germination epigée",
+  "text": "<p>Lorsqu'il y a une germination de type <b>épigée</b>, provenant d'une graine <b>exalbuminée</b> (comme chez le haricot), que deviennent les cotylédons</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>ils sortent du sol et servent de tissus de réserve pour la croissance de la plantule</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>ils restent dans le du sol et servent de tissus de réserve pour la croissance de la plantule</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>ils sortent du sol et ne servent pas de tissus de réserve pour la croissance de la plantule</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>ils restent dans le du sol et ne servent pas de tissus de réserve pour la croissance de la plantule</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>aucune des réponses n'est correcte</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "allOrNothing": true,
+  "shuffle": true
+ },
+ "302881": {
+  "id": "302881",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 5",
+  "name": "Roles des fleurs",
+  "text": "<p>Parmi les propositions suivantes, quelles sont les fonctions des fleurs?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>Ancrage</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Reproduction sexuée</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Captage de la lumière</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Captage de l'eau du sol</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>Assimilation du&nbsp;CO₂</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "allOrNothing": true,
+  "shuffle": true
+ },
+ "302887": {
+  "id": "302887",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 5",
+  "name": "Epigée",
+  "text": "<p>Lors de la germination de la graine, quel adjectif est utilisé lors qu'il y a élongation de l'hypocotyle?&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "épigée",
+    "fraction": 100.0
+   },
+   {
+    "text": "epigee",
+    "fraction": 90.0
+   },
+   {
+    "text": "epigée",
+    "fraction": 90.0
+   },
+   {
+    "text": "épigee",
+    "fraction": 90.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302890": {
+  "id": "302890",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 5",
+  "name": "ganmétophyte male - pollent",
+  "text": "<p>Chez les angiosperme, quel est le nom (fréquemment utilisé) du gamétophyte male?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "grain de pollen",
+    "fraction": 100.0
+   },
+   {
+    "text": "le grain de pollen",
+    "fraction": 100.0
+   },
+   {
+    "text": "pollent",
+    "fraction": 100.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302889": {
+  "id": "302889",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 5",
+  "name": "germination - racine",
+  "text": "<p>Quelle est le premier organe de la plante qui sort de la graine lors de ma germination?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "la racine",
+    "fraction": 100.0
+   },
+   {
+    "text": "racine*",
+    "fraction": 100.0
+   },
+   {
+    "text": "une racine",
+    "fraction": 100.0
+   },
+   {
+    "text": "les racines",
+    "fraction": 70.0
+   },
+   {
+    "text": "des racines",
+    "fraction": 70.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302888": {
+  "id": "302888",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 5",
+  "name": "hypogée",
+  "text": "<p>Lors de la germination de la graine, quel adjectif est utilisé lors qu'il y a élongation de <b>épicotyle</b>?&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "hypogée",
+    "fraction": 100.0
+   },
+   {
+    "text": "hypogee",
+    "fraction": 90.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302892": {
+  "id": "302892",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 5",
+  "name": "ovaire",
+  "text": "<p>Chez les fruits, à partie de quelle tissu est formée la partie charnue que l'on consomme?&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "l'ovaire",
+    "fraction": 100.0
+   },
+   {
+    "text": "ovaire*",
+    "fraction": 100.0
+   },
+   {
+    "text": "le* ovaire*",
+    "fraction": 100.0
+   },
+   {
+    "text": "des ovaire*",
+    "fraction": 100.0
+   },
+   {
+    "text": "un ovaire*",
+    "fraction": 100.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302939": {
+  "id": "302939",
+  "type": "ddimageortext",
+  "category": "Cours théorique/Cours 6",
+  "name": "map-2021-1",
+  "text": "<div><p>Replacez sur la carte ci-dessous l'origines des différentes cultures proposées.</p></div>",
+  "feedback": "",
+  "background": "img/302939-screenshot-2021-04-28-at-17-600x400-17-49.png",
+  "drags": [
+   {
+    "no": 1,
+    "text": "Solanum tuberosum",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 2,
+    "text": "Fragaria x ananassa",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 3,
+    "text": "Cucurbita pepo",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 4,
+    "text": "Beta vulgaris",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 5,
+    "text": "Allium cepa",
+    "group": 1,
+    "infinite": false
+   }
+  ],
+  "drops": [
+   {
+    "no": 1,
+    "choice": 1,
+    "x": 34,
+    "y": 318
+   },
+   {
+    "no": 2,
+    "choice": 2,
+    "x": 168,
+    "y": 173
+   },
+   {
+    "no": 3,
+    "choice": 3,
+    "x": 38,
+    "y": 93
+   },
+   {
+    "no": 4,
+    "choice": 4,
+    "x": 226,
+    "y": 59
+   },
+   {
+    "no": 5,
+    "choice": 5,
+    "x": 460,
+    "y": 266
+   }
+  ]
+ },
+ "302940": {
+  "id": "302940",
+  "type": "ddimageortext",
+  "category": "Cours théorique/Cours 6",
+  "name": "map-2021-2",
+  "text": "<div><p>Replacez sur la carte ci-dessous l'origines des différentes cultures proposées.</p></div>",
+  "feedback": "",
+  "background": "img/302940-screenshot-2021-04-28-at-17-600x400-19-06.png",
+  "drags": [
+   {
+    "no": 1,
+    "text": "Zea mays",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 2,
+    "text": "Phaseolus vulgaris",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 3,
+    "text": "Cucurbita maxima",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 4,
+    "text": "Daucus carota",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 5,
+    "text": "Allium sativum",
+    "group": 1,
+    "infinite": false
+   },
+   {
+    "no": 6,
+    "text": "Pisum sativum",
+    "group": 1,
+    "infinite": false
+   }
+  ],
+  "drops": [
+   {
+    "no": 1,
+    "choice": 1,
+    "x": 51,
+    "y": 81
+   },
+   {
+    "no": 2,
+    "choice": 2,
+    "x": 20,
+    "y": 286
+   },
+   {
+    "no": 3,
+    "choice": 3,
+    "x": 128,
+    "y": 148
+   },
+   {
+    "no": 4,
+    "choice": 4,
+    "x": 227,
+    "y": 39
+   },
+   {
+    "no": 5,
+    "choice": 5,
+    "x": 459,
+    "y": 235
+   },
+   {
+    "no": 6,
+    "choice": 6,
+    "x": 300,
+    "y": 213
+   }
+  ]
+ },
+ "302932": {
+  "id": "302932",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 6",
+  "name": "bourgeons latéraux",
+  "text": "<p>Parmi les plantes suivantes, pour lesquelles consomme-t-on (principalement) l<span>e</span><span>s <b>bourgeons latéraux</b></span>?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>chou de Bruxelles</p>",
+    "fraction": 50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>chou vert</p>",
+    "fraction": -33.33333,
+    "feedback": ""
+   },
+   {
+    "html": "<p>pomme</p>",
+    "fraction": -33.33333,
+    "feedback": ""
+   },
+   {
+    "html": "<p>houblon</p>",
+    "fraction": -33.33333,
+    "feedback": ""
+   },
+   {
+    "html": "<p>ail</p>",
+    "fraction": 50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>aucune de ces propositions</p>",
+    "fraction": -33.33333,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "shuffle": true
+ },
+ "302924": {
+  "id": "302924",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 6",
+  "name": "brassicacées",
+  "text": "<p>Parmi les propositions suivantes, quelles plantes font partie de la famille des <b>Brassicacées</b>?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>chou fleur</p>",
+    "fraction": 50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>brocoli</p>",
+    "fraction": 50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>ail</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>petit pois</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>betterave</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>aucune de ces propositions</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "shuffle": true
+ },
+ "302927": {
+  "id": "302927",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 6",
+  "name": "chénopodiacées",
+  "text": "<p>Parmi les propositions suivantes, quelles plantes font partie de la famille des <b>Chenopodiacées</b>?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>chou fleur</p>",
+    "fraction": -33.33333,
+    "feedback": ""
+   },
+   {
+    "html": "<p>brocoli</p>",
+    "fraction": -33.33333,
+    "feedback": ""
+   },
+   {
+    "html": "<p>moutarde</p>",
+    "fraction": -33.33333,
+    "feedback": ""
+   },
+   {
+    "html": "<p>petit pois</p>",
+    "fraction": -33.33333,
+    "feedback": ""
+   },
+   {
+    "html": "<p>carotte</p>",
+    "fraction": -33.33333,
+    "feedback": ""
+   },
+   {
+    "html": "<p>aucune de ces propositions</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "shuffle": true
+ },
+ "302925": {
+  "id": "302925",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 6",
+  "name": "fabacées",
+  "text": "<p>Parmi les propositions suivantes, quelles plantes font partie de la famille des <b>Fabacées</b>?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>petit pois</p>",
+    "fraction": 50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>haricot</p>",
+    "fraction": 50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>tomate</p>",
+    "fraction": -33.33333,
+    "feedback": ""
+   },
+   {
+    "html": "<p>pomme de terre</p>",
+    "fraction": -33.33333,
+    "feedback": ""
+   },
+   {
+    "html": "<p>carotte</p>",
+    "fraction": -33.33333,
+    "feedback": ""
+   },
+   {
+    "html": "<p>aucune de ces propositions</p>",
+    "fraction": -33.33333,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "shuffle": true
+ },
+ "302930": {
+  "id": "302930",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 6",
+  "name": "feuilles",
+  "text": "<p>Parmi les plantes suivantes, pour lesquelles consomme-t-on (principalement) l<span>e</span><span>s <b>feuilles</b></span>?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>chou kale</p>",
+    "fraction": 33.33333,
+    "feedback": ""
+   },
+   {
+    "html": "<p>laitue</p>",
+    "fraction": 33.33333,
+    "feedback": ""
+   },
+   {
+    "html": "<p>pomme</p>",
+    "fraction": -33.33333,
+    "feedback": ""
+   },
+   {
+    "html": "<p>houblon</p>",
+    "fraction": -33.33333,
+    "feedback": ""
+   },
+   {
+    "html": "<p>ail</p>",
+    "fraction": 33.33333,
+    "feedback": ""
+   },
+   {
+    "html": "<p>aucune de ces propositions</p>",
+    "fraction": -33.33333,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "shuffle": true
+ },
+ "302929": {
+  "id": "302929",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 6",
+  "name": "graines",
+  "text": "<p>Parmi les plantes suivantes, pour lesquelles consomme-t-on l<span>e</span><span>s <b>graines</b></span>?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>fraise</p>",
+    "fraction": 50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>blé</p>",
+    "fraction": 50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>betterave</p>",
+    "fraction": -33.33333,
+    "feedback": ""
+   },
+   {
+    "html": "<p>chou de Bruxelles</p>",
+    "fraction": -33.33333,
+    "feedback": ""
+   },
+   {
+    "html": "<p>chou-fleur</p>",
+    "fraction": -33.33333,
+    "feedback": ""
+   },
+   {
+    "html": "<p>aucune de ces propositions</p>",
+    "fraction": -33.33333,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "shuffle": true
+ },
+ "302933": {
+  "id": "302933",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 6",
+  "name": "selection",
+  "text": "<p>Parmi les propositions suivantes, quel(s) est(sont) le(s) critère(s) qui différencie(nt) la sélection artificielle de la sélection naturelle?&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>la sélection se fait via des choix humains</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>la sélection se fait via des contraintes de l'environnement&nbsp;</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>la présence de variabilité génétique dans la population</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>la présence de mutations aléatoires d'une génération à l'autre</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>aucune de ces propositions</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "shuffle": true
+ },
+ "302926": {
+  "id": "302926",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 6",
+  "name": "solancées",
+  "text": "<p>Parmi les propositions suivantes, quelles plantes font partie de la famille des <b>Solanacées</b>?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>tomate</p>",
+    "fraction": 50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>pomme de terre</p>",
+    "fraction": 50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>moutarde</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>petit pois</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>betterave</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>aucune de ces propositions</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "shuffle": true
+ },
+ "302928": {
+  "id": "302928",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 6",
+  "name": "tige",
+  "text": "<p>Parmi les plantes suivantes, pour lesquelles consomme-t-on la <b>tige</b>?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>chou rave</p>",
+    "fraction": 50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>pomme de terre</p>",
+    "fraction": 50.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>betterave</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>petit pois</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>carotte</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>aucune de ces propositions</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "shuffle": true
+ },
+ "302919": {
+  "id": "302919",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 6",
+  "name": "baie",
+  "text": "<p>Comment s'appelle un fruit charnu à endoderme non lignifié?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "une baie*",
+    "fraction": 100.0
+   },
+   {
+    "text": "baie*",
+    "fraction": 100.0
+   },
+   {
+    "text": "la baie*",
+    "fraction": 100.0
+   },
+   {
+    "text": "des baie*",
+    "fraction": 100.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302941": {
+  "id": "302941",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 6",
+  "name": "betterave - parenchylme",
+  "text": "<p>Chez <i><b>Beta vulgaris</b></i>, quel <b>type cellulaire</b>&nbsp;consomme-t-on <b>principalement</b>?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "du parenchyme",
+    "fraction": 100.0
+   },
+   {
+    "text": "le parenchyme",
+    "fraction": 100.0
+   },
+   {
+    "text": "parenchyme",
+    "fraction": 100.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302922": {
+  "id": "302922",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 6",
+  "name": "bulbe",
+  "text": "<p>Comment nomme-t-on une tige à croissance verticale très courte, formant des feuilles charnues?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "un bulbe*",
+    "fraction": 100.0
+   },
+   {
+    "text": "bulbe*",
+    "fraction": 100.0
+   },
+   {
+    "text": "le* bulbe*",
+    "fraction": 100.0
+   },
+   {
+    "text": "des bulbe*",
+    "fraction": 100.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302942": {
+  "id": "302942",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 6",
+  "name": "chou kale - mesophylle",
+  "text": "<p>Chez le <b>chou kale</b>, quel <b>tissu</b> consomme-t-on <b>principalement</b> ?&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "le mésophylle",
+    "fraction": 100.0
+   },
+   {
+    "text": "du m*sophylle",
+    "fraction": 100.0
+   },
+   {
+    "text": "*m*sophylle",
+    "fraction": 100.0
+   },
+   {
+    "text": "le parenchyme*",
+    "fraction": 100.0
+   },
+   {
+    "text": "du parenchyme*",
+    "fraction": 100.0
+   },
+   {
+    "text": "parenchyme*",
+    "fraction": 100.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302945": {
+  "id": "302945",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 6",
+  "name": "chou kale - mesophylle (copie)",
+  "text": "<p>Chez <b><i>Allium cepa</i></b>, quel <b>tissu</b> consomme-t-on <b>principalement</b> ?&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "le mésophylle",
+    "fraction": 100.0
+   },
+   {
+    "text": "du m*sophylle",
+    "fraction": 100.0
+   },
+   {
+    "text": "*m*sophylle",
+    "fraction": 100.0
+   },
+   {
+    "text": "le parenchyme*",
+    "fraction": 100.0
+   },
+   {
+    "text": "du parenchyme*",
+    "fraction": 100.0
+   },
+   {
+    "text": "parenchyme*",
+    "fraction": 100.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302943": {
+  "id": "302943",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 6",
+  "name": "courge - pericarpe",
+  "text": "<p>Chez <b><i>Cucurbita pepo</i></b>, quel <b>tissu</b> consomme-t-on <b>principalement</b>?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "Le péricarpe",
+    "fraction": 100.0
+   },
+   {
+    "text": "*p*ricarpe",
+    "fraction": 100.0
+   },
+   {
+    "text": "*m*socarpe",
+    "fraction": 100.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302918": {
+  "id": "302918",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 6",
+  "name": "drupe",
+  "text": "<p>Comment s'appelle un fruit charnu à endoderme lignifié?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "une drupe*",
+    "fraction": 100.0
+   },
+   {
+    "text": "drupe*",
+    "fraction": 100.0
+   },
+   {
+    "text": "la drupe*",
+    "fraction": 100.0
+   },
+   {
+    "text": "des drupes",
+    "fraction": 100.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302938": {
+  "id": "302938",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 6",
+  "name": "latin ail",
+  "text": "<p>Quel est le nom vernaculaire (commun) de<b> </b><i><b>Allium sativum</b>&nbsp;</i>?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "l'ail",
+    "fraction": 100.0
+   },
+   {
+    "text": "de l'ail",
+    "fraction": 100.0
+   },
+   {
+    "text": "ail*",
+    "fraction": 100.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302936": {
+  "id": "302936",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 6",
+  "name": "latin blé",
+  "text": "<p>Quel est le nom vernaculaire (commun) de<b>&nbsp;<i>Brassica oleacera</i></b><i>&nbsp;</i>?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "le* chou*",
+    "fraction": 100.0
+   },
+   {
+    "text": "chou",
+    "fraction": 100.0
+   },
+   {
+    "text": "un chou*",
+    "fraction": 100.0
+   },
+   {
+    "text": "des chou*",
+    "fraction": 100.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302937": {
+  "id": "302937",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 6",
+  "name": "latin fraise",
+  "text": "<p>Quel est le nom vernaculaire (commun) de<b>&nbsp;<i>Fragaria x ananassa</i></b><i>&nbsp;</i>?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "la* fraise*",
+    "fraction": 100.0
+   },
+   {
+    "text": "fraise*",
+    "fraction": 100.0
+   },
+   {
+    "text": "un* fraise*",
+    "fraction": 100.0
+   },
+   {
+    "text": "des fraise*",
+    "fraction": 100.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302935": {
+  "id": "302935",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 6",
+  "name": "latin patate",
+  "text": "<p>Quel est le nom vernaculaire (commun) de<b> </b><i><b>Solanum tuberosum</b>&nbsp;</i>?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "la pomme de terre*",
+    "fraction": 100.0
+   },
+   {
+    "text": "pomme de terre*",
+    "fraction": 100.0
+   },
+   {
+    "text": "une pomme de terre*",
+    "fraction": 100.0
+   },
+   {
+    "text": "*es pomme de terre*",
+    "fraction": 100.0
+   },
+   {
+    "text": "la patate",
+    "fraction": 100.0
+   },
+   {
+    "text": "patate",
+    "fraction": 100.0
+   },
+   {
+    "text": "une patate",
+    "fraction": 100.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302934": {
+  "id": "302934",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 6",
+  "name": "latin tomate",
+  "text": "<p>Quel est le nom vernaculaire (commun) de<b> </b><i><b>Solanum lycopersicum</b>&nbsp;</i>?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "la tomate*",
+    "fraction": 100.0
+   },
+   {
+    "text": "tomate*",
+    "fraction": 100.0
+   },
+   {
+    "text": "une tomate*",
+    "fraction": 100.0
+   },
+   {
+    "text": "des tomate*",
+    "fraction": 100.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302944": {
+  "id": "302944",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 6",
+  "name": "maïs - endosperme",
+  "text": "<p>Chez<b><i> Zea mays</i></b>, quel <b>tissu</b> consomme-t-on <b>principalement</b>?&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "L'endosperme",
+    "fraction": 100.0
+   },
+   {
+    "text": "*endosperme",
+    "fraction": 100.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302923": {
+  "id": "302923",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 6",
+  "name": "nodule",
+  "text": "<p>Comment nomme-t-on une excroissance racinaire due à une symbiose avec Rhizobium?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "un nodule*",
+    "fraction": 100.0
+   },
+   {
+    "text": "nodule*",
+    "fraction": 100.0
+   },
+   {
+    "text": "le* nodule*",
+    "fraction": 100.0
+   },
+   {
+    "text": "des nodule*",
+    "fraction": 100.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302921": {
+  "id": "302921",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 6",
+  "name": "plateau",
+  "text": "<p>Comment nomme-t-on la tige à croissance courte dans un bulbe?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "un plateau*",
+    "fraction": 100.0
+   },
+   {
+    "text": "plateau*",
+    "fraction": 100.0
+   },
+   {
+    "text": "le* plateau*",
+    "fraction": 100.0
+   },
+   {
+    "text": "des plateau*",
+    "fraction": 100.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302931": {
+  "id": "302931",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 6",
+  "name": "receptacle",
+  "text": "<p>Chez la fraise, à partir de quelle pièce florale est formée la partie charnue que l'on consomme?&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "le réceptacle",
+    "fraction": 100.0
+   },
+   {
+    "text": "r*ceptacle*",
+    "fraction": 100.0
+   },
+   {
+    "text": "le* r*ceptacle*",
+    "fraction": 100.0
+   },
+   {
+    "text": "des r*ceptacle*",
+    "fraction": 100.0
+   },
+   {
+    "text": "un r*ceptacle*",
+    "fraction": 100.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302916": {
+  "id": "302916",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 6",
+  "name": "rhizome",
+  "text": "<p>Comment s'appelle une tige souterraine à croissance horizontale?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "un rhizome",
+    "fraction": 100.0
+   },
+   {
+    "text": "rhizome",
+    "fraction": 100.0
+   },
+   {
+    "text": "le rhizome",
+    "fraction": 100.0
+   },
+   {
+    "text": "un rizome",
+    "fraction": 80.0
+   },
+   {
+    "text": "le rizome",
+    "fraction": 80.0
+   },
+   {
+    "text": "rizome",
+    "fraction": 80.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302917": {
+  "id": "302917",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 6",
+  "name": "stolon",
+  "text": "<p>Comment s'appelle une tige aérienne à croissance horizontale?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "un stolon*",
+    "fraction": 100.0
+   },
+   {
+    "text": "stolon*",
+    "fraction": 100.0
+   },
+   {
+    "text": "le stolon*",
+    "fraction": 100.0
+   },
+   {
+    "text": "des stolons",
+    "fraction": 100.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302920": {
+  "id": "302920",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 6",
+  "name": "tubercule",
+  "text": "<p>Comment nomme-t-on un organe hypertrophié afin d'assurer le stockage de matières de réserves?</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "un tubercule*",
+    "fraction": 100.0
+   },
+   {
+    "text": "tubercule*",
+    "fraction": 100.0
+   },
+   {
+    "text": "le* tubercule*",
+    "fraction": 100.0
+   },
+   {
+    "text": "des tubercule*",
+    "fraction": 100.0
+   }
+  ],
+  "caseSensitive": false
+ },
+ "302647": {
+  "id": "302647",
+  "type": "combined",
+  "category": "Cours théorique/Cours 3 - bis",
+  "name": "filtre nutriments",
+  "text": "<p>Est-il possible, pour un cation K+, de passer de la solution du sol au vaisseaux de xylèmes via la voie apoplastique uniquement?&nbsp;</p><p>[[1:selectmenu:1]]</p><p>Pourquoi?&nbsp;</p><p>[[2:selectmenu:1]]</p>",
+  "feedback": "",
+  "subs": {
+   "2": {
+    "type": "select",
+    "options": [
+     "il devra obligatoirement traverser au moins une membrane au niveau de l'endoderme",
+     "en conditions de transpiration la voie préférentielle est la voie apoplastique"
+    ]
+   },
+   "1": {
+    "type": "select",
+    "options": [
+     "oui",
+     "non",
+     "ça dépend"
+    ]
+   }
+  }
+ },
+ "302599": {
+  "id": "302599",
+  "type": "combined",
+  "category": "Cours théorique/Cours 3 - bis",
+  "name": "mucnh",
+  "text": "<p>Dans les cordons criblo-vasculaires des feuilles, entre les vaisseaux de phloème et de xylème</p><p>[[1:selectmenu:1]]</p><p>Quelle en est la raison ?&nbsp;</p><p>[[2:selectmenu:1]]</p>",
+  "feedback": "",
+  "subs": {
+   "1": {
+    "type": "select",
+    "options": [
+     "il y a un flux d'eau du xylème vers le phloème",
+     "il y a un flux d'eau du phloème vers le xylème",
+     "il n'y a pas de flux"
+    ]
+   },
+   "2": {
+    "type": "select",
+    "options": [
+     "le potentiel osmotique du phloème est plus faible",
+     "le potentiel osmotique du xylème est plus faible",
+     "le potentiel de pression du xylème est plus faible",
+     "le potentiel de pression du phloème est plus faible"
+    ]
+   }
+  }
+ },
+ "302602": {
+  "id": "302602",
+  "type": "combined",
+  "category": "Cours théorique/Cours 3 - bis",
+  "name": "mucnh racine",
+  "text": "<p>Dans la stèle des racines, entre les vaisseaux de phloème et de xylème</p><p>[[1:selectmenu:1]]</p><p>Quelle en est la raison ?&nbsp;</p><p>[[2:selectmenu:1]]</p>",
+  "feedback": "",
+  "subs": {
+   "1": {
+    "type": "select",
+    "options": [
+     "il y a un flux d'eau du phloème vers le xylème",
+     "il y a un flux d'eau du xylème vers le phloème",
+     "il n'y a pas de flux"
+    ]
+   },
+   "2": {
+    "type": "select",
+    "options": [
+     "le potentiel de pression du xylème est plus faible",
+     "le potentiel osmotique du xylème est plus faible",
+     "le potentiel osmotique du phloème est plus faible",
+     "le potentiel de pression du phloème est plus faible"
+    ]
+   }
+  }
+ },
+ "302655": {
+  "id": "302655",
+  "type": "combined",
+  "category": "Cours théorique/Cours 3 - bis",
+  "name": "mycorhize",
+  "text": "<p>L'association entre les plantes et les champignons (mycorhize) est</p><p>[[1:selectmenu:1]]</p><p>Quelle en est la raison?&nbsp;</p><p>[[2:selectmenu:1]]</p>",
+  "feedback": "",
+  "subs": {
+   "1": {
+    "type": "select",
+    "options": [
+     "bénéfique pour la plante",
+     "nocif pour la plante",
+     "nocif pour la champignon",
+     "neutre pour la plante"
+    ]
+   },
+   "2": {
+    "type": "select",
+    "options": [
+     "les hyphes du champignon augmentent la surface de contact avec le sol",
+     "le champignon se nourrit des sucres présent dans les racines",
+     "la plante se nourrit des sucres présent dans les hyphes",
+     "le champignon prélève des nutriments dans les racines"
+    ]
+   }
+  }
+ },
+ "302658": {
+  "id": "302658",
+  "type": "combined",
+  "category": "Cours théorique/Cours 3 - bis",
+  "name": "mycorhize (copie)",
+  "text": "<p>L'association entre les plantes et les champignons (mycorhize) est</p><p>[[1:selectmenu:1]]</p><p>Quelle en est la raison?&nbsp;</p><p>[[2:selectmenu:1]]</p>",
+  "feedback": "",
+  "subs": {
+   "1": {
+    "type": "select",
+    "options": [
+     "bénéfique pour le champignon",
+     "nocif pour la plante",
+     "nocif pour le champignon",
+     "neutre pour la plante"
+    ]
+   },
+   "2": {
+    "type": "select",
+    "options": [
+     "la plante fournit des sucres au champignon",
+     "les hyphes du champignon augmentent la surface de contact avec le sol",
+     "la plante se nourrit des sucres présent dans les hyphes",
+     "le champignon prélève des nutriments dans les racines"
+    ]
+   }
+  }
+ },
+ "302661": {
+  "id": "302661",
+  "type": "combined",
+  "category": "Cours théorique/Cours 3 - bis",
+  "name": "rhizobium",
+  "text": "<p>La formation de <b>nodules</b> chez les légumineuse est&nbsp;</p><p>&nbsp;[[1:selectmenu:1]]</p><p>Quelle en est la raison?&nbsp;</p><p>&nbsp;[[2:selectmenu:1]]</p>",
+  "feedback": "",
+  "subs": {
+   "1": {
+    "type": "select",
+    "options": [
+     "bénéfique pour la plante",
+     "nocif pour la plante",
+     "neutre pour la plante"
+    ]
+   },
+   "2": {
+    "type": "select",
+    "options": [
+     "la bactérie présente dans les nodules fixe l'azote gazeux du sol",
+     "le champignon présent dans les nodules augmente la surface de contact avec le sol",
+     "la bactérie présente dans les nodules fixe l'azote gazeux de l'atmosphère",
+     "le champignon présent dans les nodules consomme les réserves en sucre de la plante",
+     "la bactérie présente dans les nodules est toxique et stoppe la croissance racinaire"
+    ]
+   }
+  }
+ },
+ "302665": {
+  "id": "302665",
+  "type": "combined",
+  "category": "Cours théorique/Cours 3 - bis",
+  "name": "transpiration potentie",
+  "text": "<p>Durant la journée, la sève minérale se déplace dans la la plante le long d'un gradient de potentiel hydrique dont la composante principale est</p><p>[[1:selectmenu:1]]</p><p>La force motrice de ce processus est :&nbsp;</p><p>[[2:selectmenu:1]]</p>",
+  "feedback": "",
+  "subs": {
+   "1": {
+    "type": "select",
+    "options": [
+     "le potentiel de pression",
+     "le potentiel osmotique",
+     "le potentiel matriciel",
+     "le potentiel de gravité"
+    ]
+   },
+   "2": {
+    "type": "select",
+    "options": [
+     "l'échauffement des feuilles dû à la chaleur du soleil",
+     "le chargement de soluté dans le xylème au niveau des racines",
+     "le transport actif de l'eau au travers des stomates",
+     "le chargement de soluté dans le xylème au niveau des feuilles",
+     "le chargement de soluté dans le phloème au niveau des feuilles"
+    ]
+   }
+  }
+ },
+ "302611": {
+  "id": "302611",
+  "type": "combined",
+  "category": "Cours théorique/Cours 3 - bis",
+  "name": "transport composite jour",
+  "text": "<p>En journée, lors du mouvement radial de l'eau dans la racine, l'eau emprunte principalement:&nbsp;</p><p>[[1:selectmenu:1]]</p><p>Pourquoi?&nbsp;</p><p>[[2:selectmenu:1]]</p>",
+  "feedback": "",
+  "subs": {
+   "1": {
+    "type": "select",
+    "options": [
+     "la voie apoplastique",
+     "la voie symplastique",
+     "aucune des deux"
+    ]
+   },
+   "2": {
+    "type": "select",
+    "options": [
+     "parce que c'est le chemin qui présente la moindre résistance",
+     "parce que le mouvement se fait le long d'un gradient osmotique",
+     "parce que les parois primaires sont hydrophobes",
+     "parce que l'eau se diffuse sous forme gazeuse"
+    ]
+   }
+  }
+ },
+ "302614": {
+  "id": "302614",
+  "type": "combined",
+  "category": "Cours théorique/Cours 3 - bis",
+  "name": "transport composite nuit",
+  "text": "<p>Durant la nuit, lors du mouvement radial de l'eau dans la racine, l'eau emprunte principalement:&nbsp;</p><p>[[1:selectmenu:1]]</p><p>Pourquoi?&nbsp;</p><p>[[2:selectmenu:1]]</p>",
+  "feedback": "",
+  "subs": {
+   "1": {
+    "type": "select",
+    "options": [
+     "la voie symplastique",
+     "la voie apoplastique",
+     "aucune des deux"
+    ]
+   },
+   "2": {
+    "type": "select",
+    "options": [
+     "parce que le mouvement se fait le long d'un gradient osmotique",
+     "parce que c'est le chemin qui présente la moindre résistance",
+     "parce que les parois primaires sont hydrophobes",
+     "parce que l'eau se diffuse sous forme gazeuse",
+     "parce que les parois primaires sont hydrophiles"
+    ]
+   }
+  }
+ },
+ "302605": {
+  "id": "302605",
+  "type": "combined",
+  "category": "Cours théorique/Cours 3 - bis",
+  "name": "transport eau actif jour",
+  "text": "<p>Durant la journée, le mouvement de l'eau dans la plante est un processus</p><p>[[1:selectmenu:1]]</p><p>Quelle en est le moteur ?&nbsp;</p><p>[[2:selectmenu:1]]</p>",
+  "feedback": "",
+  "subs": {
+   "1": {
+    "type": "select",
+    "options": [
+     "passif",
+     "actif",
+     "un mélange des deux"
+    ]
+   },
+   "2": {
+    "type": "select",
+    "options": [
+     "l'évaporation de l'eau via les stomates",
+     "le chargement de solutés dans le vaisseaux de xylèmes racinaires",
+     "la consommation de l'eau pour la photosynthèse",
+     "le transport actif de l'eau vers le phloème"
+    ]
+   }
+  }
+ },
+ "302608": {
+  "id": "302608",
+  "type": "combined",
+  "category": "Cours théorique/Cours 3 - bis",
+  "name": "transport eau actif nuit",
+  "text": "<p>Durant la nuit, le mouvement de l'eau dans la plante est un processus</p><p>[[1:selectmenu:1]]</p><p>Quelle en est le moteur ?&nbsp;</p><p>[[2:selectmenu:1]]</p>",
+  "feedback": "",
+  "subs": {
+   "1": {
+    "type": "select",
+    "options": [
+     "actif",
+     "passif",
+     "aucun des deux"
+    ]
+   },
+   "2": {
+    "type": "select",
+    "options": [
+     "le chargement de solutés dans le vaisseaux de xylèmes racinaires",
+     "l'évaporation de l'eau via les stomates",
+     "la consommation de l'eau pour la photosynthèse",
+     "le transport actif de l'eau vers le phloème"
+    ]
+   }
+  }
+ },
+ "302650": {
+  "id": "302650",
+  "type": "combined",
+  "category": "Cours théorique/Cours 3 - bis",
+  "name": "transport nutriment actif",
+  "text": "<p>De manière générale, le passage des nutriments au travers d'une membrane est un processus :&nbsp;</p><p>[[1:selectmenu:1]]</p><p>Quelle en est la raison ?&nbsp;</p><p>[[2:selectmenu:1]]</p>",
+  "feedback": "",
+  "subs": {
+   "1": {
+    "type": "select",
+    "options": [
+     "qui consomme de l'énergie",
+     "qui produit de l'énergie",
+     "qui est neutre d'un point de vue énergétique"
+    ]
+   },
+   "2": {
+    "type": "select",
+    "options": [
+     "la formation d'un gradient électrochimique requiert de l'énergie",
+     "les nutriments bougent le long d'un gradient électrostatique",
+     "de l'énergie est produite lors du passage dans des pompes à protons",
+     "le flux des nutriments suit le flux de l'eau"
+    ]
+   }
+  }
+ },
+ "302653": {
+  "id": "302653",
+  "type": "matching",
+  "category": "Cours théorique/Cours 3 - bis",
+  "name": "micro-macro elements",
+  "text": "<p>Indiquez si les nutriments ci-dessous sont des macroéléments ou des microéléments.</p>",
+  "feedback": "",
+  "pairs": [
+   {
+    "html": "<p>N</p>",
+    "answer": "macroélément"
+   },
+   {
+    "html": "<p>S</p>",
+    "answer": "macroélément"
+   },
+   {
+    "html": "<p>K</p>",
+    "answer": "macroélément"
+   },
+   {
+    "html": "<p>H</p>",
+    "answer": "macroélément"
+   },
+   {
+    "html": "<p>Fe</p>",
+    "answer": "microélément"
+   },
+   {
+    "html": "<p>Mn</p>",
+    "answer": "microélément"
+   },
+   {
+    "html": "<p>Cu</p>",
+    "answer": "microélément"
+   },
+   {
+    "html": "<p>Ca</p>",
+    "answer": "macroélément"
+   },
+   {
+    "html": "<p>O</p>",
+    "answer": "macroélément"
+   }
+  ],
+  "choices": [
+   "macroélément",
+   "microélément"
+  ]
+ },
+ "302654": {
+  "id": "302654",
+  "type": "matching",
+  "category": "Cours théorique/Cours 3 - bis",
+  "name": "micro-macro elements (copie)",
+  "text": "<p>Indiquez si les nutriments ci-dessous sont des macroéléments ou des microéléments.</p>",
+  "feedback": "",
+  "pairs": [
+   {
+    "html": "<p>P</p>",
+    "answer": "macroélément"
+   },
+   {
+    "html": "<p>C</p>",
+    "answer": "macroélément"
+   },
+   {
+    "html": "<p>Si</p>",
+    "answer": "macroélément"
+   },
+   {
+    "html": "<p>H</p>",
+    "answer": "macroélément"
+   },
+   {
+    "html": "<p>Mo</p>",
+    "answer": "microélément"
+   },
+   {
+    "html": "<p>Cl</p>",
+    "answer": "microélément"
+   },
+   {
+    "html": "<p>Ni</p>",
+    "answer": "microélément"
+   },
+   {
+    "html": "<p>Ca</p>",
+    "answer": "macroélément"
+   },
+   {
+    "html": "<p>P</p>",
+    "answer": "macroélément"
+   }
+  ],
+  "choices": [
+   "macroélément",
+   "microélément"
+  ]
+ },
+ "302669": {
+  "id": "302669",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 3 - bis",
+  "name": "principe carbone",
+  "text": "<p>Parmi les critères ci-dessous, lesquels sont <b>indispensable</b> au mouvement de la <b>sève organique</b> dans la plante?&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>la cohésion des molécules d'eau</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>le chargement actif de sucrose dans les éléments de tube criblés</p>",
+    "fraction": 33.33333,
+    "feedback": ""
+   },
+   {
+    "html": "<p>la continuité des vaisseaux de phloème dans la plante</p>",
+    "fraction": 33.33333,
+    "feedback": ""
+   },
+   {
+    "html": "<p>la proximité entre les vaisseaux de xylème et de phloème</p>",
+    "fraction": 33.33333,
+    "feedback": ""
+   },
+   {
+    "html": "<p>la formation de parois rigide autour des vaisseaux de xylème</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "shuffle": true
+ },
+ "302668": {
+  "id": "302668",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 3 - bis",
+  "name": "principe eau",
+  "text": "<p>Parmi les critères ci-dessous, lesquels sont <b>indispensable</b> au mouvement de la <b>sève minérale</b> dans la plante?&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>la cohésion des molécules d'eau</p>",
+    "fraction": 33.33333,
+    "feedback": ""
+   },
+   {
+    "html": "<p>la continuité des vaisseaux de xylème dans la plante</p>",
+    "fraction": 33.33333,
+    "feedback": ""
+   },
+   {
+    "html": "<p>la continuité des vaisseaux de phloème dans la plante</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>la proximité entre les vaisseaux de xylème et de phloème</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>la formation de parois rigide autour des vaisseaux de xylème</p>",
+    "fraction": 33.33333,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "shuffle": true
+ },
+ "302664": {
+  "id": "302664",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 3 - bis",
+  "name": "role transpiration",
+  "text": "<p>La grande majorité de l'eau prélevée dans le sol par la plante est</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>transpirée sans être utilisée</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>utilisée dans la réaction de photosynthèse</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>utilisé pour la construction de nouveaux tissus</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>utilisée dans les réactions de respiration</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>aucune des réponses n'est correcte</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": false,
+  "shuffle": true
+ },
+ "302587": {
+  "id": "302587",
+  "type": "multichoice",
+  "category": "Cours théorique/Cours 3 - bis",
+  "name": "mouvement eau",
+  "text": "<p>Lorsque l'eau entre dans la racine, elle peut emprunter deux voies. L'une des ces voies est <b>la voie apoplastique.</b> Que signifie ce terme?&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "html": "<p>l'eau passe via les parois cellulaires</p>",
+    "fraction": 100.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>l'eau passe via les plasmodesmes</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>l'eau est transportée activement via des transporteurs plasmiques</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>l'eau est principalement présente dans les plastes cellulaires</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   },
+   {
+    "html": "<p>l'eau passe par les membranes cellulaires</p>",
+    "fraction": 0.0,
+    "feedback": ""
+   }
+  ],
+  "multiple": true,
+  "allOrNothing": true,
+  "shuffle": true
+ },
+ "302646": {
+  "id": "302646",
+  "type": "shortanswer",
+  "category": "Cours théorique/Cours 3 - bis",
+  "name": "nutriment endodere",
+  "text": "<p>Comment se nomme le tissus dans lequel le flux apoplastique de la sève minérale est bloquée, lors de son entrée dans la racine?&nbsp;</p>",
+  "feedback": "",
+  "answers": [
+   {
+    "text": "*endoderme",
+    "fraction": 100.0
+   },
+   {
+    "text": "l'endoderme",
+    "fraction": 100.0
+   }
+  ],
+  "caseSensitive": false
+ }
+}

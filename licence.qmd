@@ -1,0 +1,9 @@
+---
+title: "Licence et crédits"
+---
+
+Les vidéos, slides, notes, schémas et questions de ce site sont de Guillaume Lobet (UCLouvain, Earth and Life Institute).
+
+Ils sont publiés sous licence [Creative Commons Attribution, partage dans les mêmes conditions 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr) (CC BY-SA 4.0) : vous pouvez les réutiliser et les adapter, y compris pour enseigner, à condition de citer l'auteur et de partager vos adaptations sous la même licence.
+
+Pour citer ce cours : *Lobet G., Biologie végétale (LBIR1151), UCLouvain.*
