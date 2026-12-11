@@ -6,7 +6,12 @@ title-block-banner: false
 ---
 
 ```{=html}
-<style>#title-block-header{display:none}</style>
+<style>
+#title-block-header{display:none}
+/* la coupe de racine garde une taille raisonnable, même quand la colonne s'élargit */
+.lb-hero .lb-section{width:100%;max-width:420px;margin:0 auto;justify-self:center}
+@media (max-width:900px){.lb-hero{grid-template-columns:1fr;gap:1.5rem}.lb-hero .lb-section{max-width:300px}}
+</style>
 <div class="lb-hero">
   <div>
     <h1>Biologie végétale</h1>
