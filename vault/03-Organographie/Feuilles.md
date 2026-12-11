@@ -15,7 +15,7 @@ Les feuilles sont les principaux organes photosynthétiques des plantes. C'est e
 **Le limbe** est la partie plate et verte de la feuille, siège de la photosynthèse. Il contient des cellules du [[Mesophylle]] riches en chloroplastes. Sa surface est recouverte d'un [[Epiderme]] percé de [[Stomate|stomates]] permettant les échanges gazeux.  
 **Le pétiole** relie le limbe à la tige au niveau d'un nœud. Il contient des [[Faisceau-Criblo-Vasculaire|faisceaux vasculaires]] prolongeant ceux de la tige. Une feuille sans pétiole est dite **sessile**.
 ![[Pasted image 20260717112032.png]]
-**La gaine foliaire** est la base élargie du pétiole qui entoure la tige, caractéristique notamment des [[Monocotyledones]] (graminées). Les gaines peuvent s'enrouler les unes sur les autres pour former une **pseudotige** (bananier, [[Mais]], blé). 
+**La gaine foliaire** est la base élargie du pétiole qui entoure la tige, caractéristique notamment des [[Monocotyledones]] (graminées). Les gaines peuvent s'emboîter les unes dans les autres pour former une **pseudotige** (bananier). Chez les céréales ([[Mais]], blé), elles enveloppent un vrai chaume : l'axe n'est formé uniquement de gaines qu'au stade jeune, avant la montaison. 
 
 
 **Les nervures** sont les faisceaux vasculaires qui irriguent le limbe. Elles transportent :
@@ -47,10 +47,10 @@ Cette diversité reflète des adaptations à l'environnement : feuilles découp�
 
 ### Phyllotaxie
 La **phyllotaxie** désigne l'arrangement des feuilles sur la tige. Elle est déterminée dès les primordiums foliaires dans le [[Meristeme]] apical. Principaux types :
-- **Alternée** : une feuille par nœud, alternant de part et d'autre.
+- **Alternée distique** : une feuille par nœud, alternant de part et d'autre de la tige (angle de 180°).
 - **Opposée** : deux feuilles par nœud, en face l'une de l'autre.
 - **Verticillée** : trois feuilles ou plus par nœud.
-- **Spiralée** : arrangement hélicoïdal souvent lié à la suite de Fibonacci (angle de 137,5° entre feuilles successives).
+- **Alternée spiralée** : une feuille par nœud, en arrangement hélicoïdal souvent lié à la suite de Fibonacci (angle de 137,5° entre feuilles successives).
 ![[Pasted image 20260717112821.png|508]]
 La phyllotaxie optimise l'exposition des feuilles à la lumière en minimisant leur ombrage mutuel.
 

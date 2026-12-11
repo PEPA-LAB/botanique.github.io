@@ -21,12 +21,12 @@ Une fleur est attachée à la tige par un **pédoncule** qui se termine par un *
 
 **L'androcée (pièces mâles)** :
 - Ensemble des **étamines**, chacune composée :
-  - d'une **anthère** : produit le pollen ([[Gametophyte]] mâle) par méiose
+  - d'une **anthère** : produit, par méiose, des microspores qui se développent en grains de pollen ([[Gametophyte]] mâle)
   - d'un **filet** : relie l'anthère au réceptacle
 
 **Le gynécée (pièces femelles)** :
 - Ensemble des **carpelles**, formant le **pistil** :
-  - **Ovaire** : contient les ovules ([[Gametophyte]] femelle = sac embryonnaire)
+  - **Ovaire** : contient les ovules, qui renferment chacun le sac embryonnaire ([[Gametophyte]] femelle)
   - **Style** : colonne reliant ovaire et stigmate, traversé par le [[Tube-Pollinique]]
   - **Stigmate** : surface réceptrice du pollen lors de la [[Pollinisation]]
 

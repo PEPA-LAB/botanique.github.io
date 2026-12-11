@@ -25,7 +25,7 @@ tags: [LBIR1151]
 
 **Q5.** Quelle est l'origine du phellogène dans les tiges ? Dans les racines ?
 > [!FAQ]- Voir la réponse
-> Dans les tiges : le phellogène est issu de la dédifférenciation des collenchymes et parenchymes sous-épidermiques. Dans les racines : le phellogène est issu du péricycle (tissu racinaire primaire situé entre l'endoderme et la stèle vasculaire).
+> Dans les tiges : le phellogène est issu de la dédifférenciation des collenchymes et parenchymes sous-épidermiques. Dans les racines : le phellogène est issu du péricycle (assise la plus externe de la stèle, juste sous l'endoderme).
 
 ---
 
@@ -37,7 +37,7 @@ tags: [LBIR1151]
 
 **Q7.** Quelle est la différence entre l'aubier et le duramen ? Pourquoi le duramen est-il plus résistant ?
 > [!FAQ]- Voir la réponse
-> L'aubier est le bois vivant ou récemment formé, situé dans la partie externe du bois (proche du cambium). Il est clair et assure le transport de la sève brute. Le duramen est le bois mort situé au centre du tronc. Ses parois sont très fortement lignifiées et imprégnées de tannins, résines et huiles essentielles, ce qui lui confère une résistance mécanique et chimique supérieure à celle de l'aubier, ainsi qu'une résistance accrue aux pathogènes et aux insectes xylophages.
+> L'aubier est le bois vivant ou récemment formé, situé dans la partie externe du bois (proche du cambium). Il est clair et assure le transport de la sève brute. Le duramen est le bois mort situé au centre du tronc. Ses parois sont imprégnées de tannins, résines et huiles essentielles (les « extractibles », et non un surcroît de lignine), ce qui lui confère une résistance mécanique et chimique supérieure à celle de l'aubier, ainsi qu'une résistance accrue aux pathogènes et aux insectes xylophages.
 
 **Q8.** Pourquoi les lenticelles sont-elles indispensables dans les plantes à croissance secondaire ?
 > [!FAQ]- Voir la réponse
@@ -61,7 +61,7 @@ tags: [LBIR1151]
 
 **Q12.** Comment peut-on distinguer en coupe transversale une racine primaire, une racine en début de croissance secondaire, et une racine en croissance secondaire avancée ?
 > [!FAQ]- Voir la réponse
-> Racine primaire : stèle avec xylème primaire en étoile au centre, phloème primaire dans les espaces entre les bras du xylème, entourés de l'endoderme, du cortex et de l'épiderme. Pas de cambium continu. Racine en début de croissance secondaire : formation d'arcs cambiaux dans le parenchyme de la stèle et au niveau du péricycle, mais l'anneau n'est pas encore continu. Cortex et épiderme primaires encore présents. Racine en croissance secondaire avancée : anneau cambial continu, xylème secondaire en couronne, phloème secondaire extérieur, périderme remplaçant l'épiderme. Cortex et épiderme primaires absents (ou en cours de disparition).
+> Racine primaire : stèle avec xylème primaire en étoile au centre, phloème primaire dans les espaces entre les bras du xylème, entourés de l'endoderme, du cortex et de l'épiderme. Pas de cambium continu. Racine en début de croissance secondaire : formation d'arcs cambiaux à partir du procambium résiduel et du péricycle, mais l'anneau n'est pas encore continu. Cortex et épiderme primaires encore présents. Racine en croissance secondaire avancée : anneau cambial continu, xylème secondaire en couronne, phloème secondaire extérieur, périderme remplaçant l'épiderme. Cortex et épiderme primaires absents (ou en cours de disparition).
 
 **Q13.** Expliquer pourquoi la betterave sucrière a une structure en anneaux concentriques différente de celle d'un cerne annuel d'arbre.
 > [!FAQ]- Voir la réponse

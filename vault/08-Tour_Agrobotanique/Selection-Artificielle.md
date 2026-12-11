@@ -35,7 +35,7 @@ La [[Domestication]] des plantes repose sur la sélection artificielle, processu
 - Méristèmes floraux → chou-fleur, brocoli
 - Tige → chou-rave
 
-**[[Mais]]** : téosinte (10 grains/épi durs, non tombants) → maïs moderne (500-1000 grains/épi tendres, facilement récoltables)
+**[[Mais]]** : téosinte (une dizaine de grains durs par épi, qui tombent seuls à maturité) → maïs moderne (500-1000 grains/épi tendres, facilement récoltables)
 
 **[[Fraise]]** : croisement entre deux espèces du Nouveau Monde → fraise moderne (*Fragaria × ananassa*)
 

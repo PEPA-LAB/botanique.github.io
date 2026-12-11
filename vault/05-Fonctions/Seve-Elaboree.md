@@ -26,11 +26,13 @@ La sève élaborée circule sous **pression positive** (contrairement à la sèv
 
 
 **Chargement dans les organes sources (feuilles) :**
-Dans les feuilles (organes sources), la photosynthèse dans le [[Mesophylle|parenchyme palissadique]] produit du saccharose excédentaire. Ce saccharose est chargé **activement** dans le phloème :
+Dans les feuilles (organes sources), la photosynthèse dans le [[Mesophylle|parenchyme palissadique]] produit du saccharose excédentaire. Chez la plupart des plantes herbacées cultivées, ce saccharose est chargé **activement** dans le phloème (chargement apoplastique) :
 1. Transport actif du saccharose dans les cellules compagnes (via des transporteurs membranaires couplés à un symport H⁺)
 2. Transfert vers les cellules criblées adjacentes
 3. Accumulation de saccharose → fort ψs négatif dans le phloème foliaire
 4. Entrée d'eau depuis le [[Xyleme-Primaire|xylème]] adjacent → augmentation de la pression (ψp positif)
+
+Ce n'est pas la seule stratégie : beaucoup d'arbres chargent le phloème de manière **passive**, par voie symplastique, en suivant le gradient de concentration ; d'autres plantes (cucurbitacées) « piègent » les sucres sous forme d'oligosaccharides (raffinose, stachyose) synthétisés dans les cellules compagnes.
 
 **Déchargement dans les organes puits (racines, fruits, méristèmes) :**
 Dans les [[Organe-Source-Puits|organes puits]], le saccharose est consommé pour la respiration ou stocké. Il est déchargé du phloème activement, réduisant la concentration locale en sucres et donc la pression dans le phloème des puits. Ce différentiel de pression entre sources et puits est le moteur du flux de masse.
@@ -53,7 +55,7 @@ La sève élaborée est le vecteur de distribution de l'énergie (carbone fixé 
 
 ## À retenir absolument
 - La sève élaborée est riche en **saccharose**, transportée dans le **phloème** sous **pression positive**
-- Le chargement du saccharose dans le phloème foliaire est **actif** (coût en ATP)
+- Le chargement du saccharose dans le phloème foliaire est le plus souvent **actif** (coût en ATP), mais il peut être passif chez de nombreux arbres
 - Elle peut circuler dans **les deux directions** (contrairement à la sève minérale)
 - Les **feuilles** sont les organes sources, les **racines**, méristèmes et fruits sont les organes puits
 

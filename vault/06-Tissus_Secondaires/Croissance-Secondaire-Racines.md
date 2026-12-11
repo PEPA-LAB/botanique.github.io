@@ -6,7 +6,7 @@ tags: [LBIR1151, anatomie-vegetale, racines, tissus-secondaires, cambium, phello
 # Croissance Secondaire dans les Racines
 
 ## Définition synthétique
-La croissance secondaire dans les racines suit les mêmes principes que dans les tiges (formation de [[Cambium-Vasculaire|cambium vasculaire]] et de [[Phellogene|phellogène]]), mais avec des différences importantes : le cambium racinaire est formé uniquement par dédifférenciation du péricycle et du parenchyme de la stèle (pas de procambium résiduel), et l'épiderme ainsi que le cortex disparaissent lors de cette croissance.
+La croissance secondaire dans les racines suit les mêmes principes que dans les tiges (formation de [[Cambium-Vasculaire|cambium vasculaire]] et de [[Phellogene|phellogène]]), mais avec des différences importantes : le cambium racinaire naît de cellules procambiales restées indifférenciées entre le xylème et le phloème primaires, complétées par le péricycle en face des pôles de xylème, et l'épiderme ainsi que le cortex disparaissent lors de cette croissance.
 
 ## Explication détaillée
 **Rappel : structure primaire de la racine**
@@ -14,11 +14,11 @@ Lors de la croissance primaire, la racine est organisée (de l'extérieur vers l
 - Épiderme (avec poils racinaires)
 - Cortex (parenchyme cortical + endoderme avec [[Cadre-de-Caspari]])
 - [[Stele]] : péricycle + [[Xyleme-Primaire|xylème primaire]] (en étoile) + [[Phloeme-Primaire|phloème primaire]] (entre les pôles du xylème)
-Il n'y a **pas** de procambium résiduel dans la racine (contrairement aux tiges des dicotylédones).
+Chez les dicotylédones, quelques assises de cellules procambiales restent indifférenciées entre le xylème et le phloème primaires : c'est le **procambium résiduel** de la racine, point de départ du cambium (comme dans les faisceaux des tiges, mais avec une disposition alterne).
 
 **Formation du cambium vasculaire dans les racines :**
-**Étape 1 — Dédifférenciation du parenchyme de la stèle :**
-Le parenchyme situé entre les pôles de xylème primaire et de phloème primaire se dédifférencie pour former des **arcs cambiaux**. Ces arcs produisent initialement du xylème secondaire vers l'intérieur et du phloème secondaire vers l'extérieur.
+**Étape 1 — Activation du procambium résiduel :**
+Les cellules procambiales restées indifférenciées à la face interne des massifs de phloème (entre phloème et xylème primaires) reprennent leurs divisions et forment des **arcs cambiaux**. Ces arcs produisent initialement du xylème secondaire vers l'intérieur et du phloème secondaire vers l'extérieur.
 **Étape 2 — Dédifférenciation du péricycle :**
 Le péricycle (couche cellulaire la plus externe de la stèle) se dédifférencie au niveau des pôles du xylème primaire, formant des **arcs péricycliques** supplémentaires.
 **Étape 3 — Formation d'un anneau cambial continu :**
@@ -45,14 +45,14 @@ Le phellogène racinaire produit comme dans les tiges :
 
 | Caractéristique | Tiges | Racines |
 |---|---|---|
-| Origine cambium | Procambium résiduel + parenchyme | Parenchyme stèle + péricycle seulement |
+| Origine cambium | Procambium résiduel + parenchyme interfasciculaire | Procambium résiduel + péricycle (en face des pôles de xylème) |
 | Origine phellogène | Collenchyme/parenchyme cortical | Péricycle |
 | Devenir du cortex | Persiste longtemps | Disparaît lors de la croissance secondaire |
 | Devenir de l'épiderme | Remplacé progressivement par le périderme | Disparaît avec le cortex |
 | Structure primaire | Faisceaux criblo-vasculaires | Stèle étoilée |
 
 **Exemple agronomique :**
-Les racines tubérisées ([[Carotte]], [[Betterave]], navet, radis) doivent leur épaississement à la [[Croissance-Secondaire|croissance secondaire]] : le cambium racinaire produit massivement du [[Xyleme-Secondaire|xylème secondaire]] (pour la [[Carotte]] : riche en parenchyme de réserve) et du phloème secondaire (pour la [[Betterave]] : les anneaux concentriques sont des cernes de xylème et phloème secondaires).
+Les racines tubérisées ([[Carotte]], [[Betterave]], navet, radis) doivent leur épaississement à la [[Croissance-Secondaire|croissance secondaire]] : le cambium racinaire produit massivement du [[Xyleme-Secondaire|xylème secondaire]] et surtout du phloème secondaire riches en parenchyme de réserve (cas de la [[Carotte]]). La [[Betterave]] est un cas particulier : des cambiums surnuméraires se forment successivement à l'extérieur du premier, d'où ses anneaux concentriques, qui ne sont **pas** des cernes annuels.
 
 **Racines latérales : origine endogène**
 Un trait caractéristique des racines (lié à la [[Croissance-Secondaire-Racines|croissance secondaire racinaire]]) : les racines latérales émergent de l'**intérieur** de la racine (origine endogène), depuis le péricycle. Elles doivent donc percer le cortex et l'épiderme pour émerger — contrairement aux tiges qui forment des bourgeons axillaires en surface (origine exogène).
@@ -61,7 +61,7 @@ Un trait caractéristique des racines (lié à la [[Croissance-Secondaire-Racine
 La croissance secondaire racinaire est fondamentale pour les plantes ligneuses (arbres), dont les racines doivent s'épaissir pour soutenir la partie aérienne et pour stocker des réserves. Elle est aussi à la base de la production de nombreuses plantes cultivées à racines tubérisées (carotte, betterave, radis). La disparition du cortex et de l'épiderme modifie profondément les propriétés d'absorption des vieilles racines (devenues imperméables, moins actives pour l'absorption d'eau).
 
 ## Liens avec d'autres concepts du cours
-- [[Cambium-Vasculaire]] : se forme différemment dans la racine (sans procambium résiduel)
+- [[Cambium-Vasculaire]] : se forme dans la racine à partir du procambium résiduel et du péricycle, d'abord en arcs sinueux
 - [[Phellogene]] : dérive du péricycle dans les racines (contrairement aux tiges)
 - [[Stele]] : point de départ de la formation du cambium racinaire
 - [[Cadre-de-Caspari]] : disparaît avec l'endoderme lors de la croissance secondaire racinaire
@@ -70,7 +70,7 @@ La croissance secondaire racinaire est fondamentale pour les plantes ligneuses (
 - [[Carotte]] et [[Betterave]] : exemples agronomiques de croissance secondaire racinaire
 
 ## À retenir absolument
-- Pas de procambium résiduel dans les racines : le cambium vient uniquement du **péricycle** et du **parenchyme de la stèle**
+- Le cambium racinaire vient du **procambium résiduel** (entre xylème et phloème primaires) et du **péricycle** (en face des pôles de xylème)
 - Le cambium racinaire forme d'abord des arcs, puis un **anneau continu**
 - Le phellogène racinaire vient du **péricycle** (contrairement aux tiges)
 - **Cortex et épiderme disparaissent** lors de la croissance secondaire racinaire

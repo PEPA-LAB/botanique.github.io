@@ -14,13 +14,13 @@ La fraise est l'exemple parfait d'un **faux-fruit** ([[Fruit]]) et d'une [[Domes
 
 ### Origine : une histoire d'hybridation accidentelle
 ![[Pasted image 20260727155254.png]]
-**XVe siècle** : *Fragaria virginiana* (Amérique du Nord) arrive en Europe. Petits fruits rouges, aromatiques. Plante **hermaphrodite** (fleurs bisexuées — le terme « monoïque » est inadapté pour une plante à fleurs bisexuées).
+**Début du XVIIe siècle** (au plus tard en 1624) : *Fragaria virginiana* (Amérique du Nord) arrive en Europe. Petits fruits rouges, aromatiques. Plante **hermaphrodite** (fleurs bisexuées — le terme « monoïque » est inadapté pour une plante à fleurs bisexuées).
 **1714** : Amédée François Frézier, officier français, ramène de son expédition au Chili des plants de *Fragaria chiloensis* à Versailles. Cette espèce produit de **gros fruits blancs**, mais est **dioïque** (individus mâles et femelles séparés). Frézier ne ramène que des plants **femelles** → pas de fruits à Versailles !
 **~1750** : En Bretagne (peut-être à Plougastel), des agriculteurs plantent côte à côte les deux espèces pour la pollinisation. Il se produit une **hybridation naturelle** entre *F. virginiana* (mâle hermaphrodite) et *F. chiloensis* (femelle) → naissance de *Fragaria × ananassa* :
 - Gros fruits (hérités de *chiloensis*)
 - Aromatiques et sucrés (hérités de *virginiana*)
 - Plante **hermaphrodite** (facilité de culture)
-*Fragaria × ananassa* est **octaploïde** (8 copies de chaque chromosome, 2n = 8x = 56) — résultat d'allopolyploidie entre deux espèces tétraploïdes.
+*Fragaria × ananassa* est **octaploïde** (8 copies de chaque chromosome, 2n = 8x = 56) — une ploïdie héritée de ses deux parents, eux-mêmes allo-octoploïdes : l'octoploïdie s'est formée il y a environ un million d'années, bien avant l'hybridation du XVIIIe siècle.
 
 ### Botanique : pourquoi la fraise est un faux-fruit
 ![[Pasted image 20260727155307.png]]

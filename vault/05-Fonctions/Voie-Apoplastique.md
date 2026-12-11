@@ -22,7 +22,7 @@ Lors de la [[Transpiration]] active (le jour), la tension dans le [[Xyleme-Prima
 3. Elle s'approche de l'[[Cadre-de-Caspari|endoderme]]
 
 **Blocage au Cadre de Caspari :**
-Au niveau de l'[[Cortex|endoderme]] (couche cellulaire la plus interne du cortex), les parois radiales et transversales sont imprégnées d'une bande hydrophobe appelée [[Cadre-de-Caspari]]. Cette bande, composée de subérine (un polyester hydrophobe), crée une **barrière imperméable** dans l'apoplaste. L'eau ne peut donc plus progresser par la voie apoplastique au-delà de l'endoderme.
+Au niveau de l'[[Cortex|endoderme]] (couche cellulaire la plus interne du cortex), les parois radiales et transversales sont imprégnées d'une bande hydrophobe appelée [[Cadre-de-Caspari]]. Cette bande, composée de lignine (un polymère hydrophobe), crée une **barrière imperméable** dans l'apoplaste. L'eau ne peut donc plus progresser par la voie apoplastique au-delà de l'endoderme.
 À ce point, l'eau est **obligée de traverser la membrane plasmique** des cellules endodermiques pour entrer dans le [[Voie-Symplastique|symplaste]]. Cette contrainte est fondamentale : elle permet à la plante de **filtrer** les solutés entrant dans la stèle, car les membranes possèdent des transporteurs sélectifs.
 ![[Pasted image 20260717153946.png]]
 

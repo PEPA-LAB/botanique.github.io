@@ -16,7 +16,7 @@ La courge fait partie de la famille des Cucurbitacées, qui inclut aussi le conc
 - **Famille** : Cucurbitacées
 - **Sous-classe** : [[Dicotyledones]]
 - **Origine** : Amérique du Nord (Mexique), domestiquée il y a ~10 000 ans
-- *Cucurbita maxima* (potiron, butternut) : Amérique du Sud
+- *Cucurbita maxima* (potiron) : Amérique du Sud ; la courge butternut appartient à une troisième espèce, *C. moschata*
 
 ### Biologie de la plante
 **Type** : **monoïque stricte** — fleurs mâles et femelles séparées sur le même individu.

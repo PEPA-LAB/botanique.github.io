@@ -48,7 +48,7 @@ Le transport de l'eau dans le xylème est un processus **passif** reposant sur l
 1. La [[Transpiration]] foliaire crée une dépression à l'extrémité supérieure des colonnes d'eau.
 2. Les molécules d'eau, fortement cohésives (liaisons hydrogène), sont tirées vers le haut comme une chaîne.
 3. Cette tension est transmise jusqu'aux racines, aspirant l'eau du sol à travers l'[[Epiderme]], le [[Cortex]], le [[Cadre-de-Caspari|cadre de Caspari]] et finalement dans le xylème.
-Ce mécanisme peut générer des pressions négatives (-2 à -15 MPa dans les arbres), ce qui le rend vulnérable à l'embolie.
+Ce mécanisme peut générer des pressions négatives (de l'ordre de −0,5 à −3 MPa chez la plupart des arbres, jusqu'à −10 MPa chez certaines plantes de milieux arides), ce qui le rend vulnérable à l'embolie.
 
 ## Pourquoi c'est important ?
 Le xylème est l'infrastructure hydraulique de la plante. Son efficacité conditionne la productivité des cultures (alimentation en eau et minéraux), et sa vulnérabilité à l'embolie est un facteur limitant en conditions de sécheresse. La structure du xylème a permis aux plantes vasculaires de coloniser les milieux terrestres et de pousser à hauteur d'arbres. En technologie du bois ([[Xyleme-Secondaire]]), les propriétés mécaniques et hydrologiques du xylème sont d'une importance économique considérable.

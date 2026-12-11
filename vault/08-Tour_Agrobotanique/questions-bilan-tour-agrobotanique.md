@@ -24,7 +24,7 @@ tags: [LBIR1151]
 **Q4.** Quelle est l'origine géographique de chacun de ces légumes : tomate, oignon, carotte, pomme de terre, petit pois ?
 
 > [!FAQ]- 📌 Voir la réponse
-> Tomate : Amérique du Sud (régions équatoriales ou Pérou). Oignon : Asie centrale. Carotte : Europe méridionale et Proche-Orient. Pomme de terre : Andes (Amérique du Sud). Petit pois : Croissant fertile (Moyen-Orient). Cette diversité d'origines rappelle que notre alimentation quotidienne est un héritage de la mondialisation botanique, notamment depuis les grandes explorations du XVe-XVIe siècle.
+> Tomate : Amérique du Sud (régions équatoriales ou Pérou). Oignon : Asie centrale. Carotte : Asie centrale (Afghanistan), à partir de la carotte sauvage eurasiatique. Pomme de terre : Andes (Amérique du Sud). Petit pois : Croissant fertile (Moyen-Orient). Cette diversité d'origines rappelle que notre alimentation quotidienne est un héritage de la mondialisation botanique, notamment depuis les grandes explorations du XVe-XVIe siècle.
 
 **Q5.** Quelle différence anatomique distingue le bulbe d'ail du bulbe d'oignon ?
 
@@ -43,7 +43,7 @@ tags: [LBIR1151]
 **Q7.** Expliquez pourquoi le tubercule de pomme de terre est une tige et non une racine. Quelles preuves anatomiques le démontrent ?
 
 > [!FAQ]- 📌 Voir la réponse
-> Le tubercule est une tige pour plusieurs raisons : (1) Il porte des "yeux" qui sont des bourgeons axillaires (nœuds d'une tige) capables de donner naissance à de nouvelles tiges — une racine ne possède jamais de tels bourgeons foliaires. (2) Il se forme à l'extrémité d'un rhizome (tige souterraine horizontale), donc dans la continuité d'une tige. (3) En coupe transversale, on retrouve l'organisation d'une tige : épiderme, parenchyme cortical, anneau de cordons criblo-vasculaires, parenchyme médulaire central hypertrophié (stockant l'amidon). Une racine aurait une stèle centrale avec xylème en étoile — structure absente dans le tubercule.
+> Le tubercule est une tige pour plusieurs raisons : (1) Il porte des "yeux" qui sont des bourgeons axillaires (nœuds d'une tige) capables de donner naissance à de nouvelles tiges — une racine ne possède jamais de tels bourgeons foliaires. (2) Il se forme à l'extrémité d'un stolon (tige souterraine horizontale), donc dans la continuité d'une tige. (3) En coupe transversale, on retrouve l'organisation d'une tige : périderme, parenchyme cortical, anneau de cordons criblo-vasculaires, parenchyme de réserve riche en amidon de part et d'autre de cet anneau, moelle centrale. Une racine aurait une stèle centrale avec xylème en étoile — structure absente dans le tubercule.
 
 **Q8.** Pourquoi est-il remarquable que toutes les variétés de choux (chou blanc, chou-fleur, chou de Bruxelles, chou-rave, chou-kal) appartiennent à la même espèce ? Que nous apprend cela sur la sélection artificielle ?
 
@@ -58,7 +58,7 @@ tags: [LBIR1151]
 **Q10.** Comparez la croissance secondaire de la carotte et de la betterave. Quelle est la particularité de la betterave ?
 
 > [!FAQ]- 📌 Voir la réponse
-> La carotte présente une croissance secondaire normale : un seul cambium (issu du parenchyme de la stèle et du péricycle) produit du xylème secondaire vers l'intérieur (partie centrale claire) et du phloème secondaire vers l'extérieur (partie orange, riche en bêta-carotène). La betterave présente une croissance secondaire anormale : plusieurs anneaux de cambium successifs se forment les uns après les autres à l'extérieur du précédent (cambium accessoires). Chaque anneau de cambium produit du xylème, du phloème et du parenchyme, créant des anneaux concentriques visibles en coupe. Ces anneaux ne correspondent pas à des années de croissance (contrairement aux cernes des arbres), mais au nombre de cambiums accessoires formés.
+> La carotte présente une croissance secondaire normale : un seul cambium (issu du procambium résiduel et du péricycle) produit du xylème secondaire vers l'intérieur (partie centrale claire) et du phloème secondaire vers l'extérieur (partie orange, riche en bêta-carotène). La betterave présente une croissance secondaire anormale : plusieurs anneaux de cambium successifs se forment les uns après les autres à l'extérieur du précédent (cambium accessoires). Chaque anneau de cambium produit du xylème, du phloème et du parenchyme, créant des anneaux concentriques visibles en coupe. Ces anneaux ne correspondent pas à des années de croissance (contrairement aux cernes des arbres), mais au nombre de cambiums accessoires formés.
 
 ---
 

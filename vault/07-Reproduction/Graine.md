@@ -15,14 +15,14 @@ La graine est le résultat de la maturation de l'ovule après la [[Double-Fecond
 **1. Le ou les téguments** :
 - Issus des **téguments de l'ovule** (tissu du [[Sporophyte]] maternel)
 - Forment une enveloppe protectrice imperméable à l'eau et aux agents pathogènes
-- Peuvent être très durs (noyau de cerise) ou plus souples (haricot)
+- Peuvent être très durs (graines « dures » de nombreuses légumineuses sauvages) ou plus souples (haricot cultivé). Attention : le noyau de la cerise n'est pas un tégument mais l'endocarpe lignifié du [[Fruit]]
 
 **2. L'embryon** :
 - Issu du **zygote diploïde (2n)** = résultat de la première fécondation de la [[Double-Fecondation]]
 - Structure de la plantule :
-  - **Tigelle** (épicotyle) : futur axe aérien, portant les premières feuilles (plumule)
   - **Radicule** : futur système racinaire
-  - **Hypocotyle** : axe entre la radicule et les cotylédons
+  - **Tigelle** (= hypocotyle) : axe entre la radicule et l'insertion des cotylédons
+  - **Gemmule** (ou plumule) : bourgeon terminal de l'embryon, au-dessus des cotylédons, qui donnera l'épicotyle et les premières feuilles
   - **Cotylédon(s)** : premières feuilles embryonnaires (1 chez les [[Monocotyledones]], 2 chez les [[Dicotyledones]])
 
 **3. Les réserves nutritives** :
@@ -33,7 +33,7 @@ L'emplacement des réserves distingue deux grands types de graines :
 ### Cas particulier des monocotylédones
 Chez le maïs ([[Mais]]) (monocotylédone), on distingue :
 - **Scutellum** : cotylédon unique interface entre embryon et endosperme
-- **Coléoptile** : gaine protégeant la tigelle lors de la [[Germination]]
+- **Coléoptile** : gaine protégeant la gemmule (premières feuilles) lors de la [[Germination]]
 - **Coléorhize** : gaine protégeant la radicule
 ![[Pasted image 20260728091358.png]]
 ### La graine comme unité de dissémination

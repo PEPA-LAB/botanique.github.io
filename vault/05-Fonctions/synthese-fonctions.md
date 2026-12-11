@@ -111,7 +111,7 @@ Trois voies coexistent, avec un filtre obligatoire :
 ```
 SOL → parois (apoplaste) → [ENDODERME : cadre de Caspari] → symplaste → xylème
                                        ↑
-                              Barrière subérine
+                              Barrière lignifiée
                          Force le passage symplastique
                          = filtrage des ions entrants
 ```
@@ -178,6 +178,6 @@ SOL → parois (apoplaste) → [ENDODERME : cadre de Caspari] → symplaste → 
 ---
 
 ## Connexions inter-sections
-- Section 03 (Anatomie) → architecture vasculaire (xylème/phloème côte à côte dans les faisceaux) est une nécessité pour la boucle xylème-phloème
-- Section 04 (Croissance) → les méristèmes sont des organes puits majeurs
-- Section 06 (à venir) → photosynthèse = source des assimilats transportés par le phloème
+- Section 04 (Tissus primaires) → architecture vasculaire (xylème/phloème côte à côte dans les faisceaux) est une nécessité pour la boucle xylème-phloème
+- Section 04 (Méristèmes) → les méristèmes sont des organes puits majeurs
+- Photosynthèse (détaillée dans LBIR1251) → source des assimilats transportés par le phloème

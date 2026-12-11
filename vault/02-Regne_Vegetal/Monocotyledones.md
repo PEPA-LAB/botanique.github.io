@@ -29,18 +29,18 @@ En coupe transversale de tige, les [[Faisceau-Criblo-Vasculaire|faisceaux criblo
 Les [[Fleur|fleurs]] des monocotylédones ont leurs pièces florales (pétales, sépales, étamines) groupées par 3 ou 6 (rarement 4 ou 5). Exemple : une fleur de tulipe a 3 sépales + 3 pétales + 6 étamines.
 
 ### Exemples majeurs
-- **Graminées** : [[Mais]], blé (*Triticum*), riz (*Oryza sativa*), [[Oignon|orge]], avoine, seigle — base de l'alimentation mondiale.
+- **Graminées** : [[Mais]], blé (*Triticum*), riz (*Oryza sativa*), orge, avoine, seigle — base de l'alimentation mondiale.
 - **Liliacées et alliacées** : [[Oignon]], [[Ail]], tulipe, lis.
 - **Palmiers** (*Arecaceae*) : cocotier, dattier.
 - **Orchidées** (*Orchidaceae*) : famille la plus diverse des angiospermes en nombre d'espèces.
 - **Bananiers** (*Musaceae*).
 
-Les graminées sont particulièrement importantes agronomiquement (voir [[Domestication]]) : leur pseudotige est formée par les gaines foliaires [[Organes-Modifies|enroulées]] les unes sur les autres.
+Les graminées sont particulièrement importantes agronomiquement (voir [[Domestication]]) : au stade jeune, leur tige est entourée de gaines foliaires [[Organes-Modifies|emboîtées]], puis le vrai chaume s'allonge à la montaison.
 
 ## Pourquoi c'est important ?
 Les monocotylédones comprennent les céréales, qui sont à la base de l'alimentation humaine et animale mondiale. Comprendre leur morphologie (notamment les [[Racines]] fasciculées, les [[Feuilles]] à gaine) est essentiel pour leur culture, leur amélioration génétique ([[Selection-Artificielle]]) et la compréhension de leur physiologie.
 
-L'absence de [[Croissance-Secondaire]] chez les monocotylédones implique des stratégies de résistance mécanique différentes (fibres de sclerenchyme, pseudotiges) et limite leur utilisation comme bois de construction — à l'exception du bambou.
+L'absence de [[Croissance-Secondaire]] chez les monocotylédones implique des stratégies de résistance mécanique différentes (fibres de sclérenchyme, gaines foliaires emboîtées) et limite leur utilisation comme bois de construction — à l'exception du bambou.
 
 ## Liens avec d'autres concepts du cours
 - [[Angiospermes]] : groupe parent dont les monocotylédones sont une subdivision

@@ -39,7 +39,7 @@ Quatre processus combinés construisent un système racinaire complexe :
    - *Plagiotropisme* : croissance horizontale.
    - *Hydrotropisme* : vers les zones humides.
    - *Chémotropisme* : vers les zones riches en nutriments.
-4. **Formation de racines latérales** : nées près de l'apex (formation acropétale), elles créent un réseau de plus en plus ramifié.
+4. **Formation de racines latérales** : nées dans la zone de différenciation, juste derrière la zone d'élongation (les plus jeunes sont les plus proches de l'apex : formation acropétale), elles créent un réseau de plus en plus ramifié.
 
 Un plant de [[Mais]] de 30 jours peut ainsi avoir un système racinaire totalisant **plus de 400 mètres** de longueur cumulée.
 

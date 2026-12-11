@@ -25,7 +25,7 @@ tags: [LBIR1151, révision, questions-bilan, organographie, racines, tiges, feui
 **Q2.** Nommez les 4 zones de la racine, de l'apex vers la base, et précisez le rôle de chacune.
 
 > [!FAQ]- Voir la réponse
-> 1. **Apex / coiffe** : capuchon de cellules mortes protégeant le méristème apical des frottements du sol ; sécrète des mucilages lubrifiants.
+> 1. **Apex / coiffe** : capuchon de cellules vivantes (la columelle centrale perçoit la gravité grâce à ses amyloplastes ; les cellules périphériques se détachent au fil de la croissance) protégeant le méristème apical des frottements du sol ; sécrète des mucilages lubrifiants.
 > 2. **Région lisse** : zone de division cellulaire active (méristème) et d'élongation ; c'est ici que se produit la croissance en longueur.
 > 3. **Région pilifère** : couverte de poils racinaires (extensions unicellulaires de l'épiderme) qui augmentent la surface de contact avec le sol et assurent l'absorption de l'eau et des minéraux.
 > 4. **Région subéreuse** : zone âgée, imperméabilisée par la subérine ; les poils racinaires ont disparu ; assure le transport des substances déjà absorbées vers la tige.
@@ -191,12 +191,12 @@ tags: [LBIR1151, révision, questions-bilan, organographie, racines, tiges, feui
 
 ---
 
-**Q13.** Une plante de maïs présente une pseudotige, des feuilles à nervures parallèles, une gaine foliaire avec ligule, et un système racinaire fasciculé avec racines nodales. Expliquez en quoi chacun de ces caractères est cohérent avec l'appartenance du maïs aux monocotylédones.
+**Q13.** Une plante de maïs présente une tige (chaume) enveloppée de gaines foliaires, des feuilles à nervures parallèles, une gaine foliaire avec ligule, et un système racinaire fasciculé avec racines nodales. Expliquez en quoi chacun de ces caractères est cohérent avec l'appartenance du maïs aux monocotylédones.
 
 > [!FAQ]- Voir la réponse
 > Chaque caractère s'explique par les particularités développementales et anatomiques des monocotylédones :
 >
-> **Pseudotige :**
+> **Chaume enveloppé de gaines foliaires :**
 > Chez les monocotylédones herbacées comme le maïs, la tige réelle (chaume) est enveloppée par des gaines foliaires emboîtées. Comme les monocotylédones manquent de cambium et ne peuvent s'épaissir, les gaines foliaires contribuent au support mécanique en formant un cylindre composite. C'est une adaptation à l'absence de croissance secondaire.
 >
 > **Nervures parallèles :**
@@ -253,7 +253,7 @@ tags: [LBIR1151, révision, questions-bilan, organographie, racines, tiges, feui
 > | Nervation du limbe | Nervures parallèles | Nervures en réseau |
 > | Gaine foliaire | Présente (graminées) | Absente ou réduite |
 > | Ligule | Présente (graminées) | Absente |
-> | Pseudotige | Possible (bananier, maïs) | Rare |
+> | Pseudotige | Possible (bananier) | Rare |
 > | Système racinaire (si visible) | Fasciculé, diamètre uniforme | Pivotant, axe dominant |
 >
 > Avec deux ou trois critères concordants, l'identification est fiable. La nervation est souvent le critère le plus accessible et le plus rapide.

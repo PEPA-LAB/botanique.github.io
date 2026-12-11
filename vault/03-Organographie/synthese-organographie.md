@@ -12,7 +12,7 @@ La racine assure le prélèvement de l'eau et des minéraux dans le sol, l'ancra
 
 La tige positionne les feuilles et les fleurs dans l'espace, transporte les sèves entre racines et feuilles, et assure le support mécanique. Unité de construction fondamentale, le bourgeon contient le méristème apical, les primordiums foliaires et les primordiums gemmaires. La croissance est toujours apicale. Le mécanisme de dominance apicale, médié par l'auxine produite par le bourgeon terminal, réprime les bourgeons latéraux ; la suppression de l'apex lève cette inhibition et favorise la ramification. Deux grands ports architecturaux existent : monopodial (axe principal dominant persistent) et sympodial (relais par les branches latérales).
 
-La feuille est l'organe central de la photosynthèse (CO2 + lumière donnent sucres et O2). Elle est composée d'un limbe, d'une nervure centrale, de nervures secondaires et d'un pétiole (absent chez les feuilles sessiles). Les feuilles peuvent être simples ou composées (plusieurs folioles sur un rachis, sans bourgeons axillaires aux aisselles des folioles). Les graminées et les monocotylédones en général présentent des structures spécialisées : gaine foliaire, ligule, et parfois pseudotige. La phyllotaxie (opposée, alternée, verticillée) optimise la capture de lumière. L'hétéroblastie illustre la plasticité phénotypique de la morphologie foliaire.
+La feuille est l'organe central de la photosynthèse (CO2 + lumière donnent sucres et O2). Elle est composée d'un limbe, d'une nervure centrale, de nervures secondaires et d'un pétiole (absent chez les feuilles sessiles). Les feuilles peuvent être simples ou composées (plusieurs folioles sur un rachis, sans bourgeons axillaires aux aisselles des folioles). Les graminées et les monocotylédones en général présentent des structures spécialisées : gaine foliaire, ligule ; chez le bananier, les gaines forment une pseudotige. La phyllotaxie (opposée, alternée — distique ou spiralée —, verticillée) optimise la capture de lumière. L'hétéroblastie illustre la plasticité phénotypique de la morphologie foliaire.
 
 ---
 
@@ -21,7 +21,7 @@ La feuille est l'organe central de la photosynthèse (CO2 + lumière donnent suc
 | Organe | Fonctions principales | Structure clé | Spécificité Monocotylédones | Spécificité Dicotylédones |
 |--------|----------------------|---------------|-----------------------------|---------------------------|
 | **Racine** | Prélèvement eau/minéraux, transport, ancrage, (stockage) | Zones : coiffe / lisse / pilifère / subéreuse | Système fasciculé, pas de croissance secondaire, racines adventives/nodales | Système pivotant, croissance secondaire possible, axe principal dominant |
-| **Tige** | Positionnement feuilles/fleurs, transport sèves, support | Bourgeon (apex + primordiums) ; nœuds, entre-nœuds, cicatrices d'écailles | Pas de croissance secondaire, pseudotige chez certaines espèces (bananier, maïs) | Croissance secondaire (cambium), port souvent monopodial ou sympodial |
+| **Tige** | Positionnement feuilles/fleurs, transport sèves, support | Bourgeon (apex + primordiums) ; nœuds, entre-nœuds, cicatrices d'écailles | Pas de croissance secondaire, pseudotige chez certaines espèces (bananier) | Croissance secondaire (cambium), port souvent monopodial ou sympodial |
 | **Feuille** | Photosynthèse (principale), transpiration | Limbe + nervure centrale + nervures secondaires + pétiole | Nervures parallèles, gaine foliaire, ligule | Nervures en réseau, stipules (fabacées/rosacées), feuilles composées fréquentes |
 
 ---
@@ -59,8 +59,8 @@ La feuille est l'organe central de la photosynthèse (CO2 + lumière donnent suc
 - [ ] Je décris les parties d'une feuille complète (limbe, nervure centrale, nervures secondaires, pétiole)
 - [ ] Je distingue face adaxiale (dessus) et face abaxiale (dessous)
 - [ ] Je distingue feuille simple et feuille composée (et je sais qu'une foliole n'a pas de bourgeon axillaire)
-- [ ] Je connais les structures spécialisées des graminées (gaine, ligule, pseudotige)
-- [ ] Je connais les 3 types de phyllotaxie (opposée, alternée, verticillée)
+- [ ] Je connais les structures spécialisées des graminées (gaine, ligule)
+- [ ] Je connais les types de phyllotaxie (opposée, alternée distique ou spiralée, verticillée)
 - [ ] Je définis l'hétéroblastie et sais donner un exemple
 - [ ] Je distingue nervures parallèles (monocotylédones) et nervures en réseau (dicotylédones)
 
@@ -72,7 +72,7 @@ La feuille est l'organe central de la photosynthèse (CO2 + lumière donnent suc
 
 - **Ne pas confondre foliole et feuille simple** : une foliole n'a pas de bourgeon axillaire à son aisselle. Le bourgeon se trouve à l'aisselle de la feuille composée entière (à la base du pétiole commun).
 
-- **Ne pas confondre tige et pseudotige** : la pseudotige (bananier, maïs, blé) est formée par l'empilement de gaines foliaires ; ce n'est pas un axe vasculaire propre. La vraie tige du maïs est le chaume, interne à la pseudotige.
+- **Ne pas confondre tige et pseudotige** : la pseudotige du bananier est formée par l'empilement de gaines foliaires ; ce n'est pas un axe vasculaire propre. Chez le maïs et le blé, il existe un vrai chaume, simplement enveloppé par les gaines.
 
 - **Ne pas confondre fasciculé (monocotylédones) et pivotant (dicotylédones)** et leurs implications : le système fasciculé n'a pas de croissance secondaire (pas d'épaississement) ; le pivotant peut s'épaissir par activité cambiale.
 

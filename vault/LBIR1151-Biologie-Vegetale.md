@@ -9,7 +9,7 @@ tags: [LBIR1151, index, biologie-végétale, botanique]
 
 ## Résumé principal du cours
 
-Ce cours de biologie végétale introduit l'étude scientifique des plantes, organismes autotrophes fondamentaux pour la vie sur Terre. Les plantes produisent 100% de l'oxygène atmosphérique et 100% des calories humaines (directement ou via les animaux d'élevage). Le cours est structuré en deux grandes parties :
+Ce cours de biologie végétale introduit l'étude scientifique des plantes, organismes autotrophes fondamentaux pour la vie sur Terre. Avec le phytoplancton (qui en produit environ la moitié), les plantes sont à l'origine de l'oxygène atmosphérique, et elles fournissent la quasi-totalité des calories humaines (directement ou via les animaux d'élevage). Le cours est structuré en deux grandes parties :
 
 **Partie 1 — Structure des plantes** : Du niveau macroscopique (organes : racines, tiges, feuilles, fleurs) au niveau microscopique (tissus et cellules), en passant par les deux types de croissance (primaire en longueur, secondaire en largeur).
 

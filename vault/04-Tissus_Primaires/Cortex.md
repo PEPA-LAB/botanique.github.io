@@ -13,7 +13,7 @@ Le cortex racinaire est produit par le **méristème fondamental**, un des trois
 
 ### Organisation concentrique du cortex
 Le cortex racinaire présente une organisation en couches concentriques :
-1. **Exoderme** (couche externe, sous l'épiderme) : présent chez certaines espèces uniquement. Possède des dépôts de subérine similaires au [[Cadre-de-Caspari]], jouant un rôle de filtre externe. N'est pas présent chez toutes les espèces ni dans toutes les conditions.
+1. **Exoderme** (couche externe, sous l'épiderme) : présent chez certaines espèces uniquement. Possède, comme l'endoderme, un [[Cadre-de-Caspari]] et souvent des lamelles de subérine, jouant un rôle de filtre externe. N'est pas présent chez toutes les espèces ni dans toutes les conditions.
 2. **Parenchyme cortical** (couches intermédiaires) : masse principale du cortex, formée de cellules [[Parenchyme|parenchymateuses]] avec des parois primaires fines et de nombreux méats (espaces intercellulaires). Ces cellules sont vivantes, ont une vacuole volumineuse et peu de cytoplasme.
 3. **Endoderme** (couche interne, limite avec la stèle) : couche cellulaire unique, spécialisée avec le [[Cadre-de-Caspari]].
 
@@ -34,8 +34,8 @@ Dans des conditions de faible disponibilité en oxygène (sols engorgés, plante
 L'aérenchyme est particulièrement développé chez les plantes de milieux humides comme le riz ([[Monocotyledones]]) ou les plantes palustres.
 
 ### L'endoderme : couche interne spécialisée
-L'endoderme est la couche cellulaire la plus **interne** du cortex. Elle forme la frontière entre le cortex et la [[Stele]]. Ses cellules présentent le [[Cadre-de-Caspari]], une bande de subérine/lignine sur leurs parois radiales et transversales, qui oblige l'eau à passer par la voie symplastique pour entrer dans la stèle. Chez les [[Monocotyledones]], l'endoderme peut présenter des épaississements en forme de **fer à cheval** (épaississement en U), très visibles en microscopie, qui renforcent la barrière et jouent aussi un rôle mécanique en empêchant l'effondrement de la racine.
-Des **cellules de passage** (sans cadre de Caspari) sont présentes en face des pôles de [[Xyleme-Primaire|xylème]], facilitant le transit de l'eau vers les vaisseaux conducteurs.
+L'endoderme est la couche cellulaire la plus **interne** du cortex. Elle forme la frontière entre le cortex et la [[Stele]]. Ses cellules présentent le [[Cadre-de-Caspari]], une bande de lignine sur leurs parois radiales et transversales, qui oblige l'eau à passer par la voie symplastique pour entrer dans la stèle. Chez les [[Monocotyledones]], l'endoderme peut présenter des épaississements en forme de **fer à cheval** (épaississement en U), très visibles en microscopie, qui renforcent la barrière et jouent aussi un rôle mécanique en empêchant l'effondrement de la racine.
+Des **cellules de passage** (qui gardent leur cadre de Caspari mais ne se subérisent pas) sont présentes en face des pôles de [[Xyleme-Primaire|xylème]], facilitant le transit de l'eau vers les vaisseaux conducteurs.
 
 ## Pourquoi c'est important ?
 Le cortex est le principal tissu impliqué dans la régulation des échanges eau-nutriments entre le sol et les vaisseaux conducteurs. Son organisation, notamment la présence de l'endoderme avec son [[Cadre-de-Caspari]], est fondamentale pour la sélectivité du transport ionique. Sans ce filtre, n'importe quel ion du sol pourrait atteindre la sève brute, ce qui compromettrait l'homéostasie ionique de la plante. Agronomiquement, le cortex racinaire est aussi le site de nombreuses symbioses ([[Mycorhizes]], [[Rhizobium]]) qui améliorent la nutrition minérale.

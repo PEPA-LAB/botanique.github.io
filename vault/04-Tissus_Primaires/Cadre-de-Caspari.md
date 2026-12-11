@@ -6,17 +6,17 @@ tags: [LBIR1151, cadre-de-caspari, endoderme, subérine, lignine, voie-symplasti
 # Cadre de Caspari
 
 ## Définition synthétique
-Bande de subérine et/ou de lignine déposée sur les parois radiales et transversales des cellules de l'endoderme, forçant le passage de l'eau et des ions par la voie symplastique et jouant ainsi le rôle d'un filtre sélectif contrôlant l'entrée des solutés dans la stèle.
+Bande de lignine déposée dans les parois radiales et transversales des cellules de l'endoderme, forçant le passage de l'eau et des ions par la voie symplastique et jouant ainsi le rôle d'un filtre sélectif contrôlant l'entrée des solutés dans la stèle.
 
 ## Explication détaillée
-Le cadre de Caspari (ou bande de Caspari, du nom du botaniste allemand Robert Caspary qui l'a décrit en 1865) est une structure hydrophobe localisée dans les **parois radiales et transversales** des cellules de l'[[Cortex|endoderme]] racinaire. Il s'agit d'un dépôt de **subérine** (un polyester hydrophobe) et/ou de **lignine** qui imprègne la paroi cellulaire à ces endroits précis.
+Le cadre de Caspari (ou bande de Caspari, du nom du botaniste allemand Robert Caspary qui l'a décrit en 1865) est une structure hydrophobe localisée dans les **parois radiales et transversales** des cellules de l'[[Cortex|endoderme]] racinaire. Il s'agit d'un dépôt de **lignine** qui imprègne la paroi cellulaire à ces endroits précis. On l'a longtemps décrit comme subérisé, mais des plantes dépourvues de subérine forment un cadre fonctionnel, alors qu'un défaut de lignification le supprime (Naseer et al., 2012). La subérine n'intervient que plus tard, sous forme de **lamelles** déposées sur toute la face interne des parois endodermiques (stade II de l'endoderme).
 ![[Pasted image 20260717120720.png]]
 ### Localisation précise
 Le cadre de Caspari est présent sur :
-- Les **parois radiales** (parois perpendiculaires à la surface de la racine, entre deux cellules adjacentes dans un même rayon)
-- Les **parois transversales** (parois parallèles à la surface, entre deux couches cellulaires concentriques)
+- Les **parois radiales** (parois orientées selon un rayon de la racine, qui séparent deux cellules endodermiques voisines sur le pourtour de l'anneau)
+- Les **parois transversales** (parois perpendiculaires à l'axe de la racine, qui séparent deux cellules endodermiques superposées le long de la racine)
 
-En revanche, il est **absent** des parois tangentielles (parois parallèles à la surface dans la même couche cellulaire), ce qui permettrait théoriquement un passage apoplastique dans ces zones — mais cela n'est pas fonctionnellement significatif car les parois radiales et transversales sont les axes de flux préférentiel.
+En revanche, il est **absent** des parois tangentielles (parois parallèles à la surface de la racine, l'une tournée vers le cortex, l'autre vers la stèle). Il n'en a pas besoin : une bande continue sur les parois radiales et transversales suffit à sceller l'apoplaste entre cellules voisines. Une substance qui atteint la paroi tangentielle interne a donc forcément traversé une membrane plasmique.
 
 Cette architecture crée une **ceinture continue** de matériau hydrophobe tout autour de chaque cellule endodermique, au niveau de ses jonctions avec les cellules voisines. L'eau et les ions qui circulent dans l'**apoplaste** (parois + espaces intercellulaires) du [[Cortex]] ne peuvent donc pas franchir l'endoderme par l'apoplaste : ils sont bloqués par le cadre de Caspari.
 
@@ -30,10 +30,10 @@ Chez les [[Monocotyledones]], les cellules endodermiques de la racine mature peu
 Cet épaississement en fer à cheval joue aussi un rôle **mécanique** : il empêche la racine de s'effondrer sur elle-même lors de forts gradients de pression hydrique (forte transpiration, forte succion osmotique au niveau de la stèle).
 
 ### Cellules de passage
-Le cadre de Caspari n'est pas présent sur toutes les cellules endodermiques. Il existe des **cellules de passage** (ou cellules de transfert dans certains contextes) qui ne possèdent pas (ou peu) de cadre de Caspari. Ces cellules sont généralement localisées **en face des pôles de xylème** de la [[Stele]]. Elles permettent un transit préférentiel de l'eau et des ions vers les vaisseaux conducteurs. Leur localisation stratégique maximise l'efficacité du transport depuis le sol jusqu'au xylème.
+Toutes les cellules endodermiques possèdent un cadre de Caspari, mais toutes ne poursuivent pas leur différenciation. Les **cellules de passage** gardent leur cadre de Caspari mais ne déposent pas de lamelle de subérine (stade II) : leur membrane plasmique reste directement accessible depuis l'apoplaste du cortex. Ces cellules sont généralement localisées **en face des pôles de xylème** de la [[Stele]]. Elles permettent un transit préférentiel de l'eau et des ions vers les vaisseaux conducteurs. Leur localisation stratégique maximise l'efficacité du transport depuis le sol jusqu'au xylème.
 
 ### Relation avec l'exoderme
-L'[[Cortex|exoderme]] (couche la plus externe du cortex) peut lui aussi posséder des dépôts de subérine analogues au cadre de Caspari, constituant une **première barrière** avant même l'endoderme. Cependant, l'exoderme n'est pas présent chez toutes les espèces ni dans toutes les conditions environnementales.
+L'[[Cortex|exoderme]] (couche la plus externe du cortex) peut lui aussi posséder un cadre de Caspari et des lamelles de subérine, constituant une **première barrière** avant même l'endoderme. Cependant, l'exoderme n'est pas présent chez toutes les espèces ni dans toutes les conditions environnementales.
 
 ## Pourquoi c'est important ?
 Le cadre de Caspari est un des dispositifs les plus élégants de la biologie végétale. Il permet à la plante de contrôler finement la composition ionique de sa sève minérale, d'exclure des xénobiotiques (polluants, ions toxiques) et de maintenir l'homéostasie ionique. Sans lui, le transport des minéraux du sol vers les feuilles serait non sélectif et potentiellement toxique. En agriculture, la compréhension du cadre de Caspari est importante pour étudier l'absorption des nutriments, la tolérance à la salinité et la phytoremédiation des sols contaminés.
@@ -48,11 +48,11 @@ Le cadre de Caspari est un des dispositifs les plus élégants de la biologie v�
 - [[Elements-Mineraux]] : ions dont l'entrée dans la stèle est contrôlée par le cadre de Caspari
 
 ## À retenir absolument
-- Le cadre de Caspari est une bande de **subérine/lignine** sur les parois **radiales et transversales** des cellules endodermiques.
+- Le cadre de Caspari est une bande de **lignine** sur les parois **radiales et transversales** des cellules endodermiques (la subérine forme plus tard des lamelles, au stade II).
 - Il **bloque la voie apoplastique** et force l'eau et les ions à passer par la **voie symplastique**.
 - Il permet à la plante de **contrôler sélectivement** les ions qui entrent dans la stèle.
 - Chez les monocotylédones, les cellules endodermiques peuvent développer un **épaississement en fer à cheval** plus complet.
-- Des **cellules de passage** (sans cadre de Caspari) sont présentes en face des pôles de xylème.
+- Des **cellules de passage** (avec cadre de Caspari mais sans lamelle de subérine) sont présentes en face des pôles de xylème.
 
 ## Questions de révision
 1. Sur quelles parois des cellules endodermiques le cadre de Caspari est-il déposé et pourquoi cela crée-t-il une ceinture continue ?

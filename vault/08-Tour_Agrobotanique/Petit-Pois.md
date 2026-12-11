@@ -24,7 +24,7 @@ La fleur du petit pois est **hermaphrodite** à symétrie bilatérale (zygomorph
 - **2 pétales carènes** (soudés, forment un "bateau" protégeant étamines et pistil)
 - 10 étamines (9 soudées + 1 libre)
 - 1 pistil à ovaire supérieur contenant plusieurs ovules sur la paroi interne
-La fleur est adaptée à la pollinisation par les abeilles/bourdons ([[Zoogamie]]) qui doivent "forcer" la carène pour accéder au nectar.
+Sa morphologie est celle d'une fleur zoogame (les abeilles doivent « forcer » la carène, voir [[Zoogamie]]), mais le pois cultivé est presque strictement **autogame** : la fécondation a lieu dans la carène fermée, avant l'ouverture de la fleur (cléistogamie), ce qui a facilité les croisements contrôlés de Mendel.
 ![[Pasted image 20260727155901.png]]
 ### Le [[Fruit]] : la gousse
 Le fruit du petit pois est une **gousse** (légume botanique) :
@@ -39,7 +39,7 @@ Les vrilles du petit pois sont des [[Organes-Modifies|organes modifiés]] : ce s
 ### Symbiose avec *Rhizobium* ([[Rhizobium]])
 Comme toutes les Fabacées, le petit pois forme une **symbiose racinaire** avec des bactéries du genre *Rhizobium* :
 - Les bactéries infectent les [[Racines]] → formation de **nodules** (excroissances roses/rosées visibles sur les racines)
-- Dans les nodules : les bactéries fixent le **diazote atmosphérique (N₂)** en formes assimilables par la plante (NH₄⁺, NO₃⁻)
+- Dans les nodules : les bactéries fixent le **diazote atmosphérique (N₂)** en formes assimilables par la plante (NH₃, aussitôt converti en NH₄⁺)
 - Échange : la plante fournit des sucres (source d'énergie carbonée) ; la bactérie fournit de l'azote fixé
 - **Avantage agronomique** : les Fabacées enrichissent le sol en azote, utilisées dans les rotations culturales
 

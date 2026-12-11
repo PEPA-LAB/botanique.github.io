@@ -11,7 +11,7 @@ L'évolution des plantes terrestres retrace la conquête progressive du milieu t
 
 ## Explication détaillée
 ![[Pasted image 20260717111649.png]]
-Il y a environ **450 millions d'années**, les premiers végétaux ont quitté le milieu aquatique pour coloniser le milieu terrestre. Des êtres pluricellulaires et photosynthétiques existaient déjà dans les océans sous forme de [[Bryophytes]], mais le saut vers la terre impliquait de relever des défis radicaux : protéger les cellules d'un environnement sec, acquérir des ressources désormais enfouies dans le sol, se soutenir contre la gravité et se reproduire sans eau libre.
+Il y a environ **450 millions d'années**, les premiers végétaux ont quitté le milieu aquatique pour coloniser le milieu terrestre. Des êtres pluricellulaires et photosynthétiques existaient déjà dans les milieux aquatiques sous forme d'algues vertes (les charophytes, groupe frère des plantes terrestres), mais le saut vers la terre impliquait de relever des défis radicaux : protéger les cellules d'un environnement sec, acquérir des ressources désormais enfouies dans le sol, se soutenir contre la gravité et se reproduire sans eau libre.
 
 Le règne végétal est un **groupe monophylétique** : toutes les plantes terrestres descendent d'un ancêtre commun unique, et l'arbre phylogénétique se structure comme une série d'embranchements successifs plutôt que comme une ramification extrêmement complexe. Cette organisation reflète l'apparition séquentielle de grandes innovations :
 

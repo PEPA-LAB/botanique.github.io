@@ -19,9 +19,8 @@ CORTEX (parenchyme cortical)
     ↓
 ENDODERME (avec cadre de Caspari)
     ↓
-PÉRICYCLE
-    ↓
 STÈLE (cylindre central) :
+   - Péricycle (assise externe de la stèle)
    - Xylème primaire (croix centrale)
    - Phloème primaire (entre les pôles de xylème)
 ```
@@ -43,13 +42,13 @@ Chez les **plantes adaptées aux sols engorgés** (riz, jonc, certaines mangrove
 
 ### 3. L'endoderme et le cadre de Caspari
 Couche unique de cellules entourant la stèle, dotée d'une particularité unique :
-- **Cadre de Caspari** ([[Cadre-de-Caspari]]) : bande imperméable de **subérine** et de lignine sur les parois radiales et transversales des cellules endodermiques
+- **Cadre de Caspari** ([[Cadre-de-Caspari]]) : bande imperméable de **lignine** sur les parois radiales et transversales des cellules endodermiques
 - **Conséquence physiologique majeure** : oblige tout flux d'eau et de solutés à transiter par le cytoplasme des cellules endodermiques → **point de contrôle sélectif** entre cortex et stèle (filtre les ions, prévient les pertes vers l'extérieur)
 - Joue un rôle clé dans la **régulation de la pression racinaire** et la sélectivité de l'absorption hydrique
 L'**endoderme** est ainsi le sas physiologique entre la racine externe (perméable, en contact avec le sol) et la racine interne (vasculaire, conductrice).
 ![[Pasted image 20260717120257.png]]
 ### 4. Le péricycle
-Fine couche cellulaire entre endoderme et stèle, à fort potentiel méristématique :
+Assise cellulaire la plus externe de la stèle, directement sous l'endoderme, à fort potentiel méristématique :
 - **Origine des racines secondaires** (latérales) : les cellules du péricycle se déspécialisent en méristème pour former de nouvelles racines
 - Participe à la **croissance secondaire** chez les ligneux (cf. [[Croissance-Secondaire-Racines]])
 
@@ -67,7 +66,7 @@ Cette disposition **alternée** xylème/phloème en croix est un trait diagnosti
 |-----------|-----------------|----------------|
 | Système racinaire dominant | **Fasciculé** (touffe de racines équivalentes) | **Pivotant** (racine principale dominante + secondaires) |
 | Nombre de pôles de xylème | Élevé (>6, souvent polyarches) | Faible (2–5, di- à pentarches) |
-| Croissance secondaire | Absente (sauf exceptions : palmiers, dragonnier) | Présente chez les ligneux |
+| Croissance secondaire | Absente (les rares épaississements secondaires de monocotylédones, chez *Dracaena* ou le yucca, concernent surtout la tige) | Présente chez les ligneux |
 | Exemples | Graminées, riz, blé, maïs, oignon | Féverole, soja, tournesol, betterave, arbres |
 
 Voir aussi [[Monocotyledones]] et [[Dicotyledones]].
@@ -93,10 +92,10 @@ De l'apex vers la base :
 | **Pneumatophores** | Racines aérifères dressées hors du sol | Mangroves, cyprès chauve |
 | **Racines tubéreuses** | Stockage massif d'amidon ou sucres | manioc, patate douce, [[Carotte]], betterave |
 | **Racines contractiles** | Capables de raccourcir, enfoncent les bulbes | Lis, jacinthe, oignon |
-| **Symbioses** | Nodosités à [[Rhizobium]] (légumineuses), associations [[Mycorhizes|mycorhiziennes]] | Féverole, pois, lupin ; >90 % des plantes vasculaires (mycorhizes) |
+| **Symbioses** | Nodosités à [[Rhizobium]] (légumineuses), associations [[Mycorhizes|mycorhiziennes]] | Féverole, pois, lupin ; ~80 % des plantes terrestres (mycorhizes) |
 
 ### Croissance et formation des racines latérales
-Les **racines latérales** se forment à partir du **péricycle**, à distance de l'apex (zone subérifiée), en perçant l'endoderme et le cortex pour émerger à l'extérieur. Leur disposition régulière trahit la position des pôles de xylème (endogène) et explique pourquoi le système racinaire est statistiquement réparti et non aléatoire.
+Les **racines latérales** se forment à partir du **péricycle**, dans la zone de différenciation (à hauteur ou un peu en arrière de la zone pilifère), puis percent l'endoderme et le cortex pour émerger à l'extérieur. Leur disposition régulière reflète la position des pôles vasculaires (en face des pôles de xylème chez la plupart des dicotylédones, des pôles de phloème chez les graminées) et explique pourquoi le système racinaire est statistiquement réparti et non aléatoire.
 
 ### Lien avec le sol et la rhizosphère
 L'épiderme et les poils absorbants sont en contact direct avec la rhizosphère, zone de quelques mm d'épaisseur où les exsudats racinaires (mucilages, sucres, acides organiques) façonnent une communauté microbienne spécifique. L'anatomie racinaire détermine donc l'interface plante–sol–microorganismes.
@@ -124,7 +123,7 @@ L'anatomie racinaire est le **fondement physiologique** de toute la nutrition v�
 - [[Organes-Modifies]] : racines tubéreuses, contractiles, etc.
 
 ## À retenir absolument
-- **De l'extérieur vers l'intérieur** : épiderme (poils absorbants) → cortex (parenchyme) → endoderme (avec cadre de Caspari) → péricycle → stèle (xylème + phloème en disposition **alternée** en croix)
+- **De l'extérieur vers l'intérieur** : épiderme (poils absorbants) → cortex (parenchyme) → endoderme (avec cadre de Caspari) → stèle (péricycle, puis xylème + phloème en disposition **alternée** en croix)
 - Le **cadre de Caspari** est imperméable et oblige tout flux radial à passer par le cytoplasme des cellules endodermiques → **filtre sélectif** entre cortex et stèle
 - Le **péricycle** est à l'origine des racines latérales et participe à la croissance secondaire ; sa déspécialisation est un trait remarquable parmi les tissus différenciés
 

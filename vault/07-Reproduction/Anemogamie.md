@@ -27,7 +27,7 @@ Les fleurs anémogames ont abandonné les investissements attractifs inutiles :
 - Stigmates souvent plumeux ou étendus pour "attraper" le pollen flottant
 
 ### Exemples d'espèces anémogames
-- **Graminées** : blé, riz, avoine, maïs ([[Mais]]), herbes de prairie → source majeure d'allergies
+- **Graminées** : blé, riz, avoine, maïs ([[Mais]]), herbes de prairie → source majeure d'allergies (fleurs de type anémogame ; le blé, le riz et l'avoine sont toutefois surtout autogames)
 - **Conifères** ([[Gymnospermes]]) : pin, épicéa → pollen à ballonnets
 - **Arbres** : bouleau, noisetier, aulne, chêne, platane → pollinisation printanière avant l'apparition des feuilles
 - **Maïs** ([[Mais]]) : la **panicule terminale** (inflorescence mâle) libère d'énormes quantités de pollen qui tombe en cascade sur les **soies** (styles/stigmates des épis femelles)
@@ -39,7 +39,7 @@ Le [[Mais]] est une plante **monoïque stricte** ([[Fleur]]) : les fleurs mâles
 Le pollen anémogame est responsable de la majorité des **rhinites allergiques** saisonnières (rhume des foins). Les pollens de graminées (juin-juillet), de bouleau (mars-avril) et de cyprès/noisetier (février-mars) sont les plus allergisants en Europe.
 
 ## Pourquoi c'est important ?
-L'anémogamie est le mode de pollinisation dominant chez les céréales (blé, riz, maïs, orge, avoine) qui constituent la base de l'alimentation humaine. Comprendre ce mécanisme est essentiel pour comprendre la reproduction de ces cultures et les conditions (isolation, densité de plantation) nécessaires à leur culture.
+Les céréales, base de l'alimentation humaine, ont des fleurs de type anémogame, mais seul le maïs est réellement allogame : le blé, le riz, l'orge et l'avoine sont très majoritairement autogames (le pollen féconde la même fleur, souvent avant son ouverture). Le vent reste le vecteur de leurs rares fécondations croisées. Comprendre ce mécanisme est essentiel pour comprendre la reproduction de ces cultures et les conditions (isolation, densité de plantation) nécessaires à leur culture.
 
 ## Liens avec d'autres concepts du cours
 - [[Pollinisation]] : mécanisme général dont l'anémogamie est une modalité

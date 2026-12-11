@@ -36,9 +36,9 @@ De l'extérieur vers l'intérieur, la stèle comprend :
 
 ### Nombre de pôles vasculaires
 Le **nombre de pôles** de xylème (et de massifs de phloème) est une caractéristique spécifique :
-- **Diarchique** (2 pôles) : typique de nombreuses [[Dicotyledones]].
-- **Triarchique** (3 pôles) : certaines dicotylédones.
-- **Tétrarchique** (4 pôles) : fréquent chez les dicotylédones (ex : chou [[Choux]], colza).
+- **Diarchique** (2 pôles) : typique de nombreuses [[Dicotyledones]] (ex : chou [[Choux]], colza, radis, Arabidopsis).
+- **Triarchique** (3 pôles) : certaines dicotylédones (ex : pois [[Petit-Pois]]).
+- **Tétrarchique** (4 pôles) : fréquent chez les dicotylédones (ex : renoncule).
 - **Polyarchique** (nombreux pôles, ≥5) : typique des [[Monocotyledones]] (maïs [[Mais]], blé, etc.).
 Ce critère est utile pour l'identification anatomique des espèces.
 
@@ -49,7 +49,7 @@ Ce critère est utile pour l'identification anatomique des espèces.
 | Organisation | Xylème et phloème **alternés** en étoile | Xylème et phloème **côte à côte** |
 | Xylème | Lames vasculaires exarches | Vers l'intérieur du faisceau |
 | Phloème | Massifs entre les bras du xylème | Vers l'extérieur du faisceau |
-| Procambium résiduel | Non (chez dicots) | Oui (cambium fasciculaire) |
+| Procambium résiduel | Oui chez les dicots (cellules entre xylème et phloème, futur cambium) ; non chez les monocots | Oui chez les dicots (cambium fasciculaire) |
 | Péricycle | Présent (couche externe) | Absent comme telle |
 
 ### La transition collet

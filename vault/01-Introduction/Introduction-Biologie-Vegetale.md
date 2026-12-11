@@ -16,7 +16,7 @@ Les conséquences de cette autotrophie sont immenses :
 - Elles sont à l'origine de **100% des calories consommées** par l'humanité, directement (céréales, légumes, fruits) ou indirectement (animaux d'élevage nourris par des végétaux)
 - Sans photosynthèse, l'atmosphère terrestre serait irrespirable et aucune vie complexe ne serait possible
 
-D'un point de vue historique, les grandes civilisations humaines ont émergé avec l'invention de l'agriculture, il y a environ **10 000 ans avant J.-C.**, dans plusieurs foyers indépendants (Croissant fertile, Chine, Méso-Amérique). La domestication des plantes a permis la sédentarisation, la spécialisation des tâches et le développement des sociétés complexes.
+D'un point de vue historique, les grandes civilisations humaines ont émergé avec l'invention de l'agriculture, il y a environ **10 000 à 12 000 ans** (vers 10 000-8 000 av. J.-C.), dans plusieurs foyers indépendants (Croissant fertile, Chine, Méso-Amérique). La domestication des plantes a permis la sédentarisation, la spécialisation des tâches et le développement des sociétés complexes.
 
 Le cours LBIR1151 s'articule autour de **deux grandes thématiques** :
 1. **La structure des plantes** : les organes macroscopiques (racines, tiges, feuilles, fleurs, fruits, graines) et les tissus microscopiques qui les composent (méristèmes, épiderme, parenchyme, collenchyme, sclérenchyme, tissu vasculaire)

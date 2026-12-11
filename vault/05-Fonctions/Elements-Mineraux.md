@@ -6,7 +6,7 @@ tags: [LBIR1151, physiologie-vegetale, nutrition-minerale, macroelements, microe
 # Éléments Minéraux
 
 ## Définition synthétique
-Les éléments minéraux sont les nutriments inorganiques essentiels à la croissance et au métabolisme des plantes, divisés en macroéléments (>0,1 % du poids sec : N, P, K, Ca, Mg, S) et microéléments/oligoéléments (<0,1 % : Fe, Mn, Zn, Cu, Mo, B, Cl), absorbés depuis la solution du sol via les [[Racines|poils racinaires]] et les [[Mycorhizes]].
+Les éléments minéraux sont les nutriments inorganiques essentiels à la croissance et au métabolisme des plantes, divisés en macroéléments (>0,1 % du poids sec : N, P, K, Ca, Mg, S) et microéléments/oligoéléments (<0,1 % : Fe, Mn, Zn, Cu, Mo, B, Cl, Ni), absorbés depuis la solution du sol via les [[Racines|poils racinaires]] et les [[Mycorhizes]].
 
 ## Explication détaillée
 **Classification par quantité :**
@@ -32,6 +32,7 @@ Les autres macroéléments prélevés dans le sol :
 - **Molybdène (Mo)** : nitrogénase (fixation azote), réductase des nitrates
 - **Bore (B)** : parois cellulaires, signalisation
 - **Chlore (Cl)** : régulation osmotique, photolyse de l'eau
+- **Nickel (Ni)** : cofacteur de l'uréase (recyclage de l'azote de l'urée)
 
 **Classification par fonction :**
 1. **Rôle structurel** : N (protéines, ADN), P (phospholipides, ADN), Ca (parois), S (acides aminés soufrés)
@@ -64,7 +65,7 @@ La nutrition minérale est le fondement de l'agriculture : la fertilisation vise
 
 ## À retenir absolument
 - Macroéléments (>0,1 %) : O, C, H (eau et CO₂) + K, N, P, Ca, Mg, S (sol)
-- Microéléments (<0,1 %) : Fe, Mn, Zn, Cu, Mo, B, Cl
+- Microéléments (<0,1 %) : Fe, Mn, Zn, Cu, Mo, B, Cl, Ni
 - N et P sont souvent les éléments **limitants** en agriculture
 - L'absorption nécessite des **transporteurs membranaires spécifiques** (sélectivité à l'endoderme)
 - **Loi de Liebig** : l'élément le plus limitant détermine la croissance globale

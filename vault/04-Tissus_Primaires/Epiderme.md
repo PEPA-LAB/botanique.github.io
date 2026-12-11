@@ -16,7 +16,7 @@ Au niveau des [[Racines]], l'épiderme est appelé **rhizoderme**. Il est caract
 
 Les poils absorbants peuvent atteindre plusieurs millimètres de longueur et s'immiscent entre les particules de sol, permettant une capture maximale de l'eau (par différence de [[Potentiel-Hydrique]]) et des ions minéraux ([[Elements-Mineraux]]). On les retrouve dans la **zone pilifère** de la racine, juste en arrière de la zone lisse. Une fois que la racine a avancé dans le sol grâce à la division des cellules méristématiques, les cellules de la zone pilifère restent fixes dans le sol — elles ne bougent plus — et évoluent vers la zone subéreuse (suberisée).
 
-Au-dessous de l'épiderme racinaire, on peut trouver l'**exoderme**, qui est la couche la plus externe du [[Cortex]]. Cette couche, quand elle est présente, possède des barrières hydrophobes (dépôts de subérine) similaires au [[Cadre-de-Caspari]], contribuant à filtrer les échanges entre le sol et le cortex.
+Au-dessous de l'épiderme racinaire, on peut trouver l'**exoderme**, qui est la couche la plus externe du [[Cortex]]. Cette couche, quand elle est présente, possède, comme l'endoderme, un [[Cadre-de-Caspari]] lignifié et souvent des lamelles de subérine, contribuant à filtrer les échanges entre le sol et le cortex.
 
 ### Épiderme aérien (tiges et feuilles)
 L'épiderme des [[Tiges]] et des [[Feuilles]] doit au contraire **limiter les pertes en eau** vers l'atmosphère. Il est donc recouvert d'une **cuticule cireuse** (cutine + cires épicuticulaires), une couche imperméable synthétisée par les cellules épidermiques elles-mêmes. Cette cuticule constitue une barrière physique efficace contre la dessiccation, les pathogènes et les UV.

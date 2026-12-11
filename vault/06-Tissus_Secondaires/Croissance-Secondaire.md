@@ -10,7 +10,7 @@ La croissance secondaire est l'épaississement radial de la plante par l'activit
 
 ## Explication détaillée
 **Distinction croissance primaire / secondaire :**
-La **croissance primaire** résulte de l'activité des [[Meristeme|méristèmes apicaux]] (apex caulinaire et racinaire) et assure la croissance en longueur : élongation des tiges, développement de nouveaux organes ([[Feuilles]], [[Racines]]...). C'est la seule croissance chez les herbacées et les monocotylédones.
+La **croissance primaire** résulte de l'activité des [[Meristeme|méristèmes apicaux]] (apex caulinaire et racinaire) et assure la croissance en longueur : élongation des tiges, développement de nouveaux organes ([[Feuilles]], [[Racines]]...). C'est la seule croissance chez les monocotylédones et chez beaucoup de plantes herbacées.
 
 La **croissance secondaire** résulte de l'activité des **méristèmes secondaires latéraux** et assure la croissance en diamètre (en largeur). Elle s'ajoute à la croissance primaire chez les plantes ligneuses, qui grandissent donc simultanément en longueur ET en épaisseur.
 
@@ -20,7 +20,7 @@ La **croissance secondaire** résulte de l'activité des **méristèmes secondai
 
 **Qui réalise la croissance secondaire ?**
 - **Présente chez :** [[Dicotyledones|dicotylédones]] ligneuses (chêne, hêtre, peuplier), [[Gymnospermes]] (pin, épicéa, sapin)
-- **Absente chez :** [[Monocotyledones|monocotylédones]] (graminées, palmiers, lily – pas de bois classique), dicotylédones herbacées (Arabidopsis, tournesol herbacé)
+- **Absente chez :** [[Monocotyledones|monocotylédones]] (graminées, palmiers, lily – pas de bois classique), et limitée chez de nombreuses dicotylédones herbacées (elle existe toutefois chez Arabidopsis, le tournesol, ou dans les racines de carotte et de betterave)
 
 **Importance écologique et économique :**
 La croissance secondaire est ce qui permet aux arbres d'atteindre des hauteurs impressionnantes (le séquoia Hyperion, 115 m) et de vivre des millénaires (Mathusalem, un pin de 4 800 ans). Sans l'épaississement radial par le bois, la tige ne pourrait pas soutenir le poids croissant des branches et de la cime.
@@ -34,7 +34,7 @@ Le bois produit est fondamental pour :
 ![[06-tissus-sec_5.1_croissance_secondaire_intro_image2.jpeg]]
 
 **Exemple agronomique :**
-Les carottes ([[Carotte]]) et betteraves ([[Betterave]]) constituent un exemple important de croissance secondaire dans les racines : c'est ce processus qui permet l'épaississement des racines de stockage, avec formation de xylème secondaire central et de phloème secondaire externe.
+Les carottes ([[Carotte]]) et betteraves ([[Betterave]]) constituent un exemple important de croissance secondaire dans les racines : c'est ce processus qui permet l'épaississement des racines de stockage, avec formation de xylème secondaire central et de phloème secondaire externe chez la carotte, et de plusieurs cambiums successifs formant des anneaux concentriques chez la betterave.
 
 ## Pourquoi c'est important ?
 La croissance secondaire est à la base de l'existence du bois, l'une des ressources renouvelables les plus importantes pour l'humanité. Elle conditionne aussi la longévité des arbres, la structure des forêts, et la résistance mécanique des plantes ligneuses. Sur le plan physiologique, comprendre ce processus éclaire la formation de l'écorce, la protection contre les pathogènes et les incendies, et les adaptations aux milieux saisonniers.
@@ -50,7 +50,7 @@ La croissance secondaire est à la base de l'existence du bois, l'une des ressou
 ## À retenir absolument
 - La croissance secondaire = croissance en **diamètre** (≠ primaire = longueur)
 - Deux méristèmes : **cambium vasculaire** (bois + liber) et **phellogène** (liège + phelloderme)
-- Présente chez les **dicotylédones ligneuses** et **gymnospermes** uniquement
+- Présente surtout chez les **dicotylédones ligneuses** et les **gymnospermes**, plus discrète chez de nombreuses dicotylédones herbacées, absente chez les monocotylédones
 - Permet les arbres immenses et la longévité millénaire
 - Les deux types de croissance coexistent simultanément chez les plantes ligneuses
 

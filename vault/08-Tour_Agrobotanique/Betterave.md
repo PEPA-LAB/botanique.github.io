@@ -6,7 +6,7 @@ tags: [LBIR1151, betterave, Beta-vulgaris, Amaranthacee, racine-tuberisee, crois
 # Betterave
 ![[Pasted image 20260727154206.png]]
 ## Définition synthétique
-La betterave (*Beta vulgaris*, Amaranthacée, dicotylédone) est originaire d'Europe ; sa racine tubérisée présente une **croissance secondaire anormale** (plusieurs cambiums accessoires successifs formant des anneaux concentriques, ≠ cernes annuels), permettant une tubérisation massive, avec des variétés alimentaires, sucrières (50% du sucre européen) et fourragères.
+La betterave (*Beta vulgaris*, Amaranthacée, dicotylédone) est originaire d'Europe ; sa racine tubérisée présente une **croissance secondaire anormale** (plusieurs cambiums accessoires successifs formant des anneaux concentriques, ≠ cernes annuels), permettant une tubérisation massive, avec des variétés alimentaires, sucrières (quasi-totalité du sucre produit dans l'UE) et fourragères.
 
 ## Explication détaillée
 La betterave est l'un des exemples les plus instructifs de **croissance secondaire anormale** en botanique, et un pilier de l'industrie sucrière européenne.
@@ -21,7 +21,7 @@ La betterave est l'un des exemples les plus instructifs de **croissance secondai
 ### Variétés de *Beta vulgaris*
 Comme les [[Choux]], *Beta vulgaris* a donné plusieurs variétés par [[Selection-Artificielle]] :
 - **Betterave rouge** (= potagère) : consommée pour sa racine rouge riche en bétalaïnes (pigments rouges, ≠ anthocyanes)
-- **Betterave sucrière** : racine blanche très volumineuse, 15-20% de saccharose. Représente ~50% de la production sucrière européenne (l'autre 50% venant de la canne à sucre tropicale)
+- **Betterave sucrière** : racine blanche très volumineuse, 15-20% de saccharose. Elle fournit la quasi-totalité du sucre produit dans l'Union européenne (la canne n'y est cultivée que dans les départements d'outre-mer français). L'UE produit environ la moitié du sucre de betterave mondial, mais la betterave ne représente qu'environ 20 % du sucre mondial, le reste venant de la canne
 - **Betterave fourragère** : variété à large racine pour l'alimentation animale
 
 ### La croissance secondaire anormale : les anneaux concentriques

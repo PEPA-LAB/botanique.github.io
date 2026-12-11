@@ -16,7 +16,7 @@ Ce processus est **irréversible** : une fois le [[Meristeme]] apical transform�
 ### Les trois grands contrôles de la floraison
 **1. Contrôle photopériodique ([[Photoperiodicisme]])** :
 La plante détecte la durée relative de la nuit (et non du jour) via le **phytochrome** dans les feuilles :
-- **Plantes de jour court (PJC)** : fleurissent quand la nuit dépasse un seuil critique (ex : chrysanthème, coton, chanvre, riz, oignon). Fleurissent en automne.
+- **Plantes de jour court (PJC)** : fleurissent quand la nuit dépasse un seuil critique (ex : chrysanthème, coton, chanvre, riz, soja). Fleurissent en automne.
 - **Plantes de jour long (PJL)** : fleurissent quand la nuit est inférieure à un seuil critique (ex : avoine, orge, laitue, épinard). Fleurissent en été.
 - **Plantes indifférentes** : fleurissent indépendamment de la photopériode (tomate, [[Mais]])
 

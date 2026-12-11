@@ -7,7 +7,7 @@ tags: [LBIR1151, carotte, Daucus-carota, Apiacee, racine-tuberisee, croissance-s
 ![[Pasted image 20260727154212.png]]
 
 ## Définition synthétique
-La carotte (*Daucus carota*, Apiacée, dicotylédone) est originaire d'Europe/Proche-Orient ; son organe comestible est une **racine tubérisée** par [[Croissance-Secondaire]] normale (xylème secondaire clair au centre, phloème secondaire orange riche en β-carotène à l'extérieur), plante bisannuelle nécessitant la [[Vernalisation]] pour fleurir.
+La carotte (*Daucus carota*, Apiacée, dicotylédone) descend de la carotte sauvage d'Europe et d'Asie occidentale, mais a été domestiquée en Asie centrale ; son organe comestible est une **racine tubérisée** par [[Croissance-Secondaire]] normale (xylème secondaire clair au centre, phloème secondaire orange riche en β-carotène à l'extérieur), plante bisannuelle nécessitant la [[Vernalisation]] pour fleurir.
 
 ## Explication détaillée
 La carotte est l'un des légumes les plus consommés en Europe. Sa couleur orange est due aux **β-carotènes** (provitamine A), bien que les carottes ancestrales aient été blanches, jaunes ou violettes — la carotte orange fut sélectionnée aux Pays-Bas au XVIIe siècle (peut-être en hommage à la Maison d'Orange).
@@ -16,7 +16,7 @@ La carotte est l'un des légumes les plus consommés en Europe. Sa couleur orang
 - **Nom scientifique** : *Daucus carota* subsp. *sativus*
 - **Famille** : Apiacées (= Ombellifères), reconnaissables à leurs [[Inflorescence|inflorescences]] en **ombelles** composées : fenouil, céleri, persil, coriandre, angélique, carvi
 - **Sous-classe** : [[Dicotyledones]]
-- **Origine** : Europe méridionale et Proche-Orient (ancêtre sauvage : *Daucus carota* sauvage, encore présent dans nos prairies)
+- **Origine** : domestication en Asie centrale (région de l'Afghanistan actuel) il y a environ 1 100 ans, à partir de la carotte sauvage (*Daucus carota*), largement répandue en Europe et en Asie occidentale et encore présente dans nos prairies
 - **Cycle** : **bisannuelle** — accumule des réserves la première année, monte en graine la deuxième après [[Vernalisation]]
 
 ### La racine tubérisée : croissance secondaire normale

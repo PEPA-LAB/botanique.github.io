@@ -74,6 +74,6 @@ Dans la feuille, l'épiderme adaxial et abaxial encadre le mésophylle. Le paren
 - L'**aérenchyme** n'est pas un tissu à part entière : c'est du parenchyme dont les cellules sont mortes de façon programmée, laissant des lacunes d'air
 - Le **cadre de Caspari** n'est pas une membrane : c'est une imprégnation hydrophobe des parois cellulaires de l'endoderme
 - Le **xylème primaire** se forme de l'extérieur vers l'intérieur (**centripète**) dans la racine : le protoxylème est le plus externe, le métaxylème le plus interne
-- Dans la tige, le xylème est **vers l'intérieur** du cordon vasculaire, et le phloème **vers l'extérieur** — c'est l'inverse dans les nervures foliaires (xylème adaxial = vers le dessus, phloème abaxial = vers le dessous)
+- Dans la tige, le xylème est **vers l'intérieur** du cordon vasculaire, et le phloème **vers l'extérieur** — dans les nervures foliaires, cette disposition se prolonge par continuité : l'intérieur de la tige devient la face supérieure de la feuille (xylème adaxial = vers le dessus, phloème abaxial = vers le dessous)
 - Les **tubes criblés** sont vivants mais sans noyau à maturité — c'est leur cellule compagne qui gère leur métabolisme
 - Ne pas confondre **poils absorbants** (extensions unicellulaires de l'épiderme) et **racines latérales** (structures multicellulaires issues du péricycle)

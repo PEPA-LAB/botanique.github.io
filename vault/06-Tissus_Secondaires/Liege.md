@@ -34,10 +34,10 @@ Puisque le liège est imperméable aux gaz, les cellules vivantes des tissus int
 Quand le [[Phellogene|phellogène]] meurt et se renouvelle plus profondément dans la tige, les tissus morts extérieurs au nouveau phellogène s'accumulent : c'est le **rhytidome**. Il comprend les anciens péridermes et le phloème secondaire non fonctionnel coincé entre eux. Le rhytidome peut se détacher en plaques (platane, bouleau) ou rester en place sous forme d'écorce rugueuse et fissurée (chêne).
 ![[Pasted image 20260727150612.png]]
 **Utilisation humaine du liège :**
-Le liège commercial provient du **Chêne-liège** (*Quercus suber*), arbre méditerranéen dont le phellogène est particulièrement actif et dont le liège peut être récolté tous les 9-12 ans sans tuer l'arbre (seulement l'écorce externe est enlevée, le phellogène reste actif). Utilisations : bouchons de bouteilles, dalles de sol, panneaux isolants, semelles de chaussures, flotteurs.
+Le liège commercial provient du **Chêne-liège** (*Quercus suber*), arbre méditerranéen dont le phellogène est particulièrement actif et dont le liège peut être récolté tous les 9-12 ans sans tuer l'arbre : la récolte (démasclage) retire le liège jusqu'au phellogène ; celui-ci, mis à nu, meurt, et un nouveau phellogène se reforme rapidement en dessous et produit le liège de la récolte suivante. Utilisations : bouchons de bouteilles, dalles de sol, panneaux isolants, semelles de chaussures, flotteurs.
 
 ## Pourquoi c'est important ?
-Le liège est un tissu fondamental pour la survie des plantes ligneuses dans des environnements contraignants (sécheresse, incendies, pathogènes). Il est aussi une ressource économique importante. À l'échelle cellulaire, la subérine est également présente dans le [[Cadre-de-Caspari]] de l'endoderme racinaire, rappelant que c'est un matériau de "barrière" réutilisé par la plante dans différents contextes.
+Le liège est un tissu fondamental pour la survie des plantes ligneuses dans des environnements contraignants (sécheresse, incendies, pathogènes). Il est aussi une ressource économique importante. À l'échelle cellulaire, la subérine se retrouve aussi dans les lamelles qui tapissent les cellules de l'endoderme et de l'exoderme racinaires (en complément du [[Cadre-de-Caspari]], qui est lui lignifié), rappelant que c'est un matériau de "barrière" réutilisé par la plante dans différents contextes.
 
 ## Liens avec d'autres concepts du cours
 - [[Phellogene]] : le méristème qui produit le liège

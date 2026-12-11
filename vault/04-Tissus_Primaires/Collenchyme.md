@@ -46,7 +46,7 @@ Il existe un continuum entre les trois types cellulaires fondamentaux :
 Dans certains organes en cours de maturation, du collenchyme peut se transformer progressivement en [[Sclerenchyme]] par lignification des parois.
 
 ## Pourquoi c'est important ?
-Le collenchyme illustre une solution évolutive élégante au problème du soutien dans les plantes herbacées en croissance : permettre la rigidité nécessaire pour se tenir debout tout en restant compatible avec l'élongation des cellules. Sans collenchyme, les tiges herbacées jeunes s'effondreraient sous leur propre poids avant même d'avoir achevé leur croissance. Agronomiquement, la résistance à la verse (chute des tiges) des céréales est en partie liée à la qualité des tissus de soutien, dont le collenchyme fait partie.
+Le collenchyme illustre une solution évolutive élégante au problème du soutien dans les plantes herbacées en croissance : permettre la rigidité nécessaire pour se tenir debout tout en restant compatible avec l'élongation des cellules. Sans collenchyme, les tiges herbacées jeunes s'effondreraient sous leur propre poids avant même d'avoir achevé leur croissance. Agronomiquement, le collenchyme compte surtout chez les dicotylédones herbacées (céleri, betterave, tomate) ; chez les céréales, qui n'en ont pratiquement pas, la résistance à la verse (chute des tiges) repose sur le [[Sclerenchyme]] (gaines de fibres, anneau sclérifié sous l'épiderme).
 
 ## Liens avec d'autres concepts du cours
 - [[Parenchyme]] : tissu voisin moins différencié, cellules à paroi primaire mince

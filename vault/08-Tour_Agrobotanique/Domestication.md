@@ -10,7 +10,7 @@ La domestication est le processus plurimillénaire d'acquisition et de transform
 
 ## Explication détaillée
 
-La domestication des plantes a commencé il y a environ **10 000 à 8 000 ans avant J.-C.** dans plusieurs centres indépendants à travers le monde :
+La domestication des plantes a commencé vers **10 000 à 8 000 ans avant J.-C.** (soit il y a environ 10 000 à 12 000 ans) dans plusieurs centres indépendants à travers le monde :
 - **Croissant fertile** (Moyen-Orient) : blé, orge, [[Petit-Pois]], lentille, lin
 - **Chine** : riz, soja, millet
 - **Amérique centrale/Mexique** : [[Mais]], [[Courge]], [[Haricot]], [[Tomate]]
@@ -27,7 +27,7 @@ La domestication résulte d'une **pression de sélection différente de la séle
 - La sélection naturelle favorise la **survie et la reproduction** de l'individu dans son milieu
 - La [[Selection-Artificielle]] humaine favorise ce qui est **utile à l'humain** : rendement, taille, goût, facilité de récolte, conservation
 
-Exemple emblématique : le **[[Mais]]** moderne vs son ancêtre sauvage le **téosinte** (*Zea mays* subsp. *parviglumis*, Mexique). Le téosinte produit une dizaine de grains durs et non détachables par épi. Par milliers d'années de sélection, les populations amérindiennes ont créé le maïs moderne à des centaines de grains tendres et facilement récoltables.
+Exemple emblématique : le **[[Mais]]** moderne vs son ancêtre sauvage le **téosinte** (*Zea mays* subsp. *parviglumis*, Mexique). Le téosinte produit des épis d'une dizaine de grains durs, enfermés dans une enveloppe coriace, qui se désarticulent et tombent seuls à maturité. Par milliers d'années de sélection, les populations amérindiennes ont créé le maïs moderne à des centaines de grains tendres et facilement récoltables.
 
 ### Conséquences biologiques de la domestication
 
@@ -35,7 +35,7 @@ La domestication entraîne souvent :
 1. **Perte de la capacité de dissémination naturelle** : grains non tombants ([[Mais]], blé), fruits ne s'ouvrant pas spontanément
 2. **Perte des défenses naturelles** : réduction des épines, des toxines, des glucosinolates (sélection du [[Choux]] de Bruxelles moderne)
 3. **Dépendance à l'humain** pour la reproduction : le maïs cultivé ne peut pas se disséminer seul (les grains sont retenus sur l'épi même à maturité)
-4. **Uniformité génétique** : la [[Selection-Artificielle]] réduit la diversité génétique, créant une vulnérabilité aux maladies (ex : mildiou de la pomme de terre, Grande Famine irlandaise 1845-1849)
+4. **Uniformité génétique** : la [[Selection-Artificielle]] réduit la diversité génétique, créant une vulnérabilité aux maladies (ex : mildiou de la pomme de terre, Grande Famine irlandaise 1845-1852)
 
 ### Les 30 espèces qui nourrissent le monde
 
@@ -55,7 +55,7 @@ La domestication a permis le développement des civilisations humaines en assura
 - [[Organes-Modifies]] : la domestication cible souvent des organes modifiés
 
 ## À retenir absolument
-- Domestication : il y a **10 000-8 000 ans** dans plusieurs centres indépendants
+- Domestication : vers **10 000-8 000 av. J.-C.** (il y a 10 000 à 12 000 ans) dans plusieurs centres indépendants
 - Seulement **30 espèces** fournissent **95% des calories** humaines ; **4 espèces** = 60% des calories
 - Conséquences : **perte d'autonomie reproductive**, réduction diversité génétique, dépendance à l'humain
 - Le [[Mais]] vs téosinte = exemple canonique de domestication radicale

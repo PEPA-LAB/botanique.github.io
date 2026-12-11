@@ -15,7 +15,8 @@ Le photopériodisme est l'un des principaux mécanismes de contrôle de la [[Flo
 **Plantes de jour court (PJC)** :
 - Fleurissent lorsque la nuit dépasse leur **seuil critique** (nuit longue)
 - Fleurissent naturellement en **automne** (jours raccourcissant après le 21 juin dans l'hémisphère nord)
-- Exemples : chrysanthème, **coton**, **chanvre**, **riz**, **oignon** ([[Oignon]] — cultivars de jour court adaptés aux tropiques ; les cultivars de jour long existent aussi pour les latitudes tempérées), soja, poinsettia
+- Exemples : chrysanthème, **coton**, **chanvre**, **riz**, soja, poinsettia
+- Attention à l'[[Oignon]] : ses cultivars « de jour court » (tropiques) ou « de jour long » (latitudes tempérées) sont définis par la photopériode qui déclenche la **bulbaison**, pas la floraison (celle-ci dépend surtout de la [[Vernalisation]])
 - En serre, on peut forcer la floraison en **rallongeant artificiellement la nuit** (obturations)
 
 **Plantes de jour long (PJL)** :
@@ -34,7 +35,7 @@ La mesure de la durée de la nuit est assurée par le **phytochrome**, une prot�
 - **Pr** (absorbe le rouge, 660 nm) → converti en Pfr par la lumière rouge
 - **Pfr** (absorbe le rouge lointain, 730 nm) → converti en Pr dans le noir ou par lumière rouge lointain
 
-Pendant la nuit, le Pfr se reconvertit lentement en Pr. La durée de cette conversion renseigne la plante sur la longueur de la nuit. Chez les **PJC**, le Pfr est la **forme inhibitrice de la floraison** : c'est la **disparition progressive du Pfr** pendant une nuit suffisamment longue qui **lève l'inhibition** et permet la floraison. (Symétriquement, chez les PJL, c'est la persistance d'un Pfr résiduel — nuit courte — qui maintient la voie florale active.) Une accumulation suffisante de Pr (nuit longue) déclenche la production de florigène ([[Floraison]]).
+Pendant la nuit, le Pfr se reconvertit en Pr. On a longtemps pensé que cette reconversion servait de « sablier » mesurant la nuit ; on sait aujourd'hui qu'elle est trop rapide (quelques heures) pour cela. La mesure repose sur l'**horloge circadienne** : la plante confronte son heure interne à la présence ou non de lumière, perçue par les phytochromes et les cryptochromes. Chez *Arabidopsis* (PJL), la protéine CONSTANS (CO) n'est stabilisée que si la lumière persiste en fin de journée, c'est-à-dire en jours longs ; elle active alors le gène du florigène FT ([[Floraison]]). Chez les PJC comme le riz, le même circuit fonctionne avec une logique inversée. La description classique qui suit (Pfr inhibiteur chez les PJC) reste utile pour interpréter les expériences d'interruption de nuit. Chez les **PJC**, le Pfr est la **forme inhibitrice de la floraison** : c'est la **disparition progressive du Pfr** pendant une nuit suffisamment longue qui **lève l'inhibition** et permet la floraison. (Symétriquement, chez les PJL, c'est la persistance d'un Pfr résiduel — nuit courte — qui maintient la voie florale active.) Une accumulation suffisante de Pr (nuit longue) déclenche la production de florigène ([[Floraison]]).
 
 ### Importance de la latitude
 Le photopériodisme explique pourquoi les variétés de plantes sont souvent **adaptées à une latitude** précise. Une variété de riz PJC sélectionnée pour les tropiques (jours courts constants) ne fleurira pas correctement aux latitudes tempérées où les nuits d'été sont trop courtes. C'est un facteur majeur dans la sélection variétale pour la [[Domestication]].
@@ -45,14 +46,14 @@ Le photopériodisme est exploité massivement en horticulture : production de ch
 ## Liens avec d'autres concepts du cours
 - [[Floraison]] : processus déclenché par le photopériodisme
 - [[Vernalisation]] : autre mécanisme de contrôle de la floraison
-- [[Oignon]] : cultivars de jour court (tropicaux) ou de jour long (tempérés)
+- [[Oignon]] : la photopériode y contrôle la bulbaison (cultivars de jour court tropicaux, de jour long tempérés), pas la floraison
 - [[Mais]] : plante indifférente (contrôle phénologique)
 - [[Domestication]] : sélection de variétés adaptées à des photopériodes spécifiques
 
 ## À retenir absolument
 - La plante mesure la **durée de la NUIT**, pas du jour
 - **PJC** : fleurit si la nuit > seuil (automne) ; **PJL** : fleurit si la nuit < seuil (été)
-- **Phytochrome** : photorecepteur mesurant la durée de la nuit (Pr/Pfr)
+- **Phytochrome** : photorécepteur (Pr/Pfr) qui, couplé à l'horloge circadienne, permet de mesurer la durée de la nuit
 - Un bref **éclair lumineux au milieu de la nuit** inhibe la floraison des PJC
 
 ## Questions de révision

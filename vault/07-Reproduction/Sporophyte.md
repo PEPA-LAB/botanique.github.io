@@ -18,7 +18,7 @@ Le sporophyte naît d'un **zygote** formé par la [[Double-Fecondation]] (ou la 
 
 **Chez les [[Pteridophytes]]** (fougères) : le sporophyte est **l'individu dominant et indépendant** — la grande fougère verte que l'on voit. Sur la face inférieure des frondes se trouvent des sporanges regroupés en sores, qui produisent des spores par méiose. Le [[Gametophyte]] (prothalle) en est réduit à une petite structure discrète.
 
-**Chez les [[Gymnospermes]]** : le sporophyte est dominant (arbre ou arbuste), et les gamétophytes sont extrêmement réduits (cônes mâles et femelles).
+**Chez les [[Gymnospermes]]** : le sporophyte est dominant (arbre ou arbuste), et les gamétophytes sont extrêmement réduits. Ils se développent dans les cônes, qui sont eux-mêmes des organes du sporophyte : le grain de pollen dans les cônes mâles, le gamétophyte femelle dans les ovules des cônes femelles.
 
 **Chez les [[Angiospermes]]** : la dominance du sporophyte atteint son maximum. **La plante entière est le sporophyte** : les [[Racines]], les [[Tiges]], les [[Feuilles]], et la [[Fleur]] sont toutes des structures du sporophyte (2n). Au sein de la [[Fleur]], le sporophyte génère par méiose les spores à l'origine des [[Gametophyte|gamétophytes]] microscopiques (grain de pollen et sac embryonnaire). Le [[Gametophyte]] mâle = grain de pollen (2-3 cellules), le [[Gametophyte]] femelle = sac embryonnaire (7 cellules).
 

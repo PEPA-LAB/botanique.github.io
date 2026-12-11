@@ -62,7 +62,7 @@ Dans chaque nervure foliaire, le xylème est toujours orienté vers la face **ad
 ### Le procambium résiduel (cambium fasciculaire)
 Chez les dicotylédones, le procambium non différencié qui reste entre xylème et phloème du faisceau est appelé **cambium fasciculaire**. Lors de la [[Croissance-Secondaire]], ce cambium est activé et, conjointement avec le cambium interfasciculaire (formé par dédifférenciation du parenchyme des rayons médullaires), forme le **[[Cambium-Vasculaire]]** continu qui produira le bois ([[Xyleme-Secondaire]]) vers l'intérieur et le liber (phloème secondaire) vers l'extérieur.
 
-Chez les [[Monocotyledones]], l'absence de cambium fasciculaire explique l'absence de croissance secondaire et donc l'impossibilité de former du bois vrai (à quelques exceptions près comme le palmier).
+Chez les [[Monocotyledones]], l'absence de cambium fasciculaire explique l'absence de croissance secondaire et donc l'impossibilité de former du bois vrai (les rares monocotylédones qui épaississent leur tige, comme le dragonnier *Dracaena* ou le yucca, utilisent un méristème particulier ; les palmiers, eux, n'ont pas de croissance secondaire).
 
 ## Pourquoi c'est important ?
 Les faisceaux criblo-vasculaires sont l'infrastructure de transport de toute plante aérienne. Leur organisation, leur taille et leur disposition permettent de diagnostiquer le groupe taxonomique (mono vs dicotylédone) et la capacité de croissance secondaire. En agronomie, la densité et l'efficacité des faisceaux conditionnent directement la vitesse de transport des sucres vers les organes de réserve ou les grains. Chez les céréales ([[Mais]]), la disposition des faisceaux est cruciale pour le transport de l'eau et des assimilats vers l'épi.

@@ -6,17 +6,17 @@ tags: [LBIR1151, anatomie-vegetale, meristemes-secondaires, liege, ecorce]
 # Phellogène
 
 ## Définition synthétique
-Le phellogène (ou suberophéllogène) est le second méristème secondaire latéral ; il se forme par dédifférenciation du parenchyme cortical ou du collenchyme sous-épidermique dans les tiges et remplace l'épiderme en produisant du [[Liege|liège]] (phellem) vers l'extérieur et du phelloderme vers l'intérieur, formant avec eux le [[Ecorce-et-Periderme|périderme]].
+Le phellogène (ou suberophéllogène) est le second méristème secondaire latéral ; il se forme par dédifférenciation du parenchyme cortical ou du collenchyme sous-épidermique dans les tiges (parfois de l'épiderme lui-même) et remplace l'épiderme en produisant du [[Liege|liège]] (phellem) vers l'extérieur et du phelloderme vers l'intérieur, formant avec eux le [[Ecorce-et-Periderme|périderme]].
 
 ## Explication détaillée
 **Nécessité du phellogène :**
 Lors de la [[Croissance-Secondaire|croissance secondaire]], la tige grossit en diamètre. L'épiderme, tissu primaire non méristématique formé lors de la croissance primaire, ne peut pas s'étirer indéfiniment. Il finit par éclater et doit être remplacé par un tissu de revêtement secondaire capable de croître avec la tige.
 
 **Origine du phellogène :**
-Le phellogène ne dérive **pas** du protoderme (dont est issu l'épiderme) : celui-ci s'est déjà différencié et n'est plus méristématique. Le phellogène se forme par **dédifférenciation** de cellules parenchymateuses peu différenciées situées sous l'épiderme :
+Le phellogène ne vient pas d'un méristème primaire : il se forme par **dédifférenciation** de cellules déjà différenciées. Le plus souvent, il s'agit de cellules situées juste sous l'épiderme :
 - **Parenchyme sous-épidermique** (cortex externe)
 - **Collenchyme** (tissu de soutien souple de la tige jeune)
-Ces cellules reprennent une activité méristématique et forment le phellogène.
+Ces cellules reprennent une activité méristématique et forment le phellogène. Chez certaines espèces (pommier, poirier, saule, laurier-rose), le premier phellogène naît dans l'épiderme lui-même ; chez d'autres (vigne), il apparaît plus profondément, dans le phloème.
 
 **Production du phellogène :**
 Par **divisions périclinales** (parallèles à la surface de la tige), le phellogène produit :
@@ -55,7 +55,7 @@ Le phellogène et le liège qu'il produit sont essentiels à la survie des plant
 - [[Stomate]] : présent dans l'épiderme avant que le phellogène et les lenticelles le remplacent
 
 ## À retenir absolument
-- Le phellogène est issu de la **dédifférenciation** du parenchyme cortical ou du collenchyme (NOT du protoderme)
+- Le phellogène est issu de la **dédifférenciation** du parenchyme cortical ou du collenchyme sous-épidermique, parfois de l'épiderme lui-même
 - Il produit le **liège** (vers l'extérieur) et le **phelloderme** (vers l'intérieur)
 - Liège + phellogène + phelloderme = **périderme**
 - Il remplace fonctionnellement l'**épiderme** lors de la croissance secondaire

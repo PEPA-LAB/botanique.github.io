@@ -6,10 +6,12 @@ tags: [LBIR1151, dormance, graine, ABA, germination, adaptation]
 # Dormance
 
 ## Définition synthétique
-La dormance est l'état de vie ralentie et métabolisme réduit d'une [[Graine]] (ou d'un bourgeon), maintenu par des inhibiteurs chimiques (ABA), des téguments imperméables et/ou des besoins en signaux environnementaux spécifiques ([[Vernalisation]], photopériode, scarification), adaptation évolutive évitant la [[Germination]] en conditions défavorables.
+La dormance est l'incapacité d'une [[Graine]] (ou d'un bourgeon) viable à germer même lorsque l'eau, l'oxygène et la température sont favorables ; elle est maintenue par des inhibiteurs chimiques (ABA), des téguments imperméables et/ou l'attente de signaux environnementaux spécifiques (froid humide ou stratification, lumière, scarification), adaptation évolutive évitant la [[Germination]] en conditions défavorables.
 
 ## Explication détaillée
 La dormance est une adaptation évolutive fondamentale permettant à la [[Graine]] d'attendre des conditions environnementales optimales pour germer, évitant ainsi de gâcher les réserves dans une [[Germination]] vouée à l'échec (gel hivernal, sécheresse...).
+
+À ne pas confondre avec la **quiescence** : une graine sèche quiescente a simplement un métabolisme ralenti faute d'eau et germe dès qu'on l'humidifie, alors qu'une graine dormante ne germe pas, même humidifiée et placée dans de bonnes conditions.
 
 ### Types de dormance
 **Dormance primaire** : établie pendant le développement de la graine sur la plante mère. La graine n'est pas encore prête à germer à la dispersion.

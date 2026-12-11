@@ -9,7 +9,7 @@ tags: [LBIR1151, stomate, echanges-gazeux, transpiration, cellules-de-garde, ost
 Pore épidermique formé de deux cellules de garde (et de cellules annexes), permettant la régulation des échanges gazeux (CO₂/O₂) et de la transpiration entre la plante et l'atmosphère.
 
 ## Explication détaillée
-Le stomate est une unité fonctionnelle enchâssée dans l'[[Epiderme]] des parties aériennes (principalement les [[Feuilles]], mais aussi les [[Tiges]] vertes). C'est une structure pluricellulaire formée de **quatre cellules** :
+Le stomate est une unité fonctionnelle enchâssée dans l'[[Epiderme]] des parties aériennes (principalement les [[Feuilles]], mais aussi les [[Tiges]] vertes). C'est une structure pluricellulaire comprenant :
 - Deux **cellules de garde** (en vert foncé) qui délimitent le pore central (l'**ostiole**).
 - Un **nombre variable de cellules annexes** ou subsidiaires (0 à 4+) selon le type stomatique (anomocyte, anisocyte, paracyte, diacyte, graminoïde, etc.) qui flanquent les cellules de garde.
 ![[Pasted image 20260717140511.png]]
@@ -66,7 +66,7 @@ Les stomates contrôlent deux processus fondamentaux pour la vie des plantes et 
 - [[Xyleme-Primaire]] : tissu conducteur de la sève minérale dont le flux est alimenté par la transpiration
 
 ## À retenir absolument
-- Le stomate est formé de **2 cellules de garde** + un **nombre variable de cellules annexes selon le type stomatique** (0 chez les types anomocytes, 2 chez les graminées et paracytes, parfois davantage). La généralisation à 4 cellules est inexacte au niveau master.
+- Le stomate est formé de **2 cellules de garde** + un **nombre variable de cellules annexes selon le type stomatique** (0 chez les types anomocytes, 2 chez les graminées et paracytes, parfois davantage). On ne peut donc pas généraliser à « 4 cellules ».
 - L'ouverture résulte d'une **entrée d'eau par osmose** suite à l'accumulation de K⁺ dans les cellules de garde.
 - La fermeture est déclenchée notamment par l'**ABA** (acide abscissique) en situation de stress hydrique.
 - Les stomates sont principalement sur la face **abaxiale** chez les dicotylédones, **des deux côtés** chez les monocotylédones.

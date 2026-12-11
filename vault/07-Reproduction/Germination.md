@@ -6,7 +6,7 @@ tags: [LBIR1151, germination, graine, embryon, hypocotyle, epicotyle, radicule]
 # Germination
 
 ## Définition synthétique
-La germination est la réactivation de l'embryon de la [[Graine]] après levée de [[Dormance]], déclenchée par l'imbibition en eau, la respiration aérobie et la température adéquate, conduisant à la croissance de la radicule puis de la tigelle pour former une jeune plantule.
+La germination est la réactivation de l'embryon de la [[Graine]] après levée de [[Dormance]], déclenchée par l'imbibition en eau, la respiration aérobie et la température adéquate, conduisant à la croissance de la radicule puis de la partie aérienne (tigelle et gemmule) pour former une jeune plantule.
 
 ## Explication détaillée
 La germination est le premier acte de la vie autonome du nouvel [[Sporophyte]], sortant de la [[Graine]] pour explorer son environnement. Elle représente la transition entre la vie au ralenti de la [[Graine]] et la croissance active de la plantule.
@@ -15,7 +15,7 @@ La germination est le premier acte de la vie autonome du nouvel [[Sporophyte]], 
 **Conditions indispensables pour toutes les graines :**
 - **Eau** : imbibition → réactivation du métabolisme, dissolution des inhibiteurs, activation des enzymes
 - **Oxygène** : pour la respiration aérobie qui fournit l'énergie nécessaire à la croissance
-- **Température adéquate** : variable selon les espèces (0-5°C pour le blé, 15-20°C pour la tomate, 25-30°C pour le maïs)
+- **Température adéquate** : variable selon les espèces (minimums d'environ 0-4 °C pour le blé et 10 °C pour la tomate et le maïs ; optimums vers 20-25 °C pour le blé et la tomate, 25-30 °C pour le maïs)
 
 **Conditions spécifiques à certaines espèces :**
 - **Lumière** (via phytochrome) : graines photosensibles (laitue, tabac) — stratégique pour détecter si la graine est sous trop de litière
@@ -31,8 +31,8 @@ Des enzymes d'hydrolyse (amylases, protéases, lipases) dégradent les réserves
 **Étape 3 : Croissance de la radicule**
 La **radicule** émerge la première, orientée vers le bas par **géotropisme positif** (réponse aux gradients de gravité). Elle ancre la plantule et établit l'absorption d'eau et de minéraux.
 
-**Étape 4 : Émergence de la tigelle**
-La **tigelle** (future tige) émerge ensuite, orientée vers la lumière par **phototropisme positif** via l'auxine. Selon le type de germination, les cotylédons restent sous terre ou émergent.
+**Étape 4 : Émergence de la partie aérienne**
+La partie aérienne (tigelle et/ou gemmule selon le type de germination) émerge ensuite, guidée vers le haut par le **gravitropisme négatif** tant qu'elle est sous terre, puis orientée vers la lumière par **phototropisme positif** (auxine). Selon le type de germination, les cotylédons restent sous terre ou émergent.
 
 ### Types de germination
 **Germination épigée** (cotylédons sortent du sol) :
@@ -47,7 +47,7 @@ La **tigelle** (future tige) émerge ensuite, orientée vers la lumière par **p
 - Exemple : **pois** ([[Petit-Pois]]), fève, chêne, blé
 ![[Pasted image 20260728091223.png]]
 **Cas du maïs ([[Mais]])** :
-- **Coléoptile** : gaine protégeant la tigelle, forme un crochet qui émerge et se redresse à la lumière
+- **Coléoptile** : gaine rigide et pointue qui protège les premières feuilles ; il perce le sol en restant droit (pas de crochet, contrairement aux dicotylédones), poussé par l'allongement du mésocotyle, puis cesse de croître à la lumière
 - **Coléorhize** : gaine protégeant la radicule lors de sa percée du sol
 
 ## Pourquoi c'est important ?
@@ -64,7 +64,7 @@ La germination est la phase la plus vulnérable du cycle de vie : la plantule n'
 
 ## À retenir absolument
 - Conditions : **eau + O₂ + température** (+ lumière pour certaines espèces)
-- Séquence : imbibition → mobilisation réserves → **radicule** (géotropisme +) → **tigelle** (phototropisme +)
+- Séquence : imbibition → mobilisation réserves → **radicule** (géotropisme +) → **partie aérienne** (gravitropisme −, puis phototropisme +)
 - **Épigée** : hypocotyle s'allonge, cotylédons sortent (haricot)
 - **Hypogée** : épicotyle s'allonge, cotylédons restent sous terre (pois)
 

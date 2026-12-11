@@ -6,7 +6,7 @@ tags: [LBIR1151, physiologie-vegetale, transport-eau, hydathodes, pression-radic
 # Guttation
 
 ## Définition synthétique
-La guttation est l'exsudation d'eau liquide par les hydathodes (épistomies) situés aux marges et aux pointes des feuilles ; elle se produit la nuit quand les [[Stomate|stomates]] sont fermés et que la [[Pression-Radiculaire]] pousse la sève dans le [[Xyleme-Primaire|xylème]], et elle est distincte de la rosée.
+La guttation est l'exsudation d'eau liquide par les hydathodes (ou stomates aquifères) situés aux marges et aux pointes des feuilles ; elle se produit la nuit quand les [[Stomate|stomates]] sont fermés et que la [[Pression-Radiculaire]] pousse la sève dans le [[Xyleme-Primaire|xylème]], et elle est distincte de la rosée.
 ![[Pasted image 20260717154337.png]]
 ## Explication détaillée
 
@@ -20,7 +20,7 @@ La guttation est observable le matin sous forme de gouttelettes d'eau brillantes
 2. La [[Pression-Radiculaire]] prend le relais : les cellules de la [[Stele|stèle]] chargent activement des solutés dans le [[Xyleme-Primaire|xylème]], créant une pression osmotique positive
 3. Cette pression pousse la sève minérale vers le haut dans le xylème
 4. La sève atteint les extrémités des feuilles où se trouvent des structures spécialisées : les **hydathodes**
-5. Les hydathodes (aussi appelés épistomies) sont des pores non régulés, toujours ouverts, reliés aux vaisseaux du xylème via un parenchyme aquifère lâche
+5. Les hydathodes (ou stomates aquifères) sont des pores non régulés, toujours ouverts, reliés aux terminaisons du xylème via un parenchyme lâche, l'**épithème**
 6. La pression pousse l'eau hors de la feuille par ces pores → gouttelettes visibles
 
 
@@ -56,7 +56,7 @@ La guttation est une preuve directe de la [[Pression-Radiculaire]] et de la cont
 - [[Potentiel-Hydrique]] : la pression positive dans le xylème correspond à un ψp positif
 
 ## À retenir absolument
-- La guttation est de l'eau exsudée par les **hydathodes** (épistomies) aux marges des feuilles
+- La guttation est de l'eau exsudée par les **hydathodes** (ou stomates aquifères) aux marges des feuilles
 - Elle se produit la **nuit**, quand les stomates sont fermés et la pression radiculaire est active
 - Ce n'est **pas** de la rosée : elle provient de l'intérieur de la plante
 - La guttation contient des solutés (sève diluée), contrairement à la rosée (eau pure)

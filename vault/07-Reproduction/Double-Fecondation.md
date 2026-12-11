@@ -16,12 +16,12 @@ La double fécondation a été découverte en 1898 indépendamment par Nawaschin
 Après l'arrivée du [[Tube-Pollinique]] dans l'ovule et son éclatement dans la synergide, les **2 cellules spermatiques haploïdes (n)** sont libérées dans le sac embryonnaire ([[Gametophyte]] femelle).
 
 **Première fécondation :**
-- Spermatocyte 1 (n) + **oosphère** (n) → **zygote diploïde (2n)**
+- Cellule spermatique 1 (n) + **oosphère** (n) → **zygote diploïde (2n)**
 - Le zygote se développe par mitoses → **embryon** (futur [[Sporophyte]])
 - C'est la fécondation "classique" analogue à la fécondation animale
 
 **Deuxième fécondation :**
-- Spermatocyte 2 (n) + **cellule centrale** (contenant 2 noyaux polaires, 2n total) → **cellule triploïde (3n)**
+- Cellule spermatique 2 (n) + **cellule centrale** (contenant 2 noyaux polaires, 2n total) → **cellule triploïde (3n)**
 - Cette cellule se développe → **endosperme (3n)**
 - L'endosperme est un tissu de **réserves nutritives** pour nourrir l'embryon pendant sa croissance et la [[Germination]]
 
@@ -31,7 +31,7 @@ L'endosperme est un tissu unique aux [[Angiospermes]], résultant de la deuxièm
 Types de réserves selon les espèces :
 - **Amidon** : maïs ([[Mais]]), blé, riz → endosperme amylacé
 - **Lipides** : noix de coco (lait de coco = endosperme liquide, copra = endosperme solide)
-- **Protéines** : légumineuses ([[Petit-Pois]], [[Haricot]])
+- **Protéines** : couche à aleurone de l'endosperme des céréales (attention : chez les légumineuses comme le [[Petit-Pois]] et le [[Haricot]], l'endosperme est résorbé et les protéines sont stockées dans les cotylédons)
 
 Selon la place des réserves dans la [[Graine]] :
 - **Graines albuminées** : endosperme conservé et volumineux (blé, maïs, riz) — les cotylédons sont minces

@@ -25,7 +25,7 @@ Les [[Feuilles]] des dicotylédones présentent des nervures qui se ramifient en
 Les [[Racines]] des dicotylédones forment un système **pivotant** : un axe principal (la racine primaire) dominant, qui plonge profondément, et des racines latérales secondaires. Cet axe dominant peut s'épaissir considérablement grâce à la [[Croissance-Secondaire-Racines]] (ex : [[Carotte]], [[Betterave]]). Ce système explore en profondeur.
 
 **4. Faisceaux vasculaires en anneau dans la tige**
-En coupe transversale, les [[Faisceau-Criblo-Vasculaire|faisceaux criblo-vasculaires]] sont disposés en anneau régulier dans la tige. Entre les faisceaux, le [[Cambium-Vasculaire]] peut se former et assurer la [[Croissance-Secondaire]], produisant du [[Xyleme-Secondaire]] (bois) vers l'intérieur et du phloème secondaire vers l'extérieur. C'est pourquoi la plupart des arbres sont des dicotylédones.
+En coupe transversale, les [[Faisceau-Criblo-Vasculaire|faisceaux criblo-vasculaires]] sont disposés en anneau régulier dans la tige. Entre les faisceaux, le [[Cambium-Vasculaire]] peut se former et assurer la [[Croissance-Secondaire]], produisant du [[Xyleme-Secondaire]] (bois) vers l'intérieur et du phloème secondaire vers l'extérieur. C'est pourquoi les arbres feuillus sont presque tous des dicotylédones (les autres grands arbres étant des gymnospermes).
 
 **5. Pièces florales en multiples de 4 ou 5**
 Les [[Fleur|fleurs]] des dicotylédones ont leurs pièces florales groupées par 4 ou 5. Exemple : une fleur de tournesol (en réalité un capitule) ou une fleur de pommier avec 5 pétales.
@@ -68,7 +68,7 @@ La compréhension de leur morphologie est donc fondamentale pour l'agronomie, l'
 
 ## Questions de révision
 1. Quels sont les 5 caractères morphologiques qui définissent les dicotylédones ?
-2. Pourquoi les arbres sont-ils quasi exclusivement des dicotylédones ?
+2. Pourquoi les arbres à fleurs (feuillus) sont-ils presque tous des dicotylédones, alors que les autres grands arbres sont des gymnospermes ?
 3. Comment la disposition des faisceaux vasculaires en anneau permet-elle la croissance secondaire ?
 4. Comparez le système racinaire d'une monocotylédone et d'une dicotylédone.
 5. Donnez 4 exemples de dicotylédones cultivées et indiquez leur famille botanique.

@@ -24,7 +24,7 @@ Enfin, les plantes cultivées sont totalement dépendantes de l'homme pour leur 
 
 | Plante | Nom latin | Famille | Origine | Partie consommée | Organe botanique |
 |--------|-----------|---------|---------|-----------------|-----------------|
-| Maïs | *Zea mays* | Poacées | Mexique | Grains | Graines (endosperme) |
+| Maïs | *Zea mays* | Poacées | Mexique | Grains | Caryopses (fruits secs ; réserves dans l'endosperme) |
 | Fraise | *Fragaria × ananassa* | Rosacées | Am. Nord × Chili | Partie charnue | Réceptacle (faux-fruit) |
 | Courge | *Cucurbita pepo* | Cucurbitacées | Am. Nord | Fruit et graines | Baie |
 | Pomme de terre | *Solanum tuberosum* | Solanacées | Andes | Tubercule | Tige souterraine modifiée |
@@ -32,9 +32,9 @@ Enfin, les plantes cultivées sont totalement dépendantes de l'homme pour leur 
 | Oignon | *Allium cepa* | Alliacées | Asie centrale | Bulbe | Tige + feuilles modifiées |
 | Ail | *Allium sativum* | Alliacées | Asie centrale | Caïeux | Bourgeons latéraux bulbés |
 | Petit pois | *Pisum sativum* | Fabacées | Croissant fertile | Graines | Graines exalbuminées |
-| Haricot | *Phaseolus vulgaris* | Fabacées | Am. du Sud | Gousses/graines | Fruit sec (gousse) |
+| Haricot | *Phaseolus vulgaris* | Fabacées | Mésoamérique + Andes | Gousses/graines | Fruit sec (gousse) |
 | Chou | *Brassica oleracea* | Brassicacées | Méditerranée | Variable | Feuilles, tiges, bourgeons, méristèmes |
-| Carotte | *Daucus carota* | Apiacées | Europe/Proche-Orient | Racine | Racine tubérisée |
+| Carotte | *Daucus carota* | Apiacées | Asie centrale (ancêtre sauvage eurasiatique) | Racine | Racine tubérisée |
 | Betterave | *Beta vulgaris* | Amaranthacées | Europe | Racine | Racine tubérisée (croissance anormale) |
 
 ---
@@ -43,7 +43,7 @@ Enfin, les plantes cultivées sont totalement dépendantes de l'homme pour leur 
 
 | Organe d'origine | Modification | Exemple |
 |-----------------|-------------|---------|
-| Tige | Rhizome → tubercule amylacé | Pomme de terre |
+| Tige | Extrémité de stolon → tubercule amylacé | Pomme de terre |
 | Tige | Renflement (parenchyme médulaire) | Chou-rave |
 | Feuilles | Écailles charnues (bulbe) | Oignon, ail |
 | Feuilles | Feuilles engainantes (pommé) | Chou blanc |
@@ -73,7 +73,7 @@ Enfin, les plantes cultivées sont totalement dépendantes de l'homme pour leur 
 
 ## Points de vigilance
 
-- Ne pas confondre **rhizome** (tige souterraine horizontale) et **stolon** (tige aérienne ou superficielle horizontale). Le tubercule de pomme de terre se forme à l'extrémité d'un rhizome. La fraise se propage par stolons.
+- Ne pas confondre **rhizome** (tige souterraine horizontale) et **stolon** (tige horizontale à longs entre-nœuds, aérienne chez le fraisier, souterraine chez la pomme de terre). Le tubercule de pomme de terre se forme à l'extrémité d'un stolon souterrain. La fraise se propage par stolons.
 - La fraise : le réceptacle est le "faux-fruit" comestible. Les akènes (petits grains de surface) sont les vrais fruits botaniques, chacun contenant une graine.
 - Betterave : les anneaux concentriques visibles en coupe NE SONT PAS des cernes annuels. Ils résultent de la formation successive de plusieurs cambiums accessoires (croissance secondaire anormale).
 - Tomate et pomme de terre appartiennent à la même famille (Solanacées, genre *Solanum*), ce qui explique qu'elles partagent certains pathogènes (mildiou).

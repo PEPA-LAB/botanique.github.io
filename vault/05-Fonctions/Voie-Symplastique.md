@@ -6,7 +6,7 @@ tags: [LBIR1151, physiologie-vegetale, transport-eau, plasmodesmes, symplaste]
 # Voie Symplastique
 
 ## Définition synthétique
-La voie symplastique est le trajet emprunté par l'eau et les solutés de cytoplasme en cytoplasme via les plasmodesmes, en traversant les membranes plasmiques ; c'est la seule voie possible au niveau de l'[[Cadre-de-Caspari|endoderme]] racinaire, et elle permet une régulation active des échanges.
+La voie symplastique est le trajet emprunté par l'eau et les solutés de cytoplasme en cytoplasme via les plasmodesmes, après une seule traversée de membrane plasmique à l'entrée ; c'est la seule voie possible au niveau de l'[[Cadre-de-Caspari|endoderme]] racinaire, et elle permet une régulation active des échanges.
 ![[Pasted image 20260727083222.png]]
 ## Explication détaillée
 **Le symplaste** est le réseau continu formé par l'ensemble des cytoplasmes reliés entre eux par les plasmodesmes. Les plasmodesmes sont de fins canaux cytoplasmiques traversant les parois cellulaires et reliant les cellules adjacentes. Ce réseau permet une communication directe entre cellules sans traversée de la membrane plasmique à chaque passage.
@@ -23,7 +23,7 @@ La voie symplastique est le trajet emprunté par l'eau et les solutés de cytopl
 ![[Pasted image 20260727134033.png]]
 **Quand la voie symplastique est-elle empruntée ?**
 1. **Obligatoirement au niveau de l'endoderme** : le [[Cadre-de-Caspari]] bloque la [[Voie-Apoplastique]] dans les parois radiales et transversales des cellules endodermiques. L'eau et les solutés doivent donc traverser la membrane plasmique pour entrer dans le cytoplasme endodermique, puis passer dans la stèle via les plasmodesmes. C'est la principale fonction de l'endoderme comme **filtre** racinaire.
-2. **Lors des mouvements osmotiques** : quand des gradients de [[Potentiel-Hydrique]] osmotique existent entre cellules (différences de concentration en solutés), l'eau emprunte la voie symplastique d'une cellule riche vers une cellule pauvre en osmolites.
+2. **Lors des mouvements osmotiques** : quand des gradients de [[Potentiel-Hydrique]] osmotique existent entre cellules (différences de concentration en solutés), l'eau se déplace d'une cellule pauvre en osmolites (ψ plus élevé) vers une cellule riche en osmolites (ψ plus bas).
 3. **La nuit** : en l'absence de [[Transpiration]], la tension dans le [[Xyleme-Primaire|xylème]] disparaît. La [[Pression-Radiculaire]] prend le relais, fondée sur un chargement actif de solutés dans la stèle, créant un gradient osmotique qui tire l'eau via la voie symplastique.
 
 **Rôle filtrant de la voie symplastique :**
@@ -32,7 +32,7 @@ Lorsque l'eau traverse la membrane plasmique des cellules endodermiques, elle do
 - Exclure certains ions toxiques (Al³⁺, Pb²⁺...) en ne possédant pas les transporteurs adéquats
 - Moduler l'absorption en fonction des besoins de la plante
 
-**Voie transmembranaire :** Une troisième voie, dite transmembranaire, implique des traversées répétées des membranes. Elle constitue un intermédiaire entre les voies apoplastique et symplastique, souvent associée aux aquaporines.
+**Voie transmembranaire :** Une troisième voie, dite transcellulaire (ou transmembranaire), fait passer l'eau de cellule en cellule en traversant à chaque fois deux membranes plasmiques, via les aquaporines. Au niveau de l'endoderme, l'eau emprunte en réalité les voies symplastique et transcellulaire, que l'on regroupe sous le nom de voie « de cellule à cellule » : toutes deux imposent le passage d'une membrane, ce qui confère la sélectivité.
 
 ## Pourquoi c'est important ?
 La voie symplastique est le mécanisme par lequel la plante exerce un contrôle fin sur son alimentation minérale. Sans cette sélectivité, les plantes absorberaient indifféremment tous les solutés du sol, y compris des toxiques. Ce filtre est aussi la base de nombreuses adaptations des plantes à des sols contaminés ou pauvres en nutriments. Les [[Mycorhizes]] exploitent également ce système pour transférer des phosphates dans les cellules racinaires.

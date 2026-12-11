@@ -42,12 +42,12 @@ Cette hiérarchie reflète les relations phylogénétiques entre organismes (voi
 - Un **synonyme** désigne un ancien nom d'une espèce qui a été rebaptisée.
 
 ### Limites et débats
-Le concept d'espèce lui-même est sujet à débat (concept biologique vs phylogénétique vs morphologique). La classification évolutive moderne (phylogénétique, basée sur la génétique) a conduit à de nombreux reclassements, générant des synonymes et des changements de noms (ex : de nombreuses *Chrysanthemum* sont devenues *Glebionis*).
+Le concept d'espèce lui-même est sujet à débat (concept biologique vs phylogénétique vs morphologique). La classification évolutive moderne (phylogénétique, basée sur la génétique) a conduit à de nombreux reclassements, générant des synonymes et des changements de noms (ex : la tomate, *Lycopersicon esculentum*, est devenue *Solanum lycopersicum* lorsque l'ADN a montré qu'elle appartient au genre *Solanum*).
 
 ## Pourquoi c'est important ?
 - **Communication universelle** : un botaniste belge et un botaniste japonais se comprennent immédiatement via le nom latin, sans ambiguïté.
 - **Traçabilité** : toute information publiée sur une espèce est retrouvable précisément.
-- **Réglementation** : les lois phytosanitaires, les brevets sur les variétés ([[Selection-Artificielle]]) et les listes d'espèces protégées utilisent les noms binomiaux.
+- **Réglementation** : les lois phytosanitaires, la protection des variétés ([[Selection-Artificielle]] ; en Europe par des certificats d'obtention végétale plutôt que par des brevets) et les listes d'espèces protégées utilisent les noms binomiaux.
 - **Base de la systématique** : indispensable à la taxonomie et à l'étude de la biodiversité végétale.
 
 ## Liens avec d'autres concepts du cours

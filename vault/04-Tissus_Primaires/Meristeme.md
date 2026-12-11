@@ -18,7 +18,7 @@ On distingue deux grandes catégories :
 - Les **méristèmes secondaires** (notamment le [[Cambium-Vasculaire]] et le [[Phellogene]]) sont responsables de la **croissance en épaisseur** ([[Croissance-Secondaire]]), uniquement chez les [[Dicotyledones]] et les [[Gymnospermes]].
 
 ### Le méristème apical racinaire
-Au niveau de la [[Racines|racine]], le méristème apical racinaire (MAR) se trouve à l'apex de la racine, protégé par la **coiffe** (calyptra). La coiffe est une structure de cellules mortes ou mourant progressivement qui protège le méristème contre les frictions abrasives des particules de sol. Elle est renouvelée en permanence par le méristème lui-même.
+Au niveau de la [[Racines|racine]], le méristème apical racinaire (MAR) se trouve à l'apex de la racine, protégé par la **coiffe** (calyptra). La coiffe est formée de cellules vivantes qui protègent le méristème contre les frictions abrasives des particules de sol ; ses cellules périphériques se détachent au fil de la croissance, et ses cellules centrales (la columelle) perçoivent la gravité grâce à leurs amyloplastes. Elle est renouvelée en permanence par le méristème lui-même.
 Au centre du méristème apical racinaire se trouve le **centre quiescent** : un groupe de cellules à division très lente qui constitue une réserve de cellules souches. En cas de dommage au méristème (attaque, dessèchement), le centre quiescent peut être mobilisé pour régénérer le tissu méristématique.
 
 ### Le méristème apical caulinaire

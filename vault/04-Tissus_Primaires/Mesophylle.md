@@ -45,11 +45,11 @@ L'organisation du mésophylle est intimement liée à la position des [[Stomate|
 - [[Stomate|Stomates]] principalement sur la face abaxiale.
 - Nervation en réseau.
 **Chez les [[Monocotyledones]]** (graminées, feuilles souvent érigées) :
-- Organisation **symétrique** : parenchyme palissadique **des deux côtés** (faces adaxiale et abaxiale), parenchyme lacuneux au **centre**.
+- Mésophylle le plus souvent **homogène** : chez les graminées, on ne distingue pas de parenchyme palissadique et de parenchyme lacuneux ; les cellules chlorophylliennes, plus ou moins lobées, sont semblables sur toute l'épaisseur du limbe.
 - [[Stomate|Stomates]] présents **des deux côtés** de la feuille.
 - Nervation parallèle.
 ![[Pasted image 20260717132730.png]]
-Cette différence s'explique par la position des feuilles : les feuilles érigées des graminées reçoivent une lumière équilibrée sur les deux faces, contrairement aux feuilles horizontales des dicotylédones (face supérieure très illuminée, face inférieure dans l'ombre).
+Cette différence s'explique par la position des feuilles : les feuilles érigées des graminées reçoivent une lumière équilibrée sur les deux faces, contrairement aux feuilles horizontales des dicotylédones (face supérieure très illuminée, face inférieure dans l'ombre). Un mésophylle dit « isobilatéral », avec du parenchyme palissadique sur les deux faces, existe chez certaines plantes à feuilles verticales ou de milieux secs (eucalyptus, œillet).
 
 ### Le mésophylle en C4 et CAM
 Certaines plantes ont développé des adaptations anatomiques du mésophylle pour la photosynthèse en conditions difficiles :
@@ -76,13 +76,13 @@ Le mésophylle est le moteur photosynthétique de la plante. La quantité de chl
 - Le mésophylle = tissu fondamental foliaire = **parenchyme chlorophyllien** entre les deux épidermes.
 - **Parenchyme palissadique** : face adaxiale, cellules allongées et serrées, très riche en chloroplastes, site principal de photosynthèse.
 - **Parenchyme lacuneux** : face abaxiale, cellules irrégulières, grands méats, facilite la diffusion du CO₂.
-- **Dicotylédones** : palissadique en haut, lacuneux en bas. **Monocotylédones** : palissadique des deux côtés, lacuneux au centre.
+- **Dicotylédones** : palissadique en haut, lacuneux en bas. **Graminées** : mésophylle homogène, sans palissadique ni lacuneux distincts.
 - Les [[Stomate|stomates]] abaxiaux sont en contact direct avec le parenchyme lacuneux pour la diffusion du CO₂.
 
 ## Questions de révision
 1. Décrivez la structure et la fonction respective du parenchyme palissadique et du parenchyme lacuneux.
 2. Expliquez le trajet du CO₂ depuis les stomates jusqu'aux chloroplastes du parenchyme palissadique.
-3. Pourquoi les monocotylédones ont-elles du parenchyme palissadique des deux côtés de la feuille ?
+3. En quoi le mésophylle d'une feuille de graminée diffère-t-il de celui d'une feuille de dicotylédone, et quel lien peut-on faire avec la position de la feuille ?
 4. Quelle est la relation anatomique entre la position des stomates et celle du parenchyme lacuneux ?
 5. Comment l'anatomie du mésophylle des plantes en C4 (anatomie de Kranz) diffère-t-elle de celle des plantes en C3 ?
 

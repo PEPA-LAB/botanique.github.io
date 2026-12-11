@@ -23,7 +23,7 @@ La graine est une structure complexe issue d'un ovule fécondé. Elle contient :
 - Un **embryon** (futur [[Sporophyte]]),
 - Des **réserves nutritives** (tissu nourricier issu du mégagamétophyte haploïde, n — l'endosperme triploïde 3n étant exclusif aux angiospermes),
 - Un **tégument** protecteur.
-La graine permet la **[[Dormance]]** : l'embryon peut attendre des conditions favorables avant de [[Germination|germer]]. Elle permet aussi la **dispersion** sans eau libre — contrairement aux spores des [[Pteridophytes]]. La [[Pollinisation]] se fait par le vent ([[Anemogamie]]) chez la plupart des conifères : les grains de pollen transportent directement les gamètes mâles jusqu'aux ovules.
+La graine permet la **[[Dormance]]** : l'embryon peut attendre des conditions favorables avant de [[Germination|germer]]. Elle permet aussi la **dispersion** sans eau libre — contrairement aux spores des [[Pteridophytes]]. La [[Pollinisation]] se fait par le vent ([[Anemogamie]]) chez la plupart des conifères : les grains de pollen (gamétophytes mâles) sont amenés jusqu'aux ovules, où un tube pollinique délivre des gamètes mâles non flagellés. Les cycas et le ginkgo font exception : leurs gamètes mâles sont encore des spermatozoïdes flagellés, qui nagent sur une courte distance dans un liquide produit par l'ovule, sans eau libre extérieure.
 
 ### Croissance secondaire et taille gigantesque
 Les gymnospermes, notamment les conifères, montrent une [[Croissance-Secondaire]] importante grâce au [[Cambium-Vasculaire]] : celui-ci produit du [[Xyleme-Secondaire]] (bois) vers l'intérieur et du [[Phloeme-Primaire|phloème secondaire]] vers l'extérieur. Les [[Cernes-Annuels]] visibles dans le bois témoignent de cette croissance annuelle.

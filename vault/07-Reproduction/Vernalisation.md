@@ -18,6 +18,8 @@ Sans exposition au froid, certaines plantes restent dans un état végétatif pe
 
 **Mécanisme épigénétique** : La vernalisation agit principalement via la méthylation de l'histone H3 (marque répressive H3K27me3) du gène **FLC** (*Flowering Locus C*), un répresseur de la [[Floraison]]. Le froid prolongé conduit à la répression permanente de FLC par mécanisme épigénétique. Une fois FLC réprimé, les voies de [[Floraison]] peuvent s'activer au printemps.
 
+Ce mécanisme a été décrit chez *Arabidopsis* et vaut pour les Brassicacées (choux). Chez les céréales (blé et orge d'hiver), le froid agit par d'autres gènes : il active progressivement *VRN1*, qui réprime le répresseur *VRN2* et permet l'expression de *VRN3* (l'équivalent de FT). La betterave utilise encore d'autres régulateurs. Le principe reste le même : une mémoire stable du froid.
+
 Ce mécanisme est remarquable car il constitue une **mémoire épigénétique du froid** : la plante "se souvient" d'avoir subi l'hiver même après le retour des températures chaudes.
 
 ### Exemples agronomiques
@@ -45,7 +47,7 @@ La vernalisation est centrale en agriculture pour les plantes bisannuelles : les
 
 ## À retenir absolument
 - La vernalisation = **mémoire épigénétique du froid** permettant la floraison ultérieure
-- Mécanisme = **répression de FLC** par méthylation (H3K27me3) pendant l'exposition au froid
+- Mécanisme (Arabidopsis, choux) = **répression de FLC** par méthylation (H3K27me3) pendant l'exposition au froid ; chez les céréales, activation de **VRN1**
 - Plantes concernées : **blé d'hiver, betterave, carotte, chicorée, choux**
 - Problème agronomique : **bolting** = floraison prématurée indésirable
 

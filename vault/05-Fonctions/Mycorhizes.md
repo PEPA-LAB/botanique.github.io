@@ -11,7 +11,7 @@ Les mycorhizes sont des associations symbiotiques entre des champignons du sol e
 ## Explication détaillée
 
 **Généralités :**
-Le terme "mycorhize" (du grec : *mykos* = champignon, *rhiza* = racine) désigne une relation mutualiste entre un champignon et les racines d'une plante. Cette association est extrêmement répandue : environ **80 % des plantes terrestres** forment des associations mycorhiziennes. Certaines plantes ne peuvent d'ailleurs pas pousser normalement sans leurs champignons partenaires.
+Le terme "mycorhize" (du grec : *mykos* = champignon, *rhiza* = racine) désigne une relation mutualiste entre un champignon et les racines d'une plante. Cette association est extrêmement répandue : environ **80 % des plantes terrestres** forment des associations mycorhiziennes. Certaines plantes ne peuvent d'ailleurs pas pousser normalement sans leurs champignons partenaires. À l'inverse, quelques familles sont non mycorhizées : c'est le cas des Brassicacées (choux, colza) et de la plupart des Amaranthacées (betterave, épinard).
 
 **Les deux grands types :**
 **1. Ectomycorhizes :**
@@ -38,14 +38,15 @@ Le champignon étend ses hyphes sur des distances de plusieurs centimètres à p
 - Protection contre certains pathogènes racinaires
 
 **Ce que la plante fournit au champignon :**
-- **Sucres** (saccharose issu de la photosynthèse) : jusqu'à 20-30 % des photoassimilats peuvent être transférés au champignon dans certaines associations
+- **Sucres** (issus de la photosynthèse) : jusqu'à 20 % environ des photoassimilats peuvent être transférés au champignon dans certaines associations
+- **Lipides** (acides gras) : les champignons arbusculaires ne savent pas synthétiser eux-mêmes leurs acides gras et dépendent de ceux fournis par la plante
 - Carbone organique nécessaire à la croissance du mycélium
 
 **Importance en agriculture :**
 Les mycorhizes permettent de réduire les besoins en fertilisation phosphatée, ce qui est important car le phosphore est une ressource non renouvelable. Des inoculants mycorhiziens sont disponibles commercialement pour améliorer l'établissement des cultures.
 
 ## Pourquoi c'est important ?
-Les mycorhizes sont l'une des symbioses les plus importantes de la biosphère. Elles conditionnent la croissance de la majorité des plantes terrestres dans les sols pauvres. À l'échelle de l'écosystème, elles constituent un réseau souterrain d'échanges de carbone et de nutriments entre plantes voisines ("wood wide web").
+Les mycorhizes sont l'une des symbioses les plus importantes de la biosphère. Elles conditionnent la croissance de la majorité des plantes terrestres dans les sols pauvres. À l'échelle de l'écosystème, des réseaux mycorhiziens peuvent relier plusieurs plantes voisines ; l'idée d'un « wood wide web » qui redistribuerait massivement carbone et nutriments entre arbres reste toutefois très débattue, faute de preuves solides sur le terrain.
 
 ## Liens avec d'autres concepts du cours
 - [[Racines]] : organe partenaire de la symbiose mycorhizienne

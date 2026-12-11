@@ -43,7 +43,7 @@ tags: [LBIR1151, révision, questions-bilan, fonctions, transport]
 **3.** Qu'est-ce que le cadre de Caspari et quelle est sa fonction ?
 
 > [!FAQ]- 📌 Voir la réponse
-> Le **cadre de Caspari** est une bande de **subérine** (substance hydrophobe) qui s'encercle autour des cellules de l'endoderme racinaire, formant une barrière étanche dans la paroi cellulaire.
+> Le **cadre de Caspari** est une bande de **lignine** (polymère hydrophobe) qui forme un anneau autour des cellules de l'endoderme racinaire, formant une barrière étanche dans la paroi cellulaire.
 >
 > Sa fonction : bloquer la **voie apoplastique** (circulation de l'eau et des ions dans les parois) à hauteur de l'endoderme. L'eau et les ions sont donc obligés de traverser la **membrane plasmique** des cellules endodermiques et de passer par la **voie symplastique** (à travers les cytosols).
 >
