@@ -212,7 +212,7 @@ def main():
     # 2. pages des notes
     for info in notes.values():
         ch = info["chapter"]
-        desc = re.sub(r"\s+", " ", re.sub(r"\[\[([^\]|]+?)(?:\|([^\]]*))?\]\]", lambda m: m.group(2) or m.group(1), info["definition"])).replace("**", "")
+        desc = re.sub(r"\s+", " ", re.sub(r"\[\[([^\]|]+?)(?:\|([^\]]*))?\]\]", lambda m: m.group(2) or m.group(1), re.sub(r"!\[\[[^\]]+\]\]", "", info["definition"]))).replace("**", "")
         front = ["---", f"title: {yaml_str(info['title'])}",
                  f"subtitle: {yaml_str('Chapitre ' + str(int(ch['id'])) + ', ' + ch['titre'])}"]
         if desc:
@@ -255,7 +255,7 @@ def main():
             if linked:
                 lines += ["## Les notions de cette capsule", ""]
                 for n in linked:
-                    defi = re.sub(r"\s+", " ", re.sub(r"\[\[([^\]|]+?)(?:\|([^\]]*))?\]\]", lambda m: m.group(2) or m.group(1), n["definition"]))
+                    defi = re.sub(r"\s+", " ", re.sub(r"\[\[([^\]|]+?)(?:\|([^\]]*))?\]\]", lambda m: m.group(2) or m.group(1), re.sub(r"!\[\[[^\]]+\]\]", "", n["definition"])))
                     lines.append(f"[{n['title']}](/notes/{n['slug']}.qmd)\n: {defi or ' '}\n")
             if c.get("slides") and (ROOT / c["slides"]).exists():
                 lines += ["## Slides", "", "```{=html}",
@@ -339,7 +339,7 @@ def main():
     for ch in chapters:
         bits = []
         if ch["n_caps"]:
-            bits.append(f"{ch['n_caps']} vidéos")
+            bits.append(f"{ch['n_caps']} vidéo" + ("s" if ch["n_caps"] > 1 else ""))
         if ch["notes"]:
             n = len(ch["notes"]); bits.append(f"{n} note" + ("s" if n > 1 else ""))
         if ch.get("quiz"):

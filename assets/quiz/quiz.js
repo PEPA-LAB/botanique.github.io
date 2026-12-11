@@ -228,7 +228,7 @@
       const W = b.img.naturalWidth || 600, H = b.img.naturalHeight || 400;
       zones.forEach((z) => { z.style.left = (z._drop.x / W * 100) + "%"; z.style.top = (z._drop.y / H * 100) + "%"; });
       const longest = Math.max(...drags.map((g) => g.text.length));
-      b.stage.style.setProperty("--zone-w", Math.min(34, Math.max(14, longest * 1.25 + 4)) + "%");
+      b.stage.style.setProperty("--zone-w", Math.min(30, Math.max(12, longest * 1.1 + 2)) + "%");
     };
     b.img.addEventListener("load", layout); layout();
     return {

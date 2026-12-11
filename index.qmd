@@ -13,7 +13,7 @@ title-block-banner: false
     <p class="lb-lead">Le cours de botanique de première année des bioingénieurs de l'UCLouvain, ouvert à tous. De la plante entière jusqu'à ses cellules, puis comment elle transporte l'eau, se reproduit et nous nourrit.</p>
     <p>Chaque chapitre réunit des vidéos courtes, les slides, des notes détaillées et des exercices corrigés. Aucun compte n'est nécessaire.</p>
     <div class="lb-cta">
-      <a class="lb-btn" href="chapitres/04/index.html">Essayer le chapitre 4, Tissus primaires</a>
+      <a class="lb-btn" href="chapitres/01/index.html">Commencer le cours</a>
       <a class="lb-btn lb-btn-ghost" href="methode.html">Comment suivre le cours</a>
     </div>
   </div>
