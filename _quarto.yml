@@ -38,6 +38,8 @@ website:
     right:
       - text: "Comment suivre le cours"
         href: methode.qmd
+      - text: "À propos"
+        href: apropos.qmd
       - text: "Licence"
         href: licence.qmd
       - icon: github

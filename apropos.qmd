@@ -1,0 +1,71 @@
+---
+title: "À propos"
+description: "Le cours LBIR1151, son enseignant, la Faculté des bioingénieurs de l'UCLouvain, l'histoire du cours et l'usage de l'IA pour ce site."
+---
+
+## Le cours
+
+Ce site reprend la partie biologie végétale du cours **LBIR1151, Biologie de l'organisme**, donné en première année du bachelier en sciences de l'ingénieur, orientation bioingénieur (BIR1BA). Le cours fait aussi partie de la mineure en développement et environnement (MINDENV).
+
+Il fait suite au cours de biologie de la cellule. On y étudie comment des cellules autonomes coopèrent au sein d'un organisme pluricellulaire : les principes d'organisation et les mécanismes du développement, chez les plantes et chez les animaux. À la fin du cours, l'étudiant est capable de construire une vue d'ensemble du monde des plantes et de celui des animaux, à la fois ce que ces organismes ont en commun et leur diversité, tant par leur morphologie que par leur biologie.
+
+Crédits
+: 5 crédits ECTS
+
+Volume
+: 30 h + 15 h, au deuxième quadrimestre
+
+Enseignants
+: Guillaume Lobet (coordinateur), Jean-François Rees
+
+Prérequis
+: Biologie cellulaire (LBIR1150)
+
+Langue
+: Français
+
+Faculté
+: Faculté des bioingénieurs (AGRO)
+
+### Comment le cours est organisé
+
+Les parties végétale et animale sont données en **classe inversée** : les étudiants suivent la matière en ligne (pour la partie végétale, sur ce site), puis l'utilisent lors de séances en auditoire. Des **travaux pratiques** organisés en apprentissage par problème font résoudre en équipe des problèmes de biologie animale et végétale, au microscope et avec l'outil d'analyse d'images Cytomine.
+
+La note finale combine la partie végétale (45 %), la partie animale (45 %) et **BioGO** (10 %), une grande chasse au trésor de structures animales et végétales dans Louvain-la-Neuve et ses environs, menée sur plusieurs semaines. Pour chaque partie, la note d'examen est par défaut celle de l'évaluation continue du quadrimestre (quiz en ligne, travaux, tests en auditoire, rapports de travaux pratiques). Les étudiants peuvent passer l'examen pour l'améliorer.
+
+La [fiche officielle du cours](https://uclouvain.be/cours-2025-lbir1151) fait foi pour l'organisation et l'évaluation de l'année en cours.
+
+## L'enseignant
+
+Je m'appelle Guillaume Lobet (il/lui). Mes recherches se situent à la croisée de la biologie végétale, de l'agronomie et de l'agriculture durable. Je codirige le [PEPA Lab](https://pepa-lab.github.io/) (*Plant Ecology, ecoPhysiology and sustainable Agriculture*) à l'UCLouvain, où une équipe de 37 chercheuses et chercheurs étudie comment les plantes poussent et réagissent aux stress de leur environnement, et comment concevoir des systèmes agricoles robustes sur le long terme.
+
+Notre travail se fait autant au champ qu'au laboratoire. Nous étudions le monde caché des racines (leur structure, leur hydraulique, leur fonctionnement) pour comprendre comment les cultures accèdent à l'eau en période de sécheresse. En combinant phénotypage au champ, expérimentation à la ferme et modélisation, nous relions les échelles, de l'anatomie racinaire aux systèmes de culture, avec une attention particulière pour les céréales et le maraîchage.
+
+Au-delà de la recherche fondamentale, nous tenons à traduire les connaissances scientifiques en résultats utiles pour les agriculteurs et pour la société. Nous développons des outils libres, participons à des projets collectifs sur l'agriculture durable en Wallonie et travaillons avec les acteurs de terrain. Nous pensons qu'un système alimentaire juste et écologiquement durable demande une recherche ancrée dans les réalités du terrain.
+
+## La Faculté des bioingénieurs
+
+S'engager pour une planète plus en équilibre, mettre le vivant au cœur de projets innovants, construire de nouvelles visions de l'alimentation, de l'énergie, de la santé : les bioingénieur·es sont des acteurs d'un monde en changement. Ils veulent contribuer à des projets qui font sens, au développement d'innovations et à l'exploration scientifique de tous les champs de l'ingénierie du vivant, de la molécule au satellite.
+
+Au cœur de l'UCLouvain, la Faculté des bioingénieurs est avant tout une communauté de 1 700 personnes, dont plus de 1 500 étudiantes et étudiants. Chaque année, plus d'une centaine de diplômés entrent dans la vie professionnelle pour porter des projets au sein d'équipes de grandes ou petites entreprises, d'administrations, ou comme indépendants ou chercheurs. Tous et toutes partagent des valeurs, des compétences et l'espoir de contribuer au développement de nos sociétés dans le respect de la diversité humaine et naturelle.
+
+## Histoire du cours
+
+Le cours a été créé en 2020, à partir du cours de botanique donné à l'UCLouvain par André Lejeune. Sa structure a été adaptée, toutes les figures ont été redessinées et l'ensemble des supports a été refait. Les vidéos ont été tournées en 2021, en pleine pandémie de covid-19, et sont disponibles depuis sur [YouTube](https://www.youtube.com/playlist?list=PLbrIVQlCHYB-q5JqBj_yqC8Uot2Ie9pj2).
+
+## Usage de l'intelligence artificielle
+
+Les vidéos, les slides et les figures sont le travail de l'enseignant.
+
+L'intelligence artificielle a servi à deux choses, en décembre 2026 :
+
+- **Construire ce site.** L'assistant Claude (Anthropic) a écrit le code du site, proposé sa mise en page, converti les questions des tests Moodle en quiz interactifs et proposé quelles notes associer à chaque vidéo.
+- **Vérifier les notes.** Claude a relu les notes du cours pour en vérifier l'exactitude scientifique. Les corrections qu'il a proposées ont été intégrées aux notes.
+
+Un journal de l'usage de l'IA est tenu pour ce cours.
+
+## Signaler une erreur
+
+Une erreur, une coquille, une question qui ne fonctionne pas ? Ouvrez un ticket sur le [dépôt GitHub du site](https://github.com/PEPA-LAB/botanique.github.io/issues), ou écrivez à l'enseignant.
+
+Les contenus de ce site sont publiés sous licence CC BY-SA 4.0 : voir la page [Licence et crédits](licence.qmd).
