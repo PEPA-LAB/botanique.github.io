@@ -9,6 +9,7 @@ project:
     - data/quiz/**
     - slides/**
     - assets/quiz/**
+    - telechargements/**
     - .nojekyll
 
 metadata-files:
@@ -38,6 +39,12 @@ website:
     right:
       - text: "Comment suivre le cours"
         href: methode.qmd
+      - text: "Télécharger"
+        menu:
+          - text: "Syllabus (PDF)"
+            href: telechargements/LBIR1151-syllabus.pdf
+          - text: "Notes Obsidian (zip)"
+            href: telechargements/vault.zip
       - text: "À propos"
         href: apropos.qmd
       - text: "Licence"
